@@ -1,0 +1,35 @@
+name: Build cookbook PDF
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Install Python dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Generate LaTeX from YAML
+        run: python scripts/generate_latex.py
+      - name: Install TeX Live
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y texlive-luatex texlive-latex-extra texlive-fonts-recommended texlive-plain-generic
+      - name: Compile PDF
+        working-directory: latex
+        run: |
+          lualatex -interaction=nonstopmode main.tex
+          makeindex main
+          lualatex -interaction=nonstopmode main.tex
+          lualatex -interaction=nonstopmode main.tex
+      - name: Upload PDF artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: family-cookbook-pdf
+          path: latex/main.pdf

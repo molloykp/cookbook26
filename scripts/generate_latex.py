@@ -1,0 +1,592 @@
+#!/usr/bin/env python3
+"""
+Generate LaTeX recipe and chapter files from YAML source data.
+
+Expected project layout, run from repo root:
+
+  recipes-data/*.yaml
+  chapters-data/chapters.yaml
+  latex/generated/
+  latex/generated/chapters/
+
+Each recipe should include:
+
+  id: gazpacho
+  type: food
+  chapter_id: soups
+  chapter_order: 10
+  title:
+    en: Gazpacho
+    fr: Gaspacho
+
+Each chapter is defined in chapters-data/chapters.yaml:
+
+  chapters:
+    - id: soups
+      sort_order: 20
+      title:
+        en: Soups
+        fr: Soupes
+      intro:
+        en: >
+          Chapter introduction.
+      quote:
+        text:
+          en: "Good soup rewards patience."
+        attribution:
+          en: "Kitchen note"
+      highlight:
+        title:
+          en: Seasonal Thought
+        text:
+          en: >
+            Cook with what is best now.
+      image:
+        path: images/chapters/soups.jpg
+        caption:
+          en: Seasonal soups.
+        alt:
+          en: Bowls of soup on a table.
+"""
+
+from __future__ import annotations
+
+import argparse
+import re
+import sys
+from collections import defaultdict
+from pathlib import Path
+from typing import Any
+
+import yaml
+
+ROOT = Path(__file__).resolve().parents[1]
+RECIPES_DIR = ROOT / "recipes-data"
+CHAPTERS_FILE = ROOT / "chapters-data" / "chapters.yaml"
+LATEX_DIR = ROOT / "latex"
+GENERATED_DIR = LATEX_DIR / "generated"
+GENERATED_CHAPTERS_DIR = GENERATED_DIR / "chapters"
+
+LANG = "en"
+
+
+def localized(value: Any, lang: str = LANG, fallback: str = "en") -> str:
+    """Return localized text from either a string or {en, fr} mapping."""
+    if value is None:
+        return ""
+    if isinstance(value, str):
+        return value
+    if isinstance(value, dict):
+        selected = value.get(lang) or value.get(fallback)
+        if selected is None:
+            for v in value.values():
+                if isinstance(v, str) and v.strip():
+                    return v
+            return ""
+        return str(selected)
+    return str(value)
+
+
+def tex_escape(text: Any) -> str:
+    """Escape common LaTeX special characters while preserving paragraph breaks."""
+    s = localized(text) if isinstance(text, dict) else ("" if text is None else str(text))
+    replacements = {
+        "\\": r"\textbackslash{}",
+        "&": r"\&",
+        "%": r"\%",
+        "$": r"\$",
+        "#": r"\#",
+        "_": r"\_",
+        "{": r"\{",
+        "}": r"\}",
+        "~": r"\textasciitilde{}",
+        "^": r"\textasciicircum{}",
+    }
+    return "".join(replacements.get(ch, ch) for ch in s)
+
+
+def latex_label_id(recipe_id: Any) -> str:
+    """Return a safe hyperref target name for a recipe id."""
+    return "recipe:" + re.sub(r"[^A-Za-z0-9:-]+", "-", str(recipe_id)).strip("-")
+
+
+def tex_escape_with_links(text: Any) -> str:
+    """
+    Escape text for LaTeX while preserving recipe cross-reference markup.
+
+    Supported inline markup in YAML text:
+      [[recipe:simple-syrup|simple syrup]]
+      [[simple-syrup|simple syrup]]
+
+    This becomes:
+      \recipelink{simple-syrup}{simple syrup}
+    """
+    raw = localized(text) if isinstance(text, dict) else ("" if text is None else str(text))
+    pattern = re.compile(r"\[\[(?:recipe:)?([A-Za-z0-9_.:-]+)\|([^\]]+)\]\]")
+    out: list[str] = []
+    last = 0
+    for m in pattern.finditer(raw):
+        out.append(tex_escape(raw[last:m.start()]))
+        rid = m.group(1)
+        label = m.group(2)
+        out.append(rf"\recipelink{{{tex_escape(rid)}}}{{{tex_escape(label)}}}")
+        last = m.end()
+    out.append(tex_escape(raw[last:]))
+    return "".join(out)
+
+
+def slugify(text: str) -> str:
+    text = text.lower().strip()
+    text = re.sub(r"[^a-z0-9]+", "-", text)
+    text = re.sub(r"-+", "-", text).strip("-")
+    return text or "recipe"
+
+
+def load_yaml_file(path: Path) -> Any:
+    with path.open("r", encoding="utf-8") as f:
+        return yaml.safe_load(f)
+
+
+def load_recipes() -> list[dict[str, Any]]:
+    recipes: list[dict[str, Any]] = []
+    if not RECIPES_DIR.exists():
+        raise FileNotFoundError(f"Missing recipes directory: {RECIPES_DIR}")
+
+    for path in sorted(RECIPES_DIR.glob("*.yaml")):
+        data = load_yaml_file(path)
+        if data is None:
+            print(f"Skipping empty YAML file: {path}")
+            continue
+        if not isinstance(data, dict):
+            raise ValueError(f"Recipe file {path} did not parse as a YAML mapping.")
+        if not data.get("id"):
+            # Keep slug fallback for older files, but id is canonical.
+            data["id"] = data.get("slug") or slugify(localized(data.get("title", path.stem)))
+        data["_source_path"] = str(path)
+        recipes.append(data)
+    return recipes
+
+
+def default_chapters() -> dict[str, dict[str, Any]]:
+    return {
+        "recipes": {
+            "id": "recipes",
+            "sort_order": 10,
+            "title": {"en": "Recipes", "fr": "Recettes"},
+        },
+        "drinks": {
+            "id": "drinks",
+            "sort_order": 90,
+            "title": {"en": "Drinks", "fr": "Boissons"},
+        },
+    }
+
+
+def load_chapters() -> dict[str, dict[str, Any]]:
+    chapters = default_chapters()
+    if not CHAPTERS_FILE.exists():
+        print(f"No {CHAPTERS_FILE} found; using default Recipes/Drinks chapters.")
+        return chapters
+
+    data = load_yaml_file(CHAPTERS_FILE)
+    if data is None:
+        return chapters
+    if isinstance(data, dict):
+        chapter_list = data.get("chapters", [])
+    elif isinstance(data, list):
+        chapter_list = data
+    else:
+        raise ValueError(f"{CHAPTERS_FILE} must be a mapping with 'chapters:' or a list.")
+
+    for ch in chapter_list:
+        if not isinstance(ch, dict):
+            raise ValueError(f"Bad chapter entry in {CHAPTERS_FILE}: {ch!r}")
+        cid = ch.get("id")
+        if not cid:
+            raise ValueError(f"Chapter entry missing id in {CHAPTERS_FILE}: {ch!r}")
+        chapters[str(cid)] = ch
+    return chapters
+
+
+def recipe_chapter_id(recipe: dict[str, Any]) -> str:
+    if recipe.get("chapter_id"):
+        return str(recipe["chapter_id"])
+    # Backward compatibility with older prototype field `chapter: Soups`.
+    if recipe.get("chapter"):
+        return slugify(str(recipe["chapter"]))
+    if str(recipe.get("type", "food")).lower() == "drink":
+        return "drinks"
+    return "recipes"
+
+
+def format_quantity(q: Any) -> str:
+    if q is None:
+        return ""
+    if isinstance(q, int):
+        return str(q)
+    if isinstance(q, float):
+        if q.is_integer():
+            return str(int(q))
+        return (f"{q:.2f}").rstrip("0").rstrip(".")
+    return str(q)
+
+
+def ingredient_line(item: dict[str, Any]) -> str:
+    qty = format_quantity(item.get("quantity"))
+    unit = item.get("unit", "") or ""
+    name = tex_escape(localized(item.get("item")))
+
+    if qty and unit and unit != "each":
+        return f"{tex_escape(qty)} {tex_escape(unit)} {name}"
+    if qty:
+        return f"{tex_escape(qty)} {name}"
+    return name
+
+
+def emit_ingredients(recipe: dict[str, Any]) -> list[str]:
+    lines: list[str] = []
+    ingredients = recipe.get("ingredients") or []
+    if not ingredients:
+        return lines
+
+    lines.append(r"\begin{ingredientlist}")
+    for ing in ingredients:
+        if not isinstance(ing, dict):
+            continue
+        if "section" in ing:
+            heading = tex_escape(localized(ing["section"]))
+            lines.append(rf"  \ingredientsection{{{heading}}}")
+        else:
+            lines.append(rf"  \ingredient{{{ingredient_line(ing)}}}")
+    lines.append(r"\end{ingredientlist}")
+    return lines
+
+
+def emit_steps(recipe: dict[str, Any]) -> list[str]:
+    steps = recipe.get("steps") or []
+    if not steps:
+        return []
+    lines = [r"\begin{recipesteps}"]
+    for step in steps:
+        lines.append(rf"  \item {tex_escape_with_links(step)}")
+    lines.append(r"\end{recipesteps}")
+    return lines
+
+
+def emit_photos(recipe: dict[str, Any]) -> list[str]:
+    lines: list[str] = []
+
+    for p in recipe.get("photos") or []:
+        if not isinstance(p, dict):
+            continue
+        layout = p.get("layout") or p.get("role") or "full"
+        path = p.get("path")
+        if not path:
+            continue
+        caption = tex_escape(localized(p.get("caption")))
+        alt = tex_escape(localized(p.get("alt")))
+        lines.append(rf"\recipephoto[{tex_escape(layout)}]{{{tex_escape(path)}}}{{{caption}}}{{{alt}}}")
+
+    for group in recipe.get("photo_groups") or []:
+        if not isinstance(group, dict):
+            continue
+        layout = group.get("layout")
+        if layout == "two_up":
+            photos = group.get("photos") or []
+            if len(photos) >= 2:
+                p1, p2 = photos[0], photos[1]
+                lines.append(
+                    rf"\tworecipephotos"
+                    rf"{{{tex_escape(p1.get('path', ''))}}}{{{tex_escape(localized(p1.get('caption')))}}}{{{tex_escape(localized(p1.get('alt')))}}}"
+                    rf"{{{tex_escape(p2.get('path', ''))}}}{{{tex_escape(localized(p2.get('caption')))}}}{{{tex_escape(localized(p2.get('alt')))}}}"
+                )
+        elif layout in {"text_left", "text_right"}:
+            photo = group.get("photo") or {}
+            side = "left" if layout == "text_left" else "right"
+            lines.append(
+                rf"\textandrecipephoto[{side}]"
+                rf"{{{tex_escape(localized(group.get('text')))}}}"
+                rf"{{{tex_escape(photo.get('path', ''))}}}"
+                rf"{{{tex_escape(localized(photo.get('caption')))}}}"
+                rf"{{{tex_escape(localized(photo.get('alt')))}}}"
+            )
+    return lines
+
+
+def emit_time(recipe: dict[str, Any]) -> list[str]:
+    time = recipe.get("time") or {}
+    if not isinstance(time, dict) or not time:
+        return []
+    labels = [("Total", "total"), ("Prep", "prep"), ("Cook", "cook"), ("Inactive", "inactive")]
+    parts = []
+    for label, key in labels:
+        amt = time.get(key)
+        if isinstance(amt, dict) and amt.get("quantity") is not None and amt.get("unit"):
+            parts.append(f"{label}: {format_quantity(amt['quantity'])} {amt['unit']}")
+    if not parts:
+        return []
+    return [rf"\recipemetadata{{{' · '.join(tex_escape(p) for p in parts)}}}"]
+
+
+def dietary_badges(recipe: dict[str, Any]) -> list[str]:
+    dietary = recipe.get("dietary") or {}
+    badges: list[str] = []
+    if isinstance(dietary, dict):
+        for key in sorted(dietary.keys()):
+            info = dietary.get(key) or {}
+            if not isinstance(info, dict):
+                continue
+            status = info.get("status")
+            label = key.replace("_", " ")
+            if status == "free":
+                badges.append(f"{label}-free")
+            elif status == "adaptable":
+                badges.append(f"{label} adaptable")
+    return badges
+
+
+def seasonality_badges(recipe: dict[str, Any]) -> list[str]:
+    """Return concise seasonality badges for the recipe.
+
+    New convention:
+      seasonality:
+        availability: year_round   # displays Year-round / Toute l’année
+
+    Supported availability values:
+      seasonal, year_round, holiday, pantry
+
+    For seasonal recipes, we keep the earlier behavior and display the first
+    best season, such as Summer.
+    """
+    seasonality = recipe.get("seasonality") or {}
+    if not isinstance(seasonality, dict):
+        return []
+
+    availability = str(seasonality.get("availability", "")).strip().lower().replace("-", "_")
+
+    labels_en = {
+        "year_round": "Year-round",
+        "holiday": "Holiday",
+        "pantry": "Pantry",
+    }
+    labels_fr = {
+        "year_round": "Toute l’année",
+        "holiday": "Fête",
+        "pantry": "Placard",
+    }
+    labels = labels_fr if LANG == "fr" else labels_en
+
+    if availability in labels:
+        return [labels[availability]]
+
+    # Default / backward-compatible behavior for seasonal recipes.
+    for s in seasonality.get("best_seasons") or []:
+        return [str(s).capitalize()]
+
+    return []
+
+
+def emit_badges(recipe: dict[str, Any]) -> list[str]:
+    badges = dietary_badges(recipe)
+    for badge in reversed(seasonality_badges(recipe)):
+        badges.insert(0, badge)
+    if not badges:
+        return []
+    return [rf"\recipebadges{{{' · '.join(tex_escape(b) for b in badges)}}}"]
+
+
+def emit_wine_pairings(recipe: dict[str, Any]) -> list[str]:
+    pairings = recipe.get("wine_pairings") or []
+    if not pairings:
+        return []
+    lines = [r"\begin{winepairings}"]
+    for p in pairings:
+        if not isinstance(p, dict):
+            continue
+        wine = tex_escape(localized(p.get("wine")))
+        style_region = ""
+        bits = []
+        if p.get("style"):
+            bits.append(str(p["style"]).capitalize())
+        if p.get("region"):
+            bits.append(str(p["region"]))
+        if bits:
+            style_region = tex_escape(" · ".join(bits))
+        notes = tex_escape_with_links(p.get("notes"))
+        lines.append(rf"  \winepairing{{{wine}}}{{{style_region}}}{{{notes}}}")
+    lines.append(r"\end{winepairings}")
+    return lines
+
+
+def link_label(link: dict[str, Any]) -> str:
+    return localized(link.get("label") or link.get("title") or link.get("id") or link.get("recipe_id"))
+
+
+def emit_recipe_links(recipe: dict[str, Any]) -> list[str]:
+    """Emit a compact Related/Preparation Recipes box from YAML link metadata."""
+    raw_links = []
+    for key in ("recipe_links", "related_recipes", "component_recipes"):
+        value = recipe.get(key) or []
+        if isinstance(value, list):
+            raw_links.extend(value)
+
+    links: list[str] = []
+    for entry in raw_links:
+        if isinstance(entry, str):
+            rid = entry
+            label = entry.replace("-", " ").title()
+            relation = ""
+        elif isinstance(entry, dict):
+            rid = entry.get("id") or entry.get("recipe_id") or entry.get("target")
+            if not rid:
+                continue
+            label = link_label(entry) or str(rid).replace("-", " ").title()
+            relation = localized(entry.get("relation") or entry.get("type"))
+        else:
+            continue
+        if relation:
+            links.append(rf"\recipelinkitem{{{tex_escape(str(rid))}}}{{{tex_escape(label)}}}{{{tex_escape(relation)}}}")
+        else:
+            links.append(rf"\recipelinkitem{{{tex_escape(str(rid))}}}{{{tex_escape(label)}}}{{}}")
+
+    if not links:
+        return []
+    return [r"\begin{recipecrossrefs}", *["  " + x for x in links], r"\end{recipecrossrefs}"]
+
+
+def emit_recipe(recipe: dict[str, Any]) -> str:
+    title = tex_escape(localized(recipe.get("title")))
+    recipe_id = str(recipe["id"])
+
+    lines: list[str] = []
+    lines.append(rf"\recipe[{tex_escape(recipe_id)}]{{{title}}}")
+    lines.append(rf"\index{{{title}}}")
+
+    yld = localized(recipe.get("yield"))
+    base_servings = recipe.get("base_servings")
+    metadata = []
+    if base_servings is not None:
+        metadata.append(f"Serves {format_quantity(base_servings)}")
+    if yld:
+        metadata.append(yld)
+    if metadata:
+        lines.append(rf"\recipemetadata{{{' · '.join(tex_escape(m) for m in metadata)}}}")
+
+    lines.extend(emit_time(recipe))
+    lines.extend(emit_badges(recipe))
+
+    story = localized(recipe.get("story"))
+    if story:
+        lines.append(rf"\recipestory{{{tex_escape_with_links(story)}}}")
+
+    lines.extend(emit_recipe_links(recipe))
+
+    # Place hero photos after title/story but before ingredients.
+    lines.extend(emit_photos(recipe))
+
+    lines.extend(emit_ingredients(recipe))
+    lines.extend(emit_steps(recipe))
+
+    chef_note = localized(recipe.get("chef_note"))
+    if chef_note:
+        lines.append(rf"\chefsnote{{{tex_escape_with_links(chef_note)}}}")
+
+    notes = localized(recipe.get("notes"))
+    if notes:
+        lines.append(rf"\recipenote{{{tex_escape_with_links(notes)}}}")
+
+    lines.extend(emit_wine_pairings(recipe))
+    lines.append("")
+    return "\n\n".join(lines)
+
+
+def emit_chapter(chapter: dict[str, Any], recipes: list[dict[str, Any]]) -> str:
+    title = tex_escape(localized(chapter.get("title"), fallback="en") or chapter.get("id", "Recipes"))
+    lines: list[str] = [rf"\chapter{{{title}}}"]
+
+    intro = localized(chapter.get("intro"))
+    if intro:
+        lines.append(rf"\chapterintro{{{tex_escape_with_links(intro)}}}")
+
+    quote = chapter.get("quote") or {}
+    if isinstance(quote, dict):
+        qtext = localized(quote.get("text"))
+        qattr = localized(quote.get("attribution"))
+        if qtext:
+            lines.append(rf"\chapterquote{{{tex_escape_with_links(qtext)}}}{{{tex_escape(qattr)}}}")
+
+    highlight = chapter.get("highlight") or {}
+    if isinstance(highlight, dict):
+        htitle = localized(highlight.get("title"))
+        htext = localized(highlight.get("text"))
+        if htitle or htext:
+            lines.append(rf"\chapterhighlight{{{tex_escape(htitle)}}}{{{tex_escape_with_links(htext)}}}")
+
+    image = chapter.get("image") or {}
+    if isinstance(image, dict) and image.get("path"):
+        lines.append(
+            rf"\chapterphoto{{{tex_escape(image.get('path'))}}}"
+            rf"{{{tex_escape(localized(image.get('caption')))}}}"
+            rf"{{{tex_escape(localized(image.get('alt')))}}}"
+        )
+
+    for recipe in recipes:
+        lines.append(rf"\input{{generated/{tex_escape(str(recipe['id']))}}}")
+
+    lines.append("")
+    return "\n\n".join(lines)
+
+
+def write_file(path: Path, content: str) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(content, encoding="utf-8")
+    print(f"Wrote {path.relative_to(ROOT)}")
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--lang", default="en", choices=["en", "fr"], help="Language to generate for LaTeX output")
+    args = parser.parse_args()
+    global LANG
+    LANG = args.lang
+
+    recipes = load_recipes()
+    chapters = load_chapters()
+
+    GENERATED_DIR.mkdir(parents=True, exist_ok=True)
+    GENERATED_CHAPTERS_DIR.mkdir(parents=True, exist_ok=True)
+
+    # Emit each individual recipe file.
+    for recipe in recipes:
+        recipe_path = GENERATED_DIR / f"{recipe['id']}.tex"
+        write_file(recipe_path, emit_recipe(recipe))
+
+    grouped: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for recipe in recipes:
+        cid = recipe_chapter_id(recipe)
+        if cid not in chapters:
+            print(f"Warning: recipe {recipe['id']} references unknown chapter_id '{cid}'. Creating fallback chapter.")
+            chapters[cid] = {"id": cid, "sort_order": 999, "title": {"en": cid.replace('-', ' ').title()}}
+        grouped[cid].append(recipe)
+
+    for cid in grouped:
+        grouped[cid].sort(key=lambda r: (r.get("chapter_order", 9999), localized(r.get("title")).lower()))
+
+    ordered_chapters = sorted(
+        [chapters[cid] for cid in grouped.keys()],
+        key=lambda ch: (ch.get("sort_order", 999), localized(ch.get("title")).lower()),
+    )
+
+    all_lines: list[str] = ["% Auto-generated by scripts/generate_latex.py", ""]
+    for chapter in ordered_chapters:
+        cid = chapter["id"]
+        chapter_file = GENERATED_CHAPTERS_DIR / f"{cid}.tex"
+        write_file(chapter_file, emit_chapter(chapter, grouped[cid]))
+        all_lines.append(rf"\input{{generated/chapters/{tex_escape(cid)}}}")
+
+    write_file(GENERATED_DIR / "all_recipes.tex", "\n".join(all_lines) + "\n")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

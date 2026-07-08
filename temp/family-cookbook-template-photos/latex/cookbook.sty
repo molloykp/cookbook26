@@ -1,0 +1,165 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{cookbook}[2026/07/05 Data-first family cookbook style]
+
+\RequirePackage{fontspec}
+\RequirePackage{geometry}
+\RequirePackage{graphicx}
+\RequirePackage{xcolor}
+\RequirePackage{microtype}
+\RequirePackage{titlesec}
+\RequirePackage{fancyhdr}
+\RequirePackage{enumitem}
+\RequirePackage{tcolorbox}
+\RequirePackage{imakeidx}
+\RequirePackage{hyperref}
+\RequirePackage{etoolbox}
+\RequirePackage{xparse}
+
+% 7 x 10 inch Amazon KDP-style hardcover interior.
+% Confirm final margins and bleed against KDP before final upload.
+\geometry{
+  paperwidth=7in,
+  paperheight=10in,
+  inner=0.85in,
+  outer=0.60in,
+  top=0.70in,
+  bottom=0.80in,
+  includeheadfoot
+}
+
+\definecolor{CookbookInk}{HTML}{222222}
+\definecolor{CookbookAccent}{HTML}{7A3E2F}
+\definecolor{CookbookSoft}{HTML}{F4EEE8}
+
+% Recipes store image paths from the repository root, e.g. images/recipes/soup.jpg.
+% The LaTeX main file lives in latex/, so this lets those root-relative paths work.
+\graphicspath{{../}}
+
+% Prefer a polished book font when available. If it is not available,
+% LuaLaTeX's default Latin Modern fonts will be used.
+\IfFontExistsTF{TeX Gyre Pagella}{\setmainfont{TeX Gyre Pagella}}{}
+\IfFontExistsTF{TeX Gyre Heros}{\setsansfont{TeX Gyre Heros}}{}
+
+% Modern cookbook paragraphs: no indent, modest visual separation.
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.45\baselineskip}
+\linespread{1.05}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=CookbookAccent,
+  urlcolor=CookbookAccent
+}
+
+\makeindex[title={Recipe, Ingredient, Dietary, Seasonal, and Wine Index}]
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE]{\small\nouppercase{\leftmark}}
+\fancyhead[RO]{\small\nouppercase{\rightmark}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+
+\titleformat{\chapter}[display]
+  {\normalfont\huge\bfseries\color{CookbookAccent}}
+  {\chaptertitlename\ \thechapter}
+  {0.5em}
+  {\Huge}
+
+\titleformat{\section}
+  {\normalfont\Large\bfseries\color{CookbookAccent}}
+  {}{0pt}{}
+
+\newcommand{\cookbooktitle}[3]{%
+  \begin{titlepage}
+  \centering
+  \vspace*{1.0in}
+  {\Huge\bfseries #1\par}
+  \vspace{0.25in}
+  {\Large #2\par}
+  \vfill
+  {\large #3\par}
+  \vspace*{0.75in}
+  \end{titlepage}
+}
+
+\newenvironment{recipe}[2]{%
+  \clearpage
+  \section{#1}
+  \markright{#1}
+  \ifstrempty{#2}{}{\noindent\textit{#2}\par\medskip}
+}{\par\bigskip}
+
+\newcommand{\recipemeta}[4]{%
+  \begin{tcolorbox}[colback=CookbookSoft,colframe=CookbookSoft,boxrule=0pt,arc=2pt]
+  \small\sffamily #1 \quad | \quad #2 \quad | \quad #3 \quad | \quad #4
+  \end{tcolorbox}
+}
+
+% Recipe photographs.
+% Usage generated from YAML:
+%   \recipephoto[hero]{images/recipes/soup.jpg}{Caption text}{Alt text for app/web}
+% The third argument is intentionally preserved in the source for a future app/web export.
+\NewDocumentCommand{\recipephoto}{O{hero} m m m}{%
+  \begin{center}
+  \IfFileExists{#2}{%
+    \ifstrequal{#1}{hero}{%
+      \includegraphics[width=0.95\linewidth,height=2.45in,keepaspectratio]{#2}%
+    }{%
+      \includegraphics[width=0.78\linewidth,height=1.65in,keepaspectratio]{#2}%
+    }%
+  }{%
+    \fbox{\parbox[c][1.0in][c]{0.85\linewidth}{\centering Image placeholder: #2}}%
+  }%
+  \ifstrempty{#3}{}{\par\small\itshape #3}%
+  \end{center}
+}
+
+% Legacy alias for older recipes that used a single image field.
+\newcommand{\recipeimage}[1]{\recipephoto[hero]{#1}{}{}}
+
+\newenvironment{ingredients}{%
+  \subsection*{Ingredients}
+  \begin{itemize}[leftmargin=1.5em,itemsep=0.25em]
+}{\end{itemize}}
+
+\newcommand{\ingredient}[1]{\item #1}
+
+\newenvironment{method}{%
+  \subsection*{Method}
+  \begin{enumerate}[leftmargin=1.8em,itemsep=0.45em]
+}{\end{enumerate}}
+
+\newcommand{\step}[1]{\item #1}
+
+
+\newcommand{\recipebadges}[1]{%
+  \begin{tcolorbox}[colback=CookbookSoft,colframe=CookbookSoft,boxrule=0pt,arc=2pt]
+  \small\sffamily #1
+  \end{tcolorbox}
+}
+
+\newcommand{\seasonnote}[1]{%
+  \begin{tcolorbox}[title=Season,colback=CookbookSoft,colframe=CookbookAccent,arc=2pt]
+  #1
+  \end{tcolorbox}
+}
+
+\newcommand{\adaptationnote}[2]{%
+  \begin{tcolorbox}[title=#1 adaptation,colback=CookbookSoft,colframe=CookbookAccent,arc=2pt]
+  #2
+  \end{tcolorbox}
+}
+
+
+\newcommand{\winepairingnote}[2]{%
+  \begin{tcolorbox}[title=Wine pairing: #1,colback=CookbookSoft,colframe=CookbookAccent,arc=2pt]
+  #2
+  \end{tcolorbox}
+}
+
+\newcommand{\recipenote}[1]{%
+  \begin{tcolorbox}[title=Note,colback=CookbookSoft,colframe=CookbookAccent,arc=2pt]
+  #1
+  \end{tcolorbox}
+}

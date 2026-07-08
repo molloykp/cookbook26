@@ -1,0 +1,181 @@
+id: bacon-dill-pickle-deviled-eggs
+chapter_id: appetizers
+chapter_order: 10
+type: food
+
+title:
+  en: Bacon Dill Pickle Deviled Eggs
+  fr: Œufs mimosa au bacon, aux cornichons et à l’aneth
+subtitle:
+  en: Perfectly tangy, creamy, and crunchy.
+  fr: Parfaitement acidulés, crémeux et croquants.
+base_servings: 4
+yield:
+  en: 4 halves per person
+  fr: 
+prep_time: 20 minutes
+cook_time: 35 minutes
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: free
+seasonality:
+  availability: year-around
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      Good year-round and especially useful for brunches, cookouts, holidays,
+      and appetizer tables.
+    fr: >
+      Bon toute l’année, particulièrement pour les brunchs, les repas en plein air,
+      les fêtes et les buffets d’entrées.story:
+  en: >
+    This recipe began as part of our Small Plates tradition, where everyone
+    brought a small dish and paired it with a wine.
+  fr: >
+    Cette recette est née de notre tradition des petites assiettes, où chacun
+    apportait un petit plat accompagné d’un vin.
+tags:
+- soup
+- vegetarian
+- make-ahead
+ingredients:
+- quantity: 8
+  unit: each
+  item:
+    en: eggs
+    fr: œufs
+  scaling: linear
+  index: 
+- quantity: 2
+  unit: tbsp
+  item:
+    en: mayonnaise
+    fr: mayonnaise
+  scaling: linear
+- quantity: 1
+  unit: tbsp
+  item:
+    en: dill pickle brine
+    fr: jus de cornichon à l’aneth
+  scaling: linear
+  index: pickle
+- quantity: 2
+  unit: tsp
+  item:
+    en: Worechester sauce
+    fr: sauce Worcestershire
+  scaling: linear
+- quantity: 2
+  unit: tsp
+  item:
+    en: dijon mustard
+    fr: moutarde de Dijon
+  scaling: linear
+  index: dijon
+- quantity: 2
+  unit: tbsp
+  item:
+    en: minced dill pickle
+    fr: cornichon à l’aneth haché
+  scaling: linear
+  index: pickle
+- quantity: 3
+  unit: strips
+  item:
+    en: bacon, cooked and crumbled
+    fr: bacon, cuit et émietté
+  scaling: linear
+  index: bacon
+
+steps:
+- en: > 
+    Boil the eggs for 12 minutes, then immediatley cool in ice water for 10 minutes.
+    This prevents the eggs from having that green ring. Peel and halve the eggs,
+    scooping out the yolks into a bowl.
+  fr: >
+    Faites bouillir les œufs pendant 12 minutes, puis refroidissez-les immédiatement
+    dans de l’eau glacée pendant 10 minutes. Cela empêche les œufs d’avoir ce
+    cercle vert. Écalez et coupez les œufs en deux, en retirant les jaunes dans
+    un bol.
+- en: >
+    Combine the mayonnaise, pickle brine, Worcestershire sauce, and Dijon mustard.  
+    Add salt and pepper to taste.
+  fr: >
+    Mélangez la mayonnaise, le jus de cornichon, la sauce Worcestershire et la
+    moutarde de Dijon. Salez et poivrez au goût.
+- en: Pipe or spoon the yolk mixture into the egg whites.  Sprinkle with minced dill pickle
+    and crumbled bacon.  Serve immediately or refrigerate until ready to serve.
+  fr: 
+    Remplissez les blancs d’œufs avec le mélange de jaunes. Saupoudrez de cornichon
+    haché et de bacon émietté. Servez immédiatement ou réfrigérez jusqu’au moment
+    de servir.
+wine_pairings:
+  - wine:
+      en: Brut Champagne or traditional-method sparkling wine
+      fr: Champagne brut ou vin effervescent de méthode traditionnelle
+    style: sparkling
+    body: light
+    region: Champagne or other traditional-method regions
+    notes:
+      en: >
+        Bubbles and high acidity cut through the richness of the yolk and mayonnaise,
+        while the savory notes work well with bacon, mustard, and pickle.
+      fr: >
+        Les bulles et la vive acidité équilibrent la richesse du jaune d’œuf et
+        de la mayonnaise, tandis que les notes salines accompagnent bien le bacon,
+        la moutarde et les cornichons.
+
+  - wine:
+      en: Crémant de Loire
+      fr: Crémant de Loire
+    style: sparkling
+    body: light
+    region: Loire Valley
+    notes:
+      en: >
+        A crisp, dry Crémant is festive but not too heavy, making it a strong
+        match for deviled eggs served as an appetizer.
+      fr: >
+        Un Crémant sec et vif est festif sans être trop puissant, ce qui en fait
+        un très bon accord pour des œufs mimosa servis en apéritif.
+
+  - wine:
+      en: Muscadet Sèvre et Maine
+      fr: Muscadet Sèvre et Maine
+    style: white
+    body: light
+    region: Loire Valley
+    notes:
+      en: >
+        Muscadet is lean, mineral, and refreshing, which helps balance the creamy
+        filling and salty garnish.
+      fr: >
+        Le Muscadet est vif, minéral et rafraîchissant ; il équilibre bien la
+        garniture crémeuse et les éléments salés.
+
+  - wine:
+      en: Dry Riesling
+      fr: Riesling sec
+    style: white
+    body: light
+    region: Alsace or Germany
+    notes:
+      en: >
+        Dry Riesling has enough acidity for the egg and mayonnaise, and it handles
+        pickle, mustard, dill, and bacon especially well.
+      fr: >
+        Un Riesling sec possède assez d’acidité pour les œufs et la mayonnaise,
+        et il accompagne particulièrement bien les cornichons, la moutarde,
+        l’aneth et le bacon.

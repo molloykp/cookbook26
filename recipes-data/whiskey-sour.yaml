@@ -1,0 +1,82 @@
+id: whiskey-sour
+
+type: drink
+chapter_id: drinks
+chapter_order: 20
+
+title:
+  en: Whiskey Sour
+  fr: Whiskey sour
+
+base_servings: 1
+
+yield:
+  en: 1 cocktail
+  fr: 1 cocktail
+
+recipe_links:
+  - id: simple-syrup
+    label:
+      en: Simple Syrup
+      fr: Sirop simple
+    relation:
+      en: component
+      fr: préparation de base
+
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: unknown
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: contains
+
+ingredients:
+  - quantity: 2
+    unit: oz
+    item:
+      en: bourbon or rye whiskey
+      fr: bourbon ou whisky de seigle
+    scaling: linear
+
+  - quantity: 0.75
+    unit: oz
+    item:
+      en: fresh lemon juice
+      fr: jus de citron frais
+    scaling: linear
+
+  - quantity: 0.75
+    unit: oz
+    item:
+      en: simple syrup
+      fr: sirop simple
+    scaling: linear
+
+steps:
+  - en: >
+      Add the whiskey, lemon juice, and [[recipe:simple-syrup|simple syrup]] to
+      a shaker with ice.
+    fr: >
+      Ajoutez le whisky, le jus de citron et le [[recipe:simple-syrup|sirop simple]]
+      dans un shaker rempli de glaçons.
+
+  - en: >
+      Shake hard until well chilled. Strain into a rocks glass over fresh ice.
+    fr: >
+      Secouez vivement jusqu’à ce que le mélange soit bien froid. Filtrez dans
+      un verre old fashioned sur de nouveaux glaçons.
+
+chef_note:
+  en: >
+    The drink depends on balance. If the lemons are especially sharp, add a bar
+    spoon more [[simple-syrup|simple syrup]].
+  fr: >
+    L’équilibre est essentiel. Si les citrons sont particulièrement vifs, ajoutez
+    une cuillère de bar supplémentaire de [[simple-syrup|sirop simple]].

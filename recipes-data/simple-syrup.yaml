@@ -1,0 +1,63 @@
+id: simple-syrup
+
+type: drink
+chapter_id: drinks
+chapter_order: 5
+
+title:
+  en: Simple Syrup
+  fr: Sirop simple
+
+base_servings: 16
+
+yield:
+  en: about 1 cup
+  fr: environ 250 ml
+
+time:
+  total:
+    quantity: 10
+    unit: minutes
+  prep:
+    quantity: 2
+    unit: minutes
+  cook:
+    quantity: 8
+    unit: minutes
+
+ingredients:
+  - quantity: 1
+    unit: cup
+    item:
+      en: granulated sugar
+      fr: sucre en poudre
+    scaling: linear
+
+  - quantity: 1
+    unit: cup
+    item:
+      en: water
+      fr: eau
+    scaling: linear
+
+steps:
+  - en: >
+      Combine the sugar and water in a small saucepan. Warm gently, stirring,
+      until the sugar is fully dissolved.
+    fr: >
+      Mélangez le sucre et l’eau dans une petite casserole. Faites chauffer
+      doucement en remuant jusqu’à dissolution complète du sucre.
+
+  - en: >
+      Cool completely, then refrigerate in a clean jar.
+    fr: >
+      Laissez refroidir complètement, puis conservez au réfrigérateur dans un
+      bocal propre.
+
+notes:
+  en: >
+    For richer syrup, use two parts sugar to one part water and label it as rich
+    simple syrup.
+  fr: >
+    Pour un sirop plus riche, utilisez deux parts de sucre pour une part d’eau
+    et indiquez qu’il s’agit d’un sirop simple riche.

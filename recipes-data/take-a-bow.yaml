@@ -1,0 +1,136 @@
+id: take-a-bow
+
+type: drink
+chapter_id: drinks
+chapter_order: 10
+
+title:
+  en: Take a Bow
+  fr: Take a Bow
+
+base_servings: 1
+
+yield:
+  en: 1 cocktail
+  fr: 1 cocktail
+
+time:
+  total:
+    quantity: 5
+    unit: minutes
+  prep:
+    quantity: 5
+    unit: minutes
+  cook:
+    quantity: 0
+    unit: minutes
+
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: contains
+
+seasonality:
+  best_seasons:
+    - spring
+    - summer
+  best_months: [5, 6, 7, 8, 9]
+  notes:
+    en: >
+      Best served very cold, especially in warm weather.
+    fr: >
+      Meilleur servi très frais, surtout par temps chaud.
+
+ingredients:
+  - section:
+      en: Cocktail
+      fr: Cocktail
+
+  - quantity: 3
+    unit: oz
+    item:
+      en: Port wine
+      fr: Port
+    scaling: linear
+
+  - quantity: 0.5
+    unit: oz
+    item:
+      en: lemon juice
+      fr: jus de citron
+    scaling: linear
+
+  - quantity: 0.5
+    unit: oz
+    item:
+      en: strawberry shrub
+      fr: vinaigre de fraise
+    scaling: linear
+
+  - quantity: 1
+    unit: each
+    item:
+      en: orange slice, for garnish
+      fr: tranche d’orange, pour garnir
+    scaling: linear
+
+steps:
+  - en: >
+      Fill a large wine glass with ice.
+    fr: >
+      Remplissez un grand verre à vin de glaçons.
+
+  - en: >
+      Add the Prosecco, Aperol, and sparkling water.
+    fr: >
+      Ajoutez le Prosecco, l’Aperol et l’eau gazeuse.
+
+  - en: >
+      Stir gently, garnish with the orange slice, and serve immediately.
+    fr: >
+      Mélangez délicatement, garnissez avec la tranche d’orange et servez aussitôt.
+
+story:
+  en: >
+    Add a short story here about where this drink came from, when you first made
+    it, or why it belongs in the cookbook.
+  fr: >
+    Ajoutez ici une courte histoire sur l’origine de cette boisson, la première
+    fois que vous l’avez préparée ou pourquoi elle mérite sa place dans le livre.
+
+chef_note:
+  en: >
+    Add the sparkling ingredients gently so the drink stays lively. The glass,
+    wine, and water should all be cold before mixing.
+  fr: >
+    Ajoutez les ingrédients pétillants délicatement afin que la boisson reste
+    vive. Le verre, le vin et l’eau doivent être bien froids avant le mélange.
+
+notes:
+  en: >
+    Adjust the ratio to taste. For a lighter drink, increase the sparkling water;
+    for a stronger, more bitter drink, increase the Aperol slightly.
+  fr: >
+    Ajustez les proportions selon votre goût. Pour une boisson plus légère,
+    augmentez l’eau gazeuse ; pour une boisson plus amère et plus soutenue,
+    augmentez légèrement l’Aperol.
+
+# photos:
+#   - role: hero
+#     layout: full
+#     path: images/drinks/aperol-spritz.jpg
+#     caption:
+#       en: Aperol Spritz served over ice with orange.
+#       fr: Spritz à l’Aperol servi sur glace avec de l’orange.
+#     alt:
+#       en: A bright orange Aperol Spritz in a wine glass with ice and an orange slice.
+#       fr: Un Spritz à l’Aperol orange vif dans un verre à vin avec des glaçons et une tranche d’orange.

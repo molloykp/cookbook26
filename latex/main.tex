@@ -1,0 +1,26 @@
+\documentclass[11pt,twoside,openany]{book}
+\usepackage{cookbook}
+
+\begin{document}
+
+\frontmatter
+
+\cookbooktitle
+  {Algorithms for the Kitchen}
+  {Kevin Molloy}
+
+\chapter*{Foreword}
+\addcontentsline{toc}{chapter}{Foreword}
+\input{chapters/foreword}
+
+\tableofcontents
+
+\mainmatter
+
+% This file is generated from recipes-data/*.yaml by scripts/generate_latex.py
+\input{generated/all_recipes}
+
+\backmatter
+\printindex
+
+\end{document}

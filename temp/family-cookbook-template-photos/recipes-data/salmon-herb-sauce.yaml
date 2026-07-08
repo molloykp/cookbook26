@@ -1,0 +1,136 @@
+id: salmon-herb-sauce
+chapter: Seafood
+title:
+  en: Salmon with Warm Herb-Olive Sauce
+  fr: Saumon, sauce tiède aux herbes et aux olives
+subtitle:
+  en: A dairy-free, citrus-free sauce for roasted or pan-seared salmon.
+  fr: Une sauce sans produits laitiers ni agrumes pour le saumon rôti ou poêlé.
+base_servings: 4
+yield:
+  en: enough sauce for four fillets
+  fr: assez de sauce pour quatre filets
+prep_time: 15 minutes
+cook_time: 12 minutes
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: free
+seasonality:
+  best_months:
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  best_seasons:
+  - spring
+  - summer
+  peak_ingredients:
+  - parsley
+  - chives
+  notes:
+    en: Best when fresh herbs are abundant and vibrant.
+    fr: Idéal lorsque les herbes fraîches sont abondantes et parfumées.
+tags:
+- seafood
+- weeknight
+- elegant
+ingredients:
+- quantity: 4
+  unit: pieces
+  item:
+    en: salmon fillets
+    fr: filets de saumon
+  scaling: linear
+  index: salmon
+- quantity: 60
+  unit: ml
+  item:
+    en: extra-virgin olive oil
+    fr: huile d’olive extra-vierge
+  scaling: linear
+  index: olive oil
+- quantity: 2
+  unit: tbsp
+  item:
+    en: chopped parsley
+    fr: persil haché
+  scaling: linear
+  index: parsley
+- quantity: 1
+  unit: tbsp
+  item:
+    en: chopped chives
+    fr: ciboulette ciselée
+  scaling: linear
+  index: chives
+- quantity: 35
+  unit: g
+  item:
+    en: green olives, finely chopped
+    fr: olives vertes, finement hachées
+  scaling: linear
+  index: olives
+- quantity: 1
+  unit: small
+  item:
+    en: shallot, minced
+    fr: échalote, finement ciselée
+  scaling: linear
+  index: shallot
+steps:
+- en: Season the salmon and cook it until just opaque in the center.
+  fr: Assaisonnez le saumon et cuisez-le jusqu’à ce qu’il soit juste opaque au centre.
+- en: Warm the olive oil gently with the shallot. Do not let it fry hard.
+  fr: Faites tiédir l’huile d’olive avec l’échalote, sans laisser frire fortement.
+- en: Stir in the olives and herbs off the heat.
+  fr: Hors du feu, ajoutez les olives et les herbes.
+- en: Spoon the warm sauce over the salmon just before serving.
+  fr: Nappez le saumon de sauce tiède juste avant de servir.
+notes:
+  en: This sauce is intentionally gentle. If scaling up, taste before increasing the
+    shallot aggressively.
+  fr: Cette sauce est volontairement délicate. Si vous augmentez les quantités, goûtez
+    avant d’ajouter trop d’échalote.
+wine_pairings:
+- wine:
+    en: Sancerre or other Sauvignon Blanc
+    fr: Sancerre ou autre Sauvignon blanc
+  style: white
+  region: Loire Valley
+  notes:
+    en: The herbal profile works well with parsley and chives, while the acidity keeps
+      the salmon bright without needing citrus in the dish.
+    fr: Le profil herbacé accompagne bien le persil et la ciboulette, tandis que l’acidité
+      apporte de la fraîcheur au saumon sans ajouter d’agrumes au plat.
+- wine:
+    en: Lightly oaked Chardonnay
+    fr: Chardonnay légèrement boisé
+  style: white
+  region: Burgundy or cool-climate New World
+  notes:
+    en: Choose a restrained Chardonnay when the salmon is roasted or pan-seared and
+      you want a rounder pairing.
+    fr: Choisissez un Chardonnay sobre lorsque le saumon est rôti ou poêlé et que
+      vous souhaitez un accord plus rond.
+photos:
+- role: hero
+  path: images/recipes/salmon-herb-sauce.jpg
+  caption:
+    en: A dairy-free herb sauce keeps salmon bright without citrus or soy.
+    fr: Une sauce aux herbes sans produits laitiers apporte de la fraîcheur au saumon
+      sans agrumes ni soja.
+  alt:
+    en: A plated salmon fillet with green herb sauce.
+    fr: Un filet de saumon servi avec une sauce verte aux herbes.

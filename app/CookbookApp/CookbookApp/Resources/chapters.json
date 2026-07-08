@@ -1,0 +1,46 @@
+[
+  {
+    "id": "soups",
+    "sort_order": 20,
+    "title": {
+      "en": "Soups",
+      "fr": "Soupes"
+    },
+    "intro": {
+      "en": "Soups are some of the most forgiving and expressive recipes in the kitchen.\n",
+      "fr": "Les soupes sont parmi les recettes les plus souples et les plus expressives en cuisine.\n"
+    },
+    "quote": {
+      "text": {
+        "en": "Good soup rewards patience.",
+        "fr": "Une bonne soupe récompense la patience."
+      },
+      "attribution": {
+        "en": "Kitchen note",
+        "fr": "Note de cuisine"
+      }
+    }
+  },
+  {
+    "id": "appetizers",
+    "sort_order": 30,
+    "title": {
+      "en": "Appetizers",
+      "fr": "Entrées"
+    },
+    "intro": {
+      "en": "Soups are some of the most forgiving and expressive recipes in the kitchen.\n",
+      "fr": "Les soupes sont parmi les recettes les plus souples et les plus expressives en cuisine.\n"
+    },
+    "quote": {
+      "text": {
+        "en": "Good soup rewards patience.",
+        "fr": "Une bonne soupe récompense la patience."
+      },
+      "attribution": {
+        "en": "Kitchen note",
+        "fr": "Note de cuisine"
+      }
+    }
+  }
+]

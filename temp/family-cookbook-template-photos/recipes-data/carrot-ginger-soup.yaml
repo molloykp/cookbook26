@@ -1,0 +1,152 @@
+id: carrot-ginger-soup
+chapter: Soups
+title:
+  en: Carrot Ginger Coconut Soup
+  fr: Soupe carotte, gingembre et lait de coco
+subtitle:
+  en: Silky, warming, and dairy-free.
+  fr: Soyeuse, réconfortante et sans produits laitiers.
+base_servings: 4
+yield:
+  en: about 2 quarts
+  fr: environ 2 litres
+prep_time: 20 minutes
+cook_time: 35 minutes
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: free
+seasonality:
+  best_months:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+  best_seasons:
+  - fall
+  - winter
+  peak_ingredients:
+  - carrots
+  - ginger
+  notes:
+    en: Best in cool weather, when carrots are sweet and soups feel especially welcome.
+    fr: Idéale par temps frais, lorsque les carottes sont sucrées et les soupes particulièrement
+      réconfortantes.
+tags:
+- soup
+- vegetarian
+- make-ahead
+ingredients:
+- quantity: 900
+  unit: g
+  item:
+    en: carrots, peeled and sliced
+    fr: carottes, épluchées et coupées en rondelles
+  scaling: linear
+  index: carrots
+- quantity: 25
+  unit: g
+  item:
+    en: fresh ginger, peeled and sliced
+    fr: gingembre frais, pelé et émincé
+  scaling: linear
+  index: ginger
+- quantity: 1
+  unit: medium
+  item:
+    en: yellow onion, sliced
+    fr: oignon jaune, émincé
+  scaling: linear
+  index: onion
+- quantity: 700
+  unit: ml
+  item:
+    en: vegetable or chicken stock
+    fr: bouillon de légumes ou de volaille
+  scaling: linear
+  index: stock
+- quantity: 400
+  unit: ml
+  item:
+    en: coconut milk
+    fr: lait de coco
+  scaling: linear
+  index: coconut milk
+- quantity: 1
+  unit: tsp
+  item:
+    en: kosher salt, plus more to taste
+    fr: sel kasher, plus au goût
+  scaling: to_taste
+  index: salt
+steps:
+- en: Warm a little oil in a heavy pot over medium heat. Add the onion and cook until
+    soft but not browned.
+  fr: Faites chauffer un peu d’huile dans une cocotte à feu moyen. Ajoutez l’oignon
+    et faites-le suer sans coloration.
+- en: Add the carrots and ginger, season lightly, and stir for two minutes.
+  fr: Ajoutez les carottes et le gingembre, salez légèrement, puis mélangez pendant
+    deux minutes.
+- en: Add the stock, bring to a simmer, and cook until the carrots are completely
+    tender.
+  fr: Ajoutez le bouillon, portez à frémissement et laissez cuire jusqu’à ce que les
+    carottes soient parfaitement tendres.
+- en: Blend until very smooth. Add the coconut milk near the end and blend again.
+    Adjust seasoning.
+  fr: Mixez jusqu’à obtenir une texture très lisse. Ajoutez le lait de coco à la fin,
+    mixez de nouveau et rectifiez l’assaisonnement.
+notes:
+  en: For the smoothest texture, cook the carrots longer than you think and blend
+    in batches if needed.
+  fr: Pour une texture parfaitement lisse, prolongez la cuisson des carottes et mixez
+    en plusieurs fois si nécessaire.
+wine_pairings:
+- wine:
+    en: Viognier or white Rhône blend
+    fr: Viognier ou assemblage blanc du Rhône
+  style: white
+  region: Rhône Valley
+  notes:
+    en: Look for a medium-bodied white with stone-fruit aroma and enough texture to
+      echo the coconut milk without fighting the ginger.
+    fr: Choisissez un blanc de corps moyen, aux arômes de fruits à noyau, avec assez
+      de texture pour accompagner le lait de coco sans heurter le gingembre.
+- wine:
+    en: Off-dry Chenin Blanc
+    fr: Chenin blanc demi-sec
+  style: white
+  region: Loire Valley
+  notes:
+    en: A barely off-dry Chenin can handle the ginger and the natural sweetness of
+      the carrots.
+    fr: Un Chenin légèrement demi-sec accompagne bien le gingembre et la douceur naturelle
+      des carottes.
+photos:
+- role: hero
+  path: images/recipes/carrot-ginger-soup.jpg
+  caption:
+    en: Carrot ginger coconut soup, finished with coconut milk.
+    fr: Soupe carotte-gingembre au lait de coco.
+  alt:
+    en: A bowl of orange carrot ginger soup with a smooth texture.
+    fr: Un bol de soupe orange carotte-gingembre à la texture lisse.
+- role: process
+  path: images/step-by-step/carrot-ginger-soup-blending.jpg
+  caption:
+    en: Blend only once the carrots are completely tender.
+    fr: Mixez seulement lorsque les carottes sont parfaitement tendres.
+  alt:
+    en: A blender jar filled with cooked carrot soup before blending.
+    fr: Un bol de blender rempli de soupe de carottes cuite avant mixage.
+  after_step: 4

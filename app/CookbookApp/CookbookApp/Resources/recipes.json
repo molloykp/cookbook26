@@ -1,0 +1,1770 @@
+[
+  {
+    "id": "bacon-dill-pickle-deviled-eggs",
+    "chapter_id": "appetizers",
+    "chapter_order": 10,
+    "type": "food",
+    "title": {
+      "en": "Bacon Dill Pickle Deviled Eggs",
+      "fr": "Œufs mimosa au bacon, aux cornichons et à l’aneth"
+    },
+    "subtitle": {
+      "en": "Perfectly tangy, creamy, and crunchy.",
+      "fr": "Parfaitement acidulés, crémeux et croquants."
+    },
+    "base_servings": 4,
+    "yield": {
+      "en": "4 halves per person",
+      "fr": null
+    },
+    "prep_time": "20 minutes",
+    "cook_time": "35 minutes",
+    "dietary": {
+      "dairy": {
+        "status": "free"
+      },
+      "gluten": {
+        "status": "free"
+      },
+      "peanuts": {
+        "status": "free"
+      },
+      "tree_nuts": {
+        "status": "free"
+      },
+      "soy": {
+        "status": "free"
+      },
+      "citrus": {
+        "status": "free"
+      }
+    },
+    "seasonality": {
+      "availability": "year-around",
+      "best_seasons": [],
+      "best_months": [],
+      "peak_ingredients": [],
+      "notes": {
+        "en": "Good year-round and especially useful for brunches, cookouts, holidays, and appetizer tables.\n",
+        "fr": "Bon toute l’année, particulièrement pour les brunchs, les repas en plein air, les fêtes et les buffets d’entrées.story:\n"
+      },
+      "en": "This recipe began as part of our Small Plates tradition, where everyone brought a small dish and paired it with a wine.\n",
+      "fr": "Cette recette est née de notre tradition des petites assiettes, où chacun apportait un petit plat accompagné d’un vin.\n"
+    },
+    "tags": [
+      "soup",
+      "vegetarian",
+      "make-ahead"
+    ],
+    "ingredients": [
+      {
+        "quantity": 8,
+        "unit": "each",
+        "item": {
+          "en": "eggs",
+          "fr": "œufs"
+        },
+        "scaling": "linear",
+        "index": null
+      },
+      {
+        "quantity": 2,
+        "unit": "tbsp",
+        "item": {
+          "en": "mayonnaise",
+          "fr": "mayonnaise"
+        },
+        "scaling": "linear"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "item": {
+          "en": "dill pickle brine",
+          "fr": "jus de cornichon à l’aneth"
+        },
+        "scaling": "linear",
+        "index": "pickle"
+      },
+      {
+        "quantity": 2,
+        "unit": "tsp",
+        "item": {
+          "en": "Worechester sauce",
+          "fr": "sauce Worcestershire"
+        },
+        "scaling": "linear"
+      },
+      {
+        "quantity": 2,
+        "unit": "tsp",
+        "item": {
+          "en": "dijon mustard",
+          "fr": "moutarde de Dijon"
+        },
+        "scaling": "linear",
+        "index": "dijon"
+      },
+      {
+        "quantity": 2,
+        "unit": "tbsp",
+        "item": {
+          "en": "minced dill pickle",
+          "fr": "cornichon à l’aneth haché"
+        },
+        "scaling": "linear",
+        "index": "pickle"
+      },
+      {
+        "quantity": 3,
+        "unit": "strips",
+        "item": {
+          "en": "bacon, cooked and crumbled",
+          "fr": "bacon, cuit et émietté"
+        },
+        "scaling": "linear",
+        "index": "bacon"
+      }
+    ],
+    "steps": [
+      {
+        "en": "Boil the eggs for 12 minutes, then immediatley cool in ice water for 10 minutes. This prevents the eggs from having that green ring. Peel and halve the eggs, scooping out the yolks into a bowl.\n",
+        "fr": "Faites bouillir les œufs pendant 12 minutes, puis refroidissez-les immédiatement dans de l’eau glacée pendant 10 minutes. Cela empêche les œufs d’avoir ce cercle vert. Écalez et coupez les œufs en deux, en retirant les jaunes dans un bol.\n"
+      },
+      {
+        "en": "Combine the mayonnaise, pickle brine, Worcestershire sauce, and Dijon mustard.   Add salt and pepper to taste.\n",
+        "fr": "Mélangez la mayonnaise, le jus de cornichon, la sauce Worcestershire et la moutarde de Dijon. Salez et poivrez au goût.\n"
+      },
+      {
+        "en": "Pipe or spoon the yolk mixture into the egg whites.  Sprinkle with minced dill pickle and crumbled bacon.  Serve immediately or refrigerate until ready to serve.",
+        "fr": "Remplissez les blancs d’œufs avec le mélange de jaunes. Saupoudrez de cornichon haché et de bacon émietté. Servez immédiatement ou réfrigérez jusqu’au moment de servir."
+      }
+    ],
+    "wine_pairings": [
+      {
+        "wine": {
+          "en": "Brut Champagne or traditional-method sparkling wine",
+          "fr": "Champagne brut ou vin effervescent de méthode traditionnelle"
+        },
+        "style": "sparkling",
+        "body": "light",
+        "region": "Champagne or other traditional-method regions",
+        "notes": {
+          "en": "Bubbles and high acidity cut through the richness of the yolk and mayonnaise, while the savory notes work well with bacon, mustard, and pickle.\n",
+          "fr": "Les bulles et la vive acidité équilibrent la richesse du jaune d’œuf et de la mayonnaise, tandis que les notes salines accompagnent bien le bacon, la moutarde et les cornichons.\n"
+        }
+      },
+      {
+        "wine": {
+          "en": "Crémant de Loire",
+          "fr": "Crémant de Loire"
+        },
+        "style": "sparkling",
+        "body": "light",
+        "region": "Loire Valley",
+        "notes": {
+          "en": "A crisp, dry Crémant is festive but not too heavy, making it a strong match for deviled eggs served as an appetizer.\n",
+          "fr": "Un Crémant sec et vif est festif sans être trop puissant, ce qui en fait un très bon accord pour des œufs mimosa servis en apéritif.\n"
+        }
+      },
+      {
+        "wine": {
+          "en": "Muscadet Sèvre et Maine",
+          "fr": "Muscadet Sèvre et Maine"
+        },
+        "style": "white",
+        "body": "light",
+        "region": "Loire Valley",
+        "notes": {
+          "en": "Muscadet is lean, mineral, and refreshing, which helps balance the creamy filling and salty garnish.\n",
+          "fr": "Le Muscadet est vif, minéral et rafraîchissant ; il équilibre bien la garniture crémeuse et les éléments salés.\n"
+        }
+      },
+      {
+        "wine": {
+          "en": "Dry Riesling",
+          "fr": "Riesling sec"
+        },
+        "style": "white",
+        "body": "light",
+        "region": "Alsace or Germany",
+        "notes": {
+          "en": "Dry Riesling has enough acidity for the egg and mayonnaise, and it handles pickle, mustard, dill, and bacon especially well.\n",
+          "fr": "Un Riesling sec possède assez d’acidité pour les œufs et la mayonnaise, et il accompagne particulièrement bien les cornichons, la moutarde, l’aneth et le bacon.\n"
+        }
+      }
+    ],
+    "search_text": "Bacon Dill Pickle Deviled Eggs Œufs mimosa au bacon, aux cornichons et à l’aneth 4 halves per person free free free free free free year-around Good year-round and especially useful for brunches, cookouts, holidays, and appetizer tables. Bon toute l’année, particulièrement pour les brunchs, les repas en plein air, les fêtes et les buffets d’entrées.story: This recipe began as part of our Small Plates tradition, where everyone brought a small dish and paired it with a wine. Cette recette est née de notre tradition des petites assiettes, où chacun apportait un petit plat accompagné d’un vin. 8 each eggs œufs linear 2 tbsp mayonnaise mayonnaise linear 1 tbsp dill pickle brine jus de cornichon à l’aneth linear pickle 2 tsp Worechester sauce sauce Worcestershire linear 2 tsp dijon mustard moutarde de Dijon linear dijon 2 tbsp minced dill pickle cornichon à l’aneth haché linear pickle 3 strips bacon, cooked and crumbled bacon, cuit et émietté linear bacon Boil the eggs for 12 minutes, then immediatley cool in ice water for 10 minutes. This prevents the eggs from having that green ring. Peel and halve the eggs, scooping out the yolks into a bowl. Faites bouillir les œufs pendant 12 minutes, puis refroidissez-les immédiatement dans de l’eau glacée pendant 10 minutes. Cela empêche les œufs d’avoir ce cercle vert. Écalez et coupez les œufs en deux, en retirant les jaunes dans un bol. Combine the mayonnaise, pickle brine, Worcestershire sauce, and Dijon mustard.   Add salt and pepper to taste. Mélangez la mayonnaise, le jus de cornichon, la sauce Worcestershire et la moutarde de Dijon. Salez et poivrez au goût. Pipe or spoon the yolk mixture into the egg whites.  Sprinkle with minced dill pickle and crumbled bacon.  Serve immediately or refrigerate until ready to serve. Remplissez les blancs d’œufs avec le mélange de jaunes. Saupoudrez de cornichon haché et de bacon émietté. Servez immédiatement ou réfrigérez jusqu’au moment de servir. Brut Champagne or traditional-method sparkling wine Champagne brut ou vin effervescent de méthode traditionnelle sparkling light Champagne or other traditional-method regions Bubbles and high acidity cut through the richness of the yolk and mayonnaise, while the savory notes work well with bacon, mustard, and pickle. Les bulles et la vive acidité équilibrent la richesse du jaune d’œuf et de la mayonnaise, tandis que les notes salines accompagnent bien le bacon, la moutarde et les cornichons. Crémant de Loire Crémant de Loire sparkling light Loire Valley A crisp, dry Crémant is festive but not too heavy, making it a strong match for deviled eggs served as an appetizer. Un Crémant sec et vif est festif sans être trop puissant, ce qui en fait un très bon accord pour des œufs mimosa servis en apéritif. Muscadet Sèvre et Maine Muscadet Sèvre et Maine white light Loire Valley Muscadet is lean, mineral, and refreshing, which helps balance the creamy filling and salty garnish. Le Muscadet est vif, minéral et rafraîchissant ; il équilibre bien la garniture crémeuse et les éléments salés. Dry Riesling Riesling sec white light Alsace or Germany Dry Riesling has enough acidity for the egg and mayonnaise, and it handles pickle, mustard, dill, and bacon especially well. Un Riesling sec possède assez d’acidité pour les œufs et la mayonnaise, et il accompagne particulièrement bien les cornichons, la moutarde, l’aneth et le bacon. food appetizers"
+  },
+  {
+    "id": "gazpacho",
+    "type": "food",
+    "chapter_id": "appetizers",
+    "chapter_order": 10,
+    "title": {
+      "en": "Beef Crostini with Horseradish Spread",
+      "fr": "Crostinis de bœuf à la crème de raifort"
+    },
+    "base_servings": 4,
+    "yield": {
+      "en": "About 16 crostini",
+      "fr": "Environ 16 crostinis"
+    },
+    "time": {
+      "total": {
+        "quantity": 2,
+        "unit": "hours"
+      },
+      "prep": {
+        "quantity": 15,
+        "unit": "minutes"
+      },
+      "cook": {
+        "quantity": 10,
+        "unit": "minutes"
+      },
+      "inactive": {
+        "quantity": 1,
+        "unit": "hours"
+      }
+    },
+    "dietary": {
+      "dairy": {
+        "status": "contains",
+        "adaptation": {
+          "en": "Replace the sour cream, cream cheese, and butter with dairy-free alternatives.",
+          "fr": "Remplacez la crème aigre, le fromage à la crème et le beurre par des substituts sans produits laitiers."
+        }
+      },
+      "gluten": {
+        "status": "contains",
+        "adaptation": {
+          "en": "Use gluten-free baguette or serve the beef and spread on cucumber rounds or roasted potato slices.",
+          "fr": "Utilisez une baguette sans gluten ou servez le bœuf et la crème sur des rondelles de concombre ou des tranches de pommes de terre rôties."
+        }
+      },
+      "peanuts": {
+        "status": "free"
+      },
+      "tree_nuts": {
+        "status": "free"
+      },
+      "soy": {
+        "status": "unknown",
+        "adaptation": {
+          "en": "Check the Worcestershire sauce and chili-garlic sauce labels; use soy-free versions if needed.",
+          "fr": "Vérifiez les étiquettes de la sauce Worcestershire et de la sauce piment-ail ; utilisez des versions sans soja si nécessaire."
+        }
+      },
+      "citrus": {
+        "status": "contains",
+        "adaptation": {
+          "en": "Omit the lemon juice and replace it with a small splash of white wine vinegar.",
+          "fr": "Omettez le jus de citron et remplacez-le par un petit trait de vinaigre de vin blanc."
+        }
+      }
+    },
+    "seasonality": {
+      "best_seasons": [
+        "fall",
+        "winter"
+      ],
+      "best_months": [
+        10,
+        11,
+        12,
+        1,
+        2
+      ],
+      "peak_ingredients": [
+        "beef",
+        "shallots",
+        "horseradish"
+      ],
+      "notes": {
+        "en": "This is a rich appetizer that works especially well in cooler months or as part of a holiday menu.",
+        "fr": "C’est une entrée riche qui convient particulièrement aux mois frais ou à un menu de fête."
+      }
+    },
+    "ingredients": [
+      {
+        "section": {
+          "en": "Beef and Marinade",
+          "fr": "Bœuf et marinade"
+        }
+      },
+      {
+        "quantity": 1.5,
+        "unit": "lb",
+        "item": {
+          "en": "rib eye or strip steak",
+          "fr": "entrecôte ou contre-filet"
+        },
+        "scaling": "linear"
+      },
+      {
+        "quantity": 0.25,
+        "unit": "cup",
+        "item": {
+          "en": "Worcestershire sauce",
+          "fr": "sauce Worcestershire"
+        },
+        "scaling": "linear"
+      },
+      {
+        "quantity": 0.25,
+        "unit": "cup",
+        "item": {
+          "en": "red wine vinegar",
+          "fr": "vinaigre de vin rouge"
+        },
+        "scaling": "linear"
+      },
+      {
+        "quantity": 0.25,
+        "unit": "cup",
+        "item": {
+          "en": "extra-virgin olive oil",
+          "fr": "huile d’olive extra vierge"
+        },
+        "scaling": "linear"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": {
+          "en": "chili-garlic sauce",
+          "fr": "sauce piment-ail"
+        },
+        "scaling": "to_taste"
+      },
+      {
+        "quantity": 2,
+        "unit": "tbsp",
+        "item": {
+          "en": "granulated sugar",
+          "fr": "sucre en poudre"
+        },
+        "scaling": "linear"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": {
+          "en": "coarse kosher salt",
+          "fr": "gros sel kasher"
+        },
+        "scaling": "to_taste"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "tsp",
+        "item": {
+          "en": "freshly ground black pepper",
+          "fr": "poivre noir fraîchement moulu"
+        },
+        "scaling": "to_taste"
+      },
+      {
+        "section": {
+          "en": "Horseradish Spread",
+          "fr": "Crème de raifort"
+        }
+      },
+      {
+        "quantity": 2,
+        "unit": "tbsp",
+        "item": {
+          "en": "prepared horseradish",
+          "fr": "raifort préparé"
+        },
+        "scaling": "to_taste"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "item": {
+          "en": "mayonnaise",
+          "fr": "mayonnaise"
+        },
+        "scaling": "linear"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "item": {
+          "en": "sour cream",
+          "fr": "crème aigre"
+        },
+        "scaling": "linear"
+      },
+      {
+        "quantity": 4,
+        "unit": "oz",
+        "item": {
+          "en": "cream cheese, softened",
+          "fr": "fromage à la crème, ramolli"
+        },
+        "scaling": "linear"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": {
+          "en": "lemon juice",
+          "fr": "jus de citron"
+        },
+        "scaling": "to_taste"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "tsp",
+        "item": {
+          "en": "coarse kosher salt",
+          "fr": "gros sel kasher"
+        },
+        "scaling": "to_taste"
+      },
+      {
+        "quantity": 0.25,
+        "unit": "tsp",
+        "item": {
+          "en": "freshly ground black pepper",
+          "fr": "poivre noir fraîchement moulu"
+        },
+        "scaling": "to_taste"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": {
+          "en": "Worcestershire sauce",
+          "fr": "sauce Worcestershire"
+        },
+        "scaling": "to_taste"
+      },
+      {
+        "quantity": 1,
+        "unit": "dash",
+        "item": {
+          "en": "Tabasco sauce",
+          "fr": "sauce Tabasco"
+        },
+        "scaling": "to_taste"
+      },
+      {
+        "section": {
+          "en": "Assembly",
+          "fr": "Montage"
+        }
+      },
+      {
+        "quantity": 2,
+        "unit": "each",
+        "item": {
+          "en": "shallots, thinly sliced",
+          "fr": "échalotes, finement émincées"
+        },
+        "scaling": "linear"
+      },
+      {
+        "quantity": 1,
+        "unit": "each",
+        "item": {
+          "en": "French baguette, sliced",
+          "fr": "baguette française, coupée en tranches"
+        },
+        "scaling": "linear"
+      },
+      {
+        "quantity": 1.5,
+        "unit": "tbsp",
+        "item": {
+          "en": "unsalted butter, softened",
+          "fr": "beurre doux, ramolli"
+        },
+        "scaling": "linear"
+      }
+    ],
+    "steps": [
+      {
+        "en": "Marinate the beef. About 2 hours before serving, trim the beef and slice it on the bias into strips sized to fit neatly on the sliced baguette. Combine the Worcestershire sauce, red wine vinegar, olive oil, chili-garlic sauce, sugar, salt, and pepper in a bowl. Add the beef and marinade to a zip-top bag, squeeze out as much air as possible, and refrigerate.\n",
+        "fr": "Faites mariner le bœuf. Environ 2 heures avant de servir, parez le bœuf et coupez-le en biais en lanières adaptées à la taille des tranches de baguette. Mélangez la sauce Worcestershire, le vinaigre de vin rouge, l’huile d’olive, la sauce piment-ail, le sucre, le sel et le poivre dans un bol. Mettez le bœuf et la marinade dans un sac refermable, chassez le plus d’air possible et placez au réfrigérateur.\n"
+      },
+      {
+        "en": "Make the horseradish spread. Combine the prepared horseradish, mayonnaise, sour cream, cream cheese, lemon juice, salt, pepper, Worcestershire sauce, and Tabasco. Mix vigorously by hand or blend until smooth. Refrigerate until ready to use.\n",
+        "fr": "Préparez la crème de raifort. Mélangez le raifort préparé, la mayonnaise, la crème aigre, le fromage à la crème, le jus de citron, le sel, le poivre, la sauce Worcestershire et le Tabasco. Mélangez énergiquement à la main ou mixez jusqu’à obtenir une texture lisse. Réservez au réfrigérateur.\n"
+      },
+      {
+        "en": "Cook the beef. Remove the beef from the refrigerator about 45 minutes before cooking. Take it out of the marinade and pat both sides dry. Cook quickly in a very hot pan or on a very hot grill, just until browned and cooked to your preferred doneness.\n",
+        "fr": "Faites cuire le bœuf. Sortez le bœuf du réfrigérateur environ 45 minutes avant la cuisson. Retirez-le de la marinade et épongez-le soigneusement. Faites-le cuire rapidement dans une poêle très chaude ou sur un gril très chaud, juste jusqu’à ce qu’il soit bien saisi et cuit à votre goût.\n"
+      },
+      {
+        "en": "Fry or sauté the shallots. Cook the sliced shallots in oil until golden and crisp. For a crisper result, fry them once at 275°F for about 8 minutes, then again briefly at 350°F just until crisp.\n",
+        "fr": "Faites frire ou sauter les échalotes. Faites cuire les échalotes émincées dans l’huile jusqu’à ce qu’elles soient dorées et croustillantes. Pour un résultat plus croustillant, faites-les frire une première fois à 135°C pendant environ 8 minutes, puis une seconde fois brièvement à 175°C.\n"
+      },
+      {
+        "en": "Toast the baguette. Spread the softened butter on the baguette slices and toast each side for about 90 seconds in a pan or on the grill.\n",
+        "fr": "Faites griller la baguette. Tartinez les tranches de baguette avec le beurre ramolli et faites-les griller environ 90 secondes de chaque côté dans une poêle ou sur le gril.\n"
+      },
+      {
+        "en": "Assemble the crostini. Spread a little horseradish cream on each toasted baguette slice. Top with beef and crispy shallots. Serve immediately.\n",
+        "fr": "Montez les crostinis. Étalez un peu de crème de raifort sur chaque tranche de baguette grillée. Ajoutez le bœuf et les échalotes croustillantes. Servez immédiatement.\n"
+      }
+    ],
+    "notes": {
+      "en": "The beef cooks very quickly because it is sliced thinly. Make sure the pan or grill is very hot before the meat goes on.\n",
+      "fr": "Le bœuf cuit très rapidement parce qu’il est coupé finement. Assurez-vous que la poêle ou le gril est très chaud avant d’ajouter la viande.\n"
+    },
+    "wine_pairings": [
+      {
+        "wine": {
+          "en": "Cabernet Franc",
+          "fr": "Cabernet franc"
+        },
+        "style": "red",
+        "body": "medium",
+        "region": "Loire Valley",
+        "notes": {
+          "en": "The peppery, herbal character of Cabernet Franc works well with beef, shallots, and horseradish.",
+          "fr": "Le caractère poivré et herbacé du Cabernet franc accompagne bien le bœuf, les échalotes et le raifort."
+        }
+      },
+      {
+        "wine": {
+          "en": "Syrah or Northern Rhône red",
+          "fr": "Syrah ou rouge du Rhône septentrional"
+        },
+        "style": "red",
+        "body": "medium",
+        "region": "Northern Rhône",
+        "notes": {
+          "en": "Syrah brings savory spice and enough structure for the beef without overwhelming the appetizer.",
+          "fr": "La Syrah apporte des notes épicées et une structure suffisante pour le bœuf sans dominer l’entrée."
+        }
+      },
+      {
+        "wine": {
+          "en": "Dry rosé",
+          "fr": "Rosé sec"
+        },
+        "style": "rose",
+        "body": "light",
+        "region": "Provence",
+        "notes": {
+          "en": "A dry rosé is a lighter option, especially if serving these crostini as part of a summer small-plates meal.",
+          "fr": "Un rosé sec est une option plus légère, surtout si ces crostinis sont servis dans un repas estival de petites assiettes."
+        }
+      }
+    ],
+    "seasonality_badge": "Fall",
+    "search_text": "Beef Crostini with Horseradish Spread Crostinis de bœuf à la crème de raifort About 16 crostini Environ 16 crostinis contains Replace the sour cream, cream cheese, and butter with dairy-free alternatives. Remplacez la crème aigre, le fromage à la crème et le beurre par des substituts sans produits laitiers. contains Use gluten-free baguette or serve the beef and spread on cucumber rounds or roasted potato slices. Utilisez une baguette sans gluten ou servez le bœuf et la crème sur des rondelles de concombre ou des tranches de pommes de terre rôties. free free unknown Check the Worcestershire sauce and chili-garlic sauce labels; use soy-free versions if needed. Vérifiez les étiquettes de la sauce Worcestershire et de la sauce piment-ail ; utilisez des versions sans soja si nécessaire. contains Omit the lemon juice and replace it with a small splash of white wine vinegar. Omettez le jus de citron et remplacez-le par un petit trait de vinaigre de vin blanc. fall winter 10 11 12 1 2 beef shallots horseradish This is a rich appetizer that works especially well in cooler months or as part of a holiday menu. C’est une entrée riche qui convient particulièrement aux mois frais ou à un menu de fête. Beef and Marinade Bœuf et marinade 1.5 lb rib eye or strip steak entrecôte ou contre-filet linear 0.25 cup Worcestershire sauce sauce Worcestershire linear 0.25 cup red wine vinegar vinaigre de vin rouge linear 0.25 cup extra-virgin olive oil huile d’olive extra vierge linear 1 tsp chili-garlic sauce sauce piment-ail to_taste 2 tbsp granulated sugar sucre en poudre linear 1 tsp coarse kosher salt gros sel kasher to_taste 0.5 tsp freshly ground black pepper poivre noir fraîchement moulu to_taste Horseradish Spread Crème de raifort 2 tbsp prepared horseradish raifort préparé to_taste 1 tbsp mayonnaise mayonnaise linear 1 tbsp sour cream crème aigre linear 4 oz cream cheese, softened fromage à la crème, ramolli linear 1 tsp lemon juice jus de citron to_taste 0.5 tsp coarse kosher salt gros sel kasher to_taste 0.25 tsp freshly ground black pepper poivre noir fraîchement moulu to_taste 1 tsp Worcestershire sauce sauce Worcestershire to_taste 1 dash Tabasco sauce sauce Tabasco to_taste Assembly Montage 2 each shallots, thinly sliced échalotes, finement émincées linear 1 each French baguette, sliced baguette française, coupée en tranches linear 1.5 tbsp unsalted butter, softened beurre doux, ramolli linear Marinate the beef. About 2 hours before serving, trim the beef and slice it on the bias into strips sized to fit neatly on the sliced baguette. Combine the Worcestershire sauce, red wine vinegar, olive oil, chili-garlic sauce, sugar, salt, and pepper in a bowl. Add the beef and marinade to a zip-top bag, squeeze out as much air as possible, and refrigerate. Faites mariner le bœuf. Environ 2 heures avant de servir, parez le bœuf et coupez-le en biais en lanières adaptées à la taille des tranches de baguette. Mélangez la sauce Worcestershire, le vinaigre de vin rouge, l’huile d’olive, la sauce piment-ail, le sucre, le sel et le poivre dans un bol. Mettez le bœuf et la marinade dans un sac refermable, chassez le plus d’air possible et placez au réfrigérateur. Make the horseradish spread. Combine the prepared horseradish, mayonnaise, sour cream, cream cheese, lemon juice, salt, pepper, Worcestershire sauce, and Tabasco. Mix vigorously by hand or blend until smooth. Refrigerate until ready to use. Préparez la crème de raifort. Mélangez le raifort préparé, la mayonnaise, la crème aigre, le fromage à la crème, le jus de citron, le sel, le poivre, la sauce Worcestershire et le Tabasco. Mélangez énergiquement à la main ou mixez jusqu’à obtenir une texture lisse. Réservez au réfrigérateur. Cook the beef. Remove the beef from the refrigerator about 45 minutes before cooking. Take it out of the marinade and pat both sides dry. Cook quickly in a very hot pan or on a very hot grill, just until browned and cooked to your preferred doneness. Faites cuire le bœuf. Sortez le bœuf du réfrigérateur environ 45 minutes avant la cuisson. Retirez-le de la marinade et épongez-le soigneusement. Faites-le cuire rapidement dans une poêle très chaude ou sur un gril très chaud, juste jusqu’à ce qu’il soit bien saisi et cuit à votre goût. Fry or sauté the shallots. Cook the sliced shallots in oil until golden and crisp. For a crisper result, fry them once at 275°F for about 8 minutes, then again briefly at 350°F just until crisp. Faites frire ou sauter les échalotes. Faites cuire les échalotes émincées dans l’huile jusqu’à ce qu’elles soient dorées et croustillantes. Pour un résultat plus croustillant, faites-les frire une première fois à 135°C pendant environ 8 minutes, puis une seconde fois brièvement à 175°C. Toast the baguette. Spread the softened butter on the baguette slices and toast each side for about 90 seconds in a pan or on the grill. Faites griller la baguette. Tartinez les tranches de baguette avec le beurre ramolli et faites-les griller environ 90 secondes de chaque côté dans une poêle ou sur le gril. Assemble the crostini. Spread a little horseradish cream on each toasted baguette slice. Top with beef and crispy shallots. Serve immediately. Montez les crostinis. Étalez un peu de crème de raifort sur chaque tranche de baguette grillée. Ajoutez le bœuf et les échalotes croustillantes. Servez immédiatement. The beef cooks very quickly because it is sliced thinly. Make sure the pan or grill is very hot before the meat goes on. Le bœuf cuit très rapidement parce qu’il est coupé finement. Assurez-vous que la poêle ou le gril est très chaud avant d’ajouter la viande. Cabernet Franc Cabernet franc red medium Loire Valley The peppery, herbal character of Cabernet Franc works well with beef, shallots, and horseradish. Le caractère poivré et herbacé du Cabernet franc accompagne bien le bœuf, les échalotes et le raifort. Syrah or Northern Rhône red Syrah ou rouge du Rhône septentrional red medium Northern Rhône Syrah brings savory spice and enough structure for the beef without overwhelming the appetizer. La Syrah apporte des notes épicées et une structure suffisante pour le bœuf sans dominer l’entrée. Dry rosé Rosé sec rose light Provence A dry rosé is a lighter option, especially if serving these crostini as part of a summer small-plates meal. Un rosé sec est une option plus légère, surtout si ces crostinis sont servis dans un repas estival de petites assiettes. food appetizers"
+  },
+  {
+    "id": "simple-syrup",
+    "type": "drink",
+    "chapter_id": "drinks",
+    "chapter_order": 5,
+    "title": {
+      "en": "Simple Syrup",
+      "fr": "Sirop simple"
+    },
+    "base_servings": 16,
+    "yield": {
+      "en": "about 1 cup",
+      "fr": "environ 250 ml"
+    },
+    "time": {
+      "total": {
+        "quantity": 10,
+        "unit": "minutes"
+      },
+      "prep": {
+        "quantity": 2,
+        "unit": "minutes"
+      },
+      "cook": {
+        "quantity": 8,
+        "unit": "minutes"
+      }
+    },
+    "ingredients": [
+      {
+        "quantity": 1,
+        "unit": "cup",
+        "item": {
+          "en": "granulated sugar",
+          "fr": "sucre en poudre"
+        },
+        "scaling": "linear"
+      },
+      {
+        "quantity": 1,
+        "unit": "cup",
+        "item": {
+          "en": "water",
+          "fr": "eau"
+        },
+        "scaling": "linear"
+      }
+    ],
+    "steps": [
+      {
+        "en": "Combine the sugar and water in a small saucepan. Warm gently, stirring, until the sugar is fully dissolved.\n",
+        "fr": "Mélangez le sucre et l’eau dans une petite casserole. Faites chauffer doucement en remuant jusqu’à dissolution complète du sucre.\n"
+      },
+      {
+        "en": "Cool completely, then refrigerate in a clean jar.\n",
+        "fr": "Laissez refroidir complètement, puis conservez au réfrigérateur dans un bocal propre.\n"
+      }
+    ],
+    "notes": {
+      "en": "For richer syrup, use two parts sugar to one part water and label it as rich simple syrup.\n",
+      "fr": "Pour un sirop plus riche, utilisez deux parts de sucre pour une part d’eau et indiquez qu’il s’agit d’un sirop simple riche.\n"
+    },
+    "search_text": "Simple Syrup Sirop simple about 1 cup environ 250 ml 1 cup granulated sugar sucre en poudre linear 1 cup water eau linear Combine the sugar and water in a small saucepan. Warm gently, stirring, until the sugar is fully dissolved. Mélangez le sucre et l’eau dans une petite casserole. Faites chauffer doucement en remuant jusqu’à dissolution complète du sucre. Cool completely, then refrigerate in a clean jar. Laissez refroidir complètement, puis conservez au réfrigérateur dans un bocal propre. For richer syrup, use two parts sugar to one part water and label it as rich simple syrup. Pour un sirop plus riche, utilisez deux parts de sucre pour une part d’eau et indiquez qu’il s’agit d’un sirop simple riche. drink drinks"
+  },
+  {
+    "id": "take-a-bow",
+    "type": "drink",
+    "chapter_id": "drinks",
+    "chapter_order": 10,
+    "title": {
+      "en": "Take a Bow",
+      "fr": "Take a Bow"
+    },
+    "base_servings": 1,
+    "yield": {
+      "en": "1 cocktail",
+      "fr": "1 cocktail"
+    },
+    "time": {
+      "total": {
+        "quantity": 5,
+        "unit": "minutes"
+      },
+      "prep": {
+        "quantity": 5,
+        "unit": "minutes"
+      },
+      "cook": {
+        "quantity": 0,
+        "unit": "minutes"
+      }
+    },
+    "dietary": {
+      "dairy": {
+        "status": "free"
+      },
+      "gluten": {
+        "status": "free"
+      },
+      "peanuts": {
+        "status": "free"
+      },
+      "tree_nuts": {
+        "status": "free"
+      },
+      "soy": {
+        "status": "free"
+      },
+      "citrus": {
+        "status": "contains"
+      }
+    },
+    "seasonality": {
+      "best_seasons": [
+        "spring",
+        "summer"
+      ],
+      "best_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "notes": {
+        "en": "Best served very cold, especially in warm weather.\n",
+        "fr": "Meilleur servi très frais, surtout par temps chaud.\n"
+      }
+    },
+    "ingredients": [
+      {
+        "section": {
+          "en": "Cocktail",
+          "fr": "Cocktail"
+        }
+      },
+      {
+        "quantity": 3,
+        "unit": "oz",
+        "item": {
+          "en": "Port wine",
+          "fr": "Port"
+        },
+        "scaling": "linear"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "oz",
+        "item": {
+          "en": "lemon juice",
+          "fr": "jus de citron"
+        },
+        "scaling": "linear"
+      },
+      {
+        "quantity": 0.5,
+        "unit": "oz",
+        "item": {
+          "en": "strawberry shrub",
+          "fr": "vinaigre de fraise"
+        },
+        "scaling": "linear"
+      },
+      {
+        "quantity": 1,
+        "unit": "each",
+        "item": {
+          "en": "orange slice, for garnish",
+          "fr": "tranche d’orange, pour garnir"
+        },
+        "scaling": "linear"
+      }
+    ],
+    "steps": [
+      {
+        "en": "Fill a large wine glass with ice.\n",
+        "fr": "Remplissez un grand verre à vin de glaçons.\n"
+      },
+      {
+        "en": "Add the Prosecco, Aperol, and sparkling water.\n",
+        "fr": "Ajoutez le Prosecco, l’Aperol et l’eau gazeuse.\n"
+      },
+      {
+        "en": "Stir gently, garnish with the orange slice, and serve immediately.\n",
+        "fr": "Mélangez délicatement, garnissez avec la tranche d’orange et servez aussitôt.\n"
+      }
+    ],
+    "story": {
+      "en": "Add a short story here about where this drink came from, when you first made it, or why it belongs in the cookbook.\n",
+      "fr": "Ajoutez ici une courte histoire sur l’origine de cette boisson, la première fois que vous l’avez préparée ou pourquoi elle mérite sa place dans le livre.\n"
+    },
+    "chef_note": {
+      "en": "Add the sparkling ingredients gently so the drink stays lively. The glass, wine, and water should all be cold before mixing.\n",
+      "fr": "Ajoutez les ingrédients pétillants délicatement afin que la boisson reste vive. Le verre, le vin et l’eau doivent être bien froids avant le mélange.\n"
+    },
+    "notes": {
+      "en": "Adjust the ratio to taste. For a lighter drink, increase the sparkling water; for a stronger, more bitter drink, increase the Aperol slightly.\n",
+      "fr": "Ajustez les proportions selon votre goût. Pour une boisson plus légère, augmentez l’eau gazeuse ; pour une boisson plus amère et plus soutenue, augmentez légèrement l’Aperol.\n"
+    },
+    "seasonality_badge": "Spring",
+    "search_text": "Take a Bow Take a Bow 1 cocktail 1 cocktail free free free free free contains spring summer 5 6 7 8 9 Best served very cold, especially in warm weather. Meilleur servi très frais, surtout par temps chaud. Cocktail Cocktail 3 oz Port wine Port linear 0.5 oz lemon juice jus de citron linear 0.5 oz strawberry shrub vinaigre de fraise linear 1 each orange slice, for garnish tranche d’orange, pour garnir linear Fill a large wine glass with ice. Remplissez un grand verre à vin de glaçons. Add the Prosecco, Aperol, and sparkling water. Ajoutez le Prosecco, l’Aperol et l’eau gazeuse. Stir gently, garnish with the orange slice, and serve immediately. Mélangez délicatement, garnissez avec la tranche d’orange et servez aussitôt. Adjust the ratio to taste. For a lighter drink, increase the sparkling water; for a stronger, more bitter drink, increase the Aperol slightly. Ajustez les proportions selon votre goût. Pour une boisson plus légère, augmentez l’eau gazeuse ; pour une boisson plus amère et plus soutenue, augmentez légèrement l’Aperol. Add a short story here about where this drink came from, when you first made it, or why it belongs in the cookbook. Ajoutez ici une courte histoire sur l’origine de cette boisson, la première fois que vous l’avez préparée ou pourquoi elle mérite sa place dans le livre. Add the sparkling ingredients gently so the drink stays lively. The glass, wine, and water should all be cold before mixing. Ajoutez les ingrédients pétillants délicatement afin que la boisson reste vive. Le verre, le vin et l’eau doivent être bien froids avant le mélange. drink drinks"
+  },
+  {
+    "id": "whiskey-sour",
+    "type": "drink",
+    "chapter_id": "drinks",
+    "chapter_order": 20,
+    "title": {
+      "en": "Whiskey Sour",
+      "fr": "Whiskey sour"
+    },
+    "base_servings": 1,
+    "yield": {
+      "en": "1 cocktail",
+      "fr": "1 cocktail"
+    },
+    "recipe_links": [
+      {
+        "id": "simple-syrup",
+        "label": {
+          "en": "Simple Syrup",
+          "fr": "Sirop simple"
+        },
+        "relation": {
+          "en": "component",
+          "fr": "préparation de base"
+        }
+      }
+    ],
+    "dietary": {
+      "dairy": {
+        "status": "free"
+      },
+      "gluten": {
+        "status": "unknown"
+      },
+      "peanuts": {
+        "status": "free"
+      },
+      "tree_nuts": {
+        "status": "free"
+      },
+      "soy": {
+        "status": "free"
+      },
+      "citrus": {
+        "status": "contains"
+      }
+    },
+    "ingredients": [
+      {
+        "quantity": 2,
+        "unit": "oz",
+        "item": {
+          "en": "bourbon or rye whiskey",
+          "fr": "bourbon ou whisky de seigle"
+        },
+        "scaling": "linear"
+      },
+      {
+        "quantity": 0.75,
+        "unit": "oz",
+        "item": {
+          "en": "fresh lemon juice",
+          "fr": "jus de citron frais"
+        },
+        "scaling": "linear"
+      },
+      {
+        "quantity": 0.75,
+        "unit": "oz",
+        "item": {
+          "en": "simple syrup",
+          "fr": "sirop simple"
+        },
+        "scaling": "linear"
+      }
+    ],
+    "steps": [
+      {
+        "en": "Add the whiskey, lemon juice, and [[recipe:simple-syrup|simple syrup]] to a shaker with ice.\n",
+        "fr": "Ajoutez le whisky, le jus de citron et le [[recipe:simple-syrup|sirop simple]] dans un shaker rempli de glaçons.\n"
+      },
+      {
+        "en": "Shake hard until well chilled. Strain into a rocks glass over fresh ice.\n",
+        "fr": "Secouez vivement jusqu’à ce que le mélange soit bien froid. Filtrez dans un verre old fashioned sur de nouveaux glaçons.\n"
+      }
+    ],
+    "chef_note": {
+      "en": "The drink depends on balance. If the lemons are especially sharp, add a bar spoon more [[simple-syrup|simple syrup]].\n",
+      "fr": "L’équilibre est essentiel. Si les citrons sont particulièrement vifs, ajoutez une cuillère de bar supplémentaire de [[simple-syrup|sirop simple]].\n"
+    },
+    "search_text": "Whiskey Sour Whiskey sour 1 cocktail 1 cocktail free unknown free free free contains 2 oz bourbon or rye whiskey bourbon ou whisky de seigle linear 0.75 oz fresh lemon juice jus de citron frais linear 0.75 oz simple syrup sirop simple linear Add the whiskey, lemon juice, and [[recipe:simple-syrup|simple syrup]] to a shaker with ice. Ajoutez le whisky, le jus de citron et le [[recipe:simple-syrup|sirop simple]] dans un shaker rempli de glaçons. Shake hard until well chilled. Strain into a rocks glass over fresh ice. Secouez vivement jusqu’à ce que le mélange soit bien froid. Filtrez dans un verre old fashioned sur de nouveaux glaçons. The drink depends on balance. If the lemons are especially sharp, add a bar spoon more [[simple-syrup|simple syrup]]. L’équilibre est essentiel. Si les citrons sont particulièrement vifs, ajoutez une cuillère de bar supplémentaire de [[simple-syrup|sirop simple]]. simple-syrup Simple Syrup Sirop simple component préparation de base drink drinks"
+  },
+  {
+    "id": "aperol-spritz",
+    "type": "drink",
+    "title": {
+      "en": "Aperol Spritz",
+      "fr": "Spritz à l’Aperol"
+    },
+    "base_servings": 1,
+    "yield": {
+      "en": "1 cocktail",
+      "fr": "1 cocktail"
+    },
+    "time": {
+      "total": {
+        "quantity": 5,
+        "unit": "minutes"
+      },
+      "prep": {
+        "quantity": 5,
+        "unit": "minutes"
+      },
+      "cook": {
+        "quantity": 0,
+        "unit": "minutes"
+      }
+    },
+    "dietary": {
+      "dairy": {
+        "status": "free"
+      },
+      "gluten": {
+        "status": "free"
+      },
+      "peanuts": {
+        "status": "free"
+      },
+      "tree_nuts": {
+        "status": "free"
+      },
+      "soy": {
+        "status": "free"
+      },
+      "citrus": {
+        "status": "contains",
+        "adaptation": {
+          "en": "Omit the orange garnish.",
+          "fr": "Omettez la garniture à l’orange."
+        }
+      }
+    },
+    "seasonality": {
+      "best_seasons": [
+        "spring",
+        "summer"
+      ],
+      "best_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "peak_ingredients": [
+        "orange"
+      ],
+      "notes": {
+        "en": "Best served very cold, especially in warm weather.\n",
+        "fr": "Meilleur servi très frais, surtout par temps chaud.\n"
+      }
+    },
+    "ingredients": [
+      {
+        "section": {
+          "en": "Cocktail",
+          "fr": "Cocktail"
+        }
+      },
+      {
+        "quantity": 3,
+        "unit": "oz",
+        "item": {
+          "en": "Prosecco",
+          "fr": "Prosecco"
+        },
+        "scaling": "linear"
+      },
+      {
+        "quantity": 2,
+        "unit": "oz",
+        "item": {
+          "en": "Aperol",
+          "fr": "Aperol"
+        },
+        "scaling": "linear"
+      },
+      {
+        "quantity": 1,
+        "unit": "oz",
+        "item": {
+          "en": "sparkling water",
+          "fr": "eau gazeuse"
+        },
+        "scaling": "linear"
+      },
+      {
+        "quantity": 1,
+        "unit": "each",
+        "item": {
+          "en": "orange slice, for garnish",
+          "fr": "tranche d’orange, pour garnir"
+        },
+        "scaling": "linear"
+      }
+    ],
+    "steps": [
+      {
+        "en": "Fill a large wine glass with ice.\n",
+        "fr": "Remplissez un grand verre à vin de glaçons.\n"
+      },
+      {
+        "en": "Add the Prosecco, Aperol, and sparkling water.\n",
+        "fr": "Ajoutez le Prosecco, l’Aperol et l’eau gazeuse.\n"
+      },
+      {
+        "en": "Stir gently, garnish with the orange slice, and serve immediately.\n",
+        "fr": "Mélangez délicatement, garnissez avec la tranche d’orange et servez aussitôt.\n"
+      }
+    ],
+    "story": {
+      "en": "Add a short story here about where this drink came from, when you first made it, or why it belongs in the cookbook.\n",
+      "fr": "Ajoutez ici une courte histoire sur l’origine de cette boisson, la première fois que vous l’avez préparée ou pourquoi elle mérite sa place dans le livre.\n"
+    },
+    "chef_note": {
+      "en": "Add the sparkling ingredients gently so the drink stays lively. The glass, wine, and water should all be cold before mixing.\n",
+      "fr": "Ajoutez les ingrédients pétillants délicatement afin que la boisson reste vive. Le verre, le vin et l’eau doivent être bien froids avant le mélange.\n"
+    },
+    "notes": {
+      "en": "Adjust the ratio to taste. For a lighter drink, increase the sparkling water; for a stronger, more bitter drink, increase the Aperol slightly.\n",
+      "fr": "Ajustez les proportions selon votre goût. Pour une boisson plus légère, augmentez l’eau gazeuse ; pour une boisson plus amère et plus soutenue, augmentez légèrement l’Aperol.\n"
+    },
+    "chapter_id": "drinks",
+    "chapter_order": 9999,
+    "seasonality_badge": "Spring",
+    "search_text": "Aperol Spritz Spritz à l’Aperol 1 cocktail 1 cocktail free free free free free contains Omit the orange garnish. Omettez la garniture à l’orange. spring summer 5 6 7 8 9 orange Best served very cold, especially in warm weather. Meilleur servi très frais, surtout par temps chaud. Cocktail Cocktail 3 oz Prosecco Prosecco linear 2 oz Aperol Aperol linear 1 oz sparkling water eau gazeuse linear 1 each orange slice, for garnish tranche d’orange, pour garnir linear Fill a large wine glass with ice. Remplissez un grand verre à vin de glaçons. Add the Prosecco, Aperol, and sparkling water. Ajoutez le Prosecco, l’Aperol et l’eau gazeuse. Stir gently, garnish with the orange slice, and serve immediately. Mélangez délicatement, garnissez avec la tranche d’orange et servez aussitôt. Adjust the ratio to taste. For a lighter drink, increase the sparkling water; for a stronger, more bitter drink, increase the Aperol slightly. Ajustez les proportions selon votre goût. Pour une boisson plus légère, augmentez l’eau gazeuse ; pour une boisson plus amère et plus soutenue, augmentez légèrement l’Aperol. Add a short story here about where this drink came from, when you first made it, or why it belongs in the cookbook. Ajoutez ici une courte histoire sur l’origine de cette boisson, la première fois que vous l’avez préparée ou pourquoi elle mérite sa place dans le livre. Add the sparkling ingredients gently so the drink stays lively. The glass, wine, and water should all be cold before mixing. Ajoutez les ingrédients pétillants délicatement afin que la boisson reste vive. Le verre, le vin et l’eau doivent être bien froids avant le mélange. drink drinks"
+  },
+  {
+    "id": "salmon-herb-sauce",
+    "chapter_id": "seafood",
+    "chapter_order": 10,
+    "type": "food",
+    "title": {
+      "en": "Salmon with Warm Herb-Olive Sauce",
+      "fr": "Saumon, sauce tiède aux herbes et aux olives"
+    },
+    "subtitle": {
+      "en": "A dairy-free, citrus-free sauce for roasted or pan-seared salmon.",
+      "fr": "Une sauce sans produits laitiers ni agrumes pour le saumon rôti ou poêlé."
+    },
+    "base_servings": 4,
+    "yield": {
+      "en": "enough sauce for four fillets",
+      "fr": "assez de sauce pour quatre filets"
+    },
+    "prep_time": "15 minutes",
+    "cook_time": "12 minutes",
+    "dietary": {
+      "dairy": {
+        "status": "free"
+      },
+      "gluten": {
+        "status": "free"
+      },
+      "peanuts": {
+        "status": "free"
+      },
+      "tree_nuts": {
+        "status": "free"
+      },
+      "soy": {
+        "status": "free"
+      },
+      "citrus": {
+        "status": "free"
+      }
+    },
+    "seasonality": {
+      "best_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "best_seasons": [
+        "spring",
+        "summer"
+      ],
+      "peak_ingredients": [
+        "parsley",
+        "chives"
+      ],
+      "notes": {
+        "en": "Best when fresh herbs are abundant and vibrant.",
+        "fr": "Idéal lorsque les herbes fraîches sont abondantes et parfumées."
+      }
+    },
+    "tags": [
+      "seafood",
+      "weeknight",
+      "elegant"
+    ],
+    "ingredients": [
+      {
+        "quantity": 4,
+        "unit": "pieces",
+        "item": {
+          "en": "salmon fillets",
+          "fr": "filets de saumon"
+        },
+        "scaling": "linear",
+        "index": "salmon"
+      },
+      {
+        "quantity": 60,
+        "unit": "ml",
+        "item": {
+          "en": "extra-virgin olive oil",
+          "fr": "huile d’olive extra-vierge"
+        },
+        "scaling": "linear",
+        "index": "olive oil"
+      },
+      {
+        "quantity": 2,
+        "unit": "tbsp",
+        "item": {
+          "en": "chopped parsley",
+          "fr": "persil haché"
+        },
+        "scaling": "linear",
+        "index": "parsley"
+      },
+      {
+        "quantity": 1,
+        "unit": "tbsp",
+        "item": {
+          "en": "chopped chives",
+          "fr": "ciboulette ciselée"
+        },
+        "scaling": "linear",
+        "index": "chives"
+      },
+      {
+        "quantity": 35,
+        "unit": "g",
+        "item": {
+          "en": "green olives, finely chopped",
+          "fr": "olives vertes, finement hachées"
+        },
+        "scaling": "linear",
+        "index": "olives"
+      },
+      {
+        "quantity": 1,
+        "unit": "small",
+        "item": {
+          "en": "shallot, minced",
+          "fr": "échalote, finement ciselée"
+        },
+        "scaling": "linear",
+        "index": "shallot"
+      }
+    ],
+    "steps": [
+      {
+        "en": "Season the salmon and cook it until just opaque in the center.",
+        "fr": "Assaisonnez le saumon et cuisez-le jusqu’à ce qu’il soit juste opaque au centre."
+      },
+      {
+        "en": "Warm the olive oil gently with the shallot. Do not let it fry hard.",
+        "fr": "Faites tiédir l’huile d’olive avec l’échalote, sans laisser frire fortement."
+      },
+      {
+        "en": "Stir in the olives and herbs off the heat.",
+        "fr": "Hors du feu, ajoutez les olives et les herbes."
+      },
+      {
+        "en": "Spoon the warm sauce over the salmon just before serving.",
+        "fr": "Nappez le saumon de sauce tiède juste avant de servir."
+      }
+    ],
+    "notes": {
+      "en": "This sauce is intentionally gentle. If scaling up, taste before increasing the shallot aggressively.",
+      "fr": "Cette sauce est volontairement délicate. Si vous augmentez les quantités, goûtez avant d’ajouter trop d’échalote."
+    },
+    "wine_pairings": [
+      {
+        "wine": {
+          "en": "Sancerre or other Sauvignon Blanc",
+          "fr": "Sancerre ou autre Sauvignon blanc"
+        },
+        "style": "white",
+        "region": "Loire Valley",
+        "notes": {
+          "en": "The herbal profile works well with parsley and chives, while the acidity keeps the salmon bright without needing citrus in the dish.",
+          "fr": "Le profil herbacé accompagne bien le persil et la ciboulette, tandis que l’acidité apporte de la fraîcheur au saumon sans ajouter d’agrumes au plat."
+        }
+      },
+      {
+        "wine": {
+          "en": "Lightly oaked Chardonnay",
+          "fr": "Chardonnay légèrement boisé"
+        },
+        "style": "white",
+        "region": "Burgundy or cool-climate New World",
+        "notes": {
+          "en": "Choose a restrained Chardonnay when the salmon is roasted or pan-seared and you want a rounder pairing.",
+          "fr": "Choisissez un Chardonnay sobre lorsque le saumon est rôti ou poêlé et que vous souhaitez un accord plus rond."
+        }
+      }
+    ],
+    "photos": [
+      {
+        "role": "hero",
+        "path": "images/recipes/salmon-herb-sauce.jpg",
+        "caption": {
+          "en": "A dairy-free herb sauce keeps salmon bright without citrus or soy.",
+          "fr": "Une sauce aux herbes sans produits laitiers apporte de la fraîcheur au saumon sans agrumes ni soja."
+        },
+        "alt": {
+          "en": "A plated salmon fillet with green herb sauce.",
+          "fr": "Un filet de saumon servi avec une sauce verte aux herbes."
+        },
+        "layout": "full"
+      }
+    ],
+    "photo_groups": [
+      {
+        "layout": "text_left",
+        "text": {
+          "en": "Serving note: spoon the sauce over the salmon at the last moment so the herbs stay vivid and fresh.",
+          "fr": "Conseil de service : nappez le saumon au dernier moment afin que les herbes restent vives et fraîches."
+        },
+        "photo": {
+          "path": "images/recipes/salmon-herb-sauce.jpg",
+          "caption": {
+            "en": "Warm herb-olive sauce over salmon.",
+            "fr": "Sauce tiède aux herbes et aux olives sur le saumon."
+          },
+          "alt": {
+            "en": "A salmon fillet topped with green herb sauce.",
+            "fr": "Un filet de saumon nappé d’une sauce verte aux herbes."
+          }
+        }
+      }
+    ],
+    "seasonality_badge": "Spring",
+    "search_text": "Salmon with Warm Herb-Olive Sauce Saumon, sauce tiède aux herbes et aux olives enough sauce for four fillets assez de sauce pour quatre filets free free free free free free 4 5 6 7 8 9 spring summer parsley chives Best when fresh herbs are abundant and vibrant. Idéal lorsque les herbes fraîches sont abondantes et parfumées. 4 pieces salmon fillets filets de saumon linear salmon 60 ml extra-virgin olive oil huile d’olive extra-vierge linear olive oil 2 tbsp chopped parsley persil haché linear parsley 1 tbsp chopped chives ciboulette ciselée linear chives 35 g green olives, finely chopped olives vertes, finement hachées linear olives 1 small shallot, minced échalote, finement ciselée linear shallot Season the salmon and cook it until just opaque in the center. Assaisonnez le saumon et cuisez-le jusqu’à ce qu’il soit juste opaque au centre. Warm the olive oil gently with the shallot. Do not let it fry hard. Faites tiédir l’huile d’olive avec l’échalote, sans laisser frire fortement. Stir in the olives and herbs off the heat. Hors du feu, ajoutez les olives et les herbes. Spoon the warm sauce over the salmon just before serving. Nappez le saumon de sauce tiède juste avant de servir. This sauce is intentionally gentle. If scaling up, taste before increasing the shallot aggressively. Cette sauce est volontairement délicate. Si vous augmentez les quantités, goûtez avant d’ajouter trop d’échalote. Sancerre or other Sauvignon Blanc Sancerre ou autre Sauvignon blanc white Loire Valley The herbal profile works well with parsley and chives, while the acidity keeps the salmon bright without needing citrus in the dish. Le profil herbacé accompagne bien le persil et la ciboulette, tandis que l’acidité apporte de la fraîcheur au saumon sans ajouter d’agrumes au plat. Lightly oaked Chardonnay Chardonnay légèrement boisé white Burgundy or cool-climate New World Choose a restrained Chardonnay when the salmon is roasted or pan-seared and you want a rounder pairing. Choisissez un Chardonnay sobre lorsque le saumon est rôti ou poêlé et que vous souhaitez un accord plus rond. food seafood"
+  },
+  {
+    "id": "carrot-ginger-soup",
+    "chapter_id": "soups",
+    "chapter_order": 10,
+    "type": "food",
+    "title": {
+      "en": "Carrot Ginger Coconut Soup",
+      "fr": "Soupe carotte, gingembre et lait de coco"
+    },
+    "subtitle": {
+      "en": "Silky, warming, and dairy-free.",
+      "fr": "Soyeuse, réconfortante et sans produits laitiers."
+    },
+    "base_servings": 4,
+    "yield": {
+      "en": "about 2 quarts",
+      "fr": "environ 2 litres"
+    },
+    "prep_time": "20 minutes",
+    "cook_time": "35 minutes",
+    "dietary": {
+      "dairy": {
+        "status": "free"
+      },
+      "gluten": {
+        "status": "free"
+      },
+      "peanuts": {
+        "status": "free"
+      },
+      "tree_nuts": {
+        "status": "free"
+      },
+      "soy": {
+        "status": "free"
+      },
+      "citrus": {
+        "status": "free"
+      }
+    },
+    "seasonality": {
+      "best_months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "best_seasons": [
+        "fall",
+        "winter"
+      ],
+      "peak_ingredients": [
+        "carrots",
+        "ginger"
+      ],
+      "notes": {
+        "en": "Best in cool weather, when carrots are sweet and soups feel especially welcome.",
+        "fr": "Idéale par temps frais, lorsque les carottes sont sucrées et les soupes particulièrement réconfortantes."
+      }
+    },
+    "story": {
+      "en": "This recipe began as part of our Small Plates tradition, where everyone brought a small dish and paired it with a wine.\n",
+      "fr": "Cette recette est née de notre tradition des petites assiettes, où chacun apportait un petit plat accompagné d’un vin.\n"
+    },
+    "tags": [
+      "soup",
+      "vegetarian",
+      "make-ahead"
+    ],
+    "ingredients": [
+      {
+        "quantity": 900,
+        "unit": "g",
+        "item": {
+          "en": "carrots, peeled and sliced",
+          "fr": "carottes, épluchées et coupées en rondelles"
+        },
+        "scaling": "linear",
+        "index": "carrots"
+      },
+      {
+        "quantity": 25,
+        "unit": "g",
+        "item": {
+          "en": "fresh ginger, peeled and sliced",
+          "fr": "gingembre frais, pelé et émincé"
+        },
+        "scaling": "linear",
+        "index": "ginger"
+      },
+      {
+        "quantity": 1,
+        "unit": "medium",
+        "item": {
+          "en": "yellow onion, sliced",
+          "fr": "oignon jaune, émincé"
+        },
+        "scaling": "linear",
+        "index": "onion"
+      },
+      {
+        "quantity": 700,
+        "unit": "ml",
+        "item": {
+          "en": "vegetable or chicken stock",
+          "fr": "bouillon de légumes ou de volaille"
+        },
+        "scaling": "linear",
+        "index": "stock"
+      },
+      {
+        "quantity": 400,
+        "unit": "ml",
+        "item": {
+          "en": "coconut milk",
+          "fr": "lait de coco"
+        },
+        "scaling": "linear",
+        "index": "coconut milk"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": {
+          "en": "kosher salt, plus more to taste",
+          "fr": "sel kasher, plus au goût"
+        },
+        "scaling": "to_taste",
+        "index": "salt"
+      }
+    ],
+    "steps": [
+      {
+        "en": "Warm a little oil in a heavy pot over medium heat. Add the onion and cook until soft but not browned.",
+        "fr": "Faites chauffer un peu d’huile dans une cocotte à feu moyen. Ajoutez l’oignon et faites-le suer sans coloration."
+      },
+      {
+        "en": "Add the carrots and ginger, season lightly, and stir for two minutes.",
+        "fr": "Ajoutez les carottes et le gingembre, salez légèrement, puis mélangez pendant deux minutes."
+      },
+      {
+        "en": "Add the stock, bring to a simmer, and cook until the carrots are completely tender.",
+        "fr": "Ajoutez le bouillon, portez à frémissement et laissez cuire jusqu’à ce que les carottes soient parfaitement tendres."
+      },
+      {
+        "en": "Blend until very smooth. Add the coconut milk near the end and blend again. Adjust seasoning.",
+        "fr": "Mixez jusqu’à obtenir une texture très lisse. Ajoutez le lait de coco à la fin, mixez de nouveau et rectifiez l’assaisonnement."
+      }
+    ],
+    "notes": {
+      "en": "For the smoothest texture, cook the carrots longer than you think and blend in batches if needed.",
+      "fr": "Pour une texture parfaitement lisse, prolongez la cuisson des carottes et mixez en plusieurs fois si nécessaire."
+    },
+    "wine_pairings": [
+      {
+        "wine": {
+          "en": "Viognier or white Rhône blend",
+          "fr": "Viognier ou assemblage blanc du Rhône"
+        },
+        "style": "white",
+        "region": "Rhône Valley",
+        "notes": {
+          "en": "Look for a medium-bodied white with stone-fruit aroma and enough texture to echo the coconut milk without fighting the ginger.",
+          "fr": "Choisissez un blanc de corps moyen, aux arômes de fruits à noyau, avec assez de texture pour accompagner le lait de coco sans heurter le gingembre."
+        }
+      },
+      {
+        "wine": {
+          "en": "Off-dry Chenin Blanc",
+          "fr": "Chenin blanc demi-sec"
+        },
+        "style": "white",
+        "region": "Loire Valley",
+        "notes": {
+          "en": "A barely off-dry Chenin can handle the ginger and the natural sweetness of the carrots.",
+          "fr": "Un Chenin légèrement demi-sec accompagne bien le gingembre et la douceur naturelle des carottes."
+        }
+      }
+    ],
+    "photos": [
+      {
+        "role": "hero",
+        "path": "images/recipes/carrot-ginger-soup.jpg",
+        "caption": {
+          "en": "Carrot ginger coconut soup, finished with coconut milk.",
+          "fr": "Soupe carotte-gingembre au lait de coco."
+        },
+        "alt": {
+          "en": "A bowl of orange carrot ginger soup with a smooth texture.",
+          "fr": "Un bol de soupe orange carotte-gingembre à la texture lisse."
+        },
+        "layout": "full"
+      },
+      {
+        "role": "process",
+        "path": "images/step-by-step/carrot-ginger-soup-blending.jpg",
+        "caption": {
+          "en": "Blend only once the carrots are completely tender.",
+          "fr": "Mixez seulement lorsque les carottes sont parfaitement tendres."
+        },
+        "alt": {
+          "en": "A blender jar filled with cooked carrot soup before blending.",
+          "fr": "Un bol de blender rempli de soupe de carottes cuite avant mixage."
+        },
+        "after_step": 4,
+        "layout": "medium"
+      }
+    ],
+    "photo_groups": [
+      {
+        "layout": "two_up",
+        "photos": [
+          {
+            "path": "images/step-by-step/carrot-ginger-soup-before-blending.jpg",
+            "caption": {
+              "en": "Before blending: the carrots should be completely tender.",
+              "fr": "Avant de mixer : les carottes doivent être parfaitement tendres."
+            },
+            "alt": {
+              "en": "Cooked carrots and broth in a pot before blending.",
+              "fr": "Carottes cuites et bouillon dans une cocotte avant mixage."
+            }
+          },
+          {
+            "path": "images/step-by-step/carrot-ginger-soup-after-blending.jpg",
+            "caption": {
+              "en": "After blending: the soup should be smooth and glossy.",
+              "fr": "Après mixage : la soupe doit être lisse et brillante."
+            },
+            "alt": {
+              "en": "Smooth orange carrot soup after blending.",
+              "fr": "Soupe de carottes orange et lisse après mixage."
+            }
+          }
+        ]
+      },
+      {
+        "layout": "text_right",
+        "text": {
+          "en": "Texture note: cook the carrots longer than you think. If they resist the spoon at all, the finished soup can taste grainy rather than silky.",
+          "fr": "Note de texture : faites cuire les carottes plus longtemps que vous ne le pensez. Si elles résistent à la cuillère, la soupe peut rester granuleuse au lieu d’être soyeuse."
+        },
+        "photo": {
+          "path": "images/step-by-step/carrot-ginger-soup-blending.jpg",
+          "caption": {
+            "en": "Blend only once the carrots are fully tender.",
+            "fr": "Mixez seulement lorsque les carottes sont parfaitement tendres."
+          },
+          "alt": {
+            "en": "Soup in a blender jar before blending.",
+            "fr": "Soupe dans un bol de blender avant mixage."
+          }
+        }
+      }
+    ],
+    "seasonality_badge": "Fall",
+    "search_text": "Carrot Ginger Coconut Soup Soupe carotte, gingembre et lait de coco about 2 quarts environ 2 litres free free free free free free 10 11 12 1 2 3 fall winter carrots ginger Best in cool weather, when carrots are sweet and soups feel especially welcome. Idéale par temps frais, lorsque les carottes sont sucrées et les soupes particulièrement réconfortantes. 900 g carrots, peeled and sliced carottes, épluchées et coupées en rondelles linear carrots 25 g fresh ginger, peeled and sliced gingembre frais, pelé et émincé linear ginger 1 medium yellow onion, sliced oignon jaune, émincé linear onion 700 ml vegetable or chicken stock bouillon de légumes ou de volaille linear stock 400 ml coconut milk lait de coco linear coconut milk 1 tsp kosher salt, plus more to taste sel kasher, plus au goût to_taste salt Warm a little oil in a heavy pot over medium heat. Add the onion and cook until soft but not browned. Faites chauffer un peu d’huile dans une cocotte à feu moyen. Ajoutez l’oignon et faites-le suer sans coloration. Add the carrots and ginger, season lightly, and stir for two minutes. Ajoutez les carottes et le gingembre, salez légèrement, puis mélangez pendant deux minutes. Add the stock, bring to a simmer, and cook until the carrots are completely tender. Ajoutez le bouillon, portez à frémissement et laissez cuire jusqu’à ce que les carottes soient parfaitement tendres. Blend until very smooth. Add the coconut milk near the end and blend again. Adjust seasoning. Mixez jusqu’à obtenir une texture très lisse. Ajoutez le lait de coco à la fin, mixez de nouveau et rectifiez l’assaisonnement. For the smoothest texture, cook the carrots longer than you think and blend in batches if needed. Pour une texture parfaitement lisse, prolongez la cuisson des carottes et mixez en plusieurs fois si nécessaire. This recipe began as part of our Small Plates tradition, where everyone brought a small dish and paired it with a wine. Cette recette est née de notre tradition des petites assiettes, où chacun apportait un petit plat accompagné d’un vin. Viognier or white Rhône blend Viognier ou assemblage blanc du Rhône white Rhône Valley Look for a medium-bodied white with stone-fruit aroma and enough texture to echo the coconut milk without fighting the ginger. Choisissez un blanc de corps moyen, aux arômes de fruits à noyau, avec assez de texture pour accompagner le lait de coco sans heurter le gingembre. Off-dry Chenin Blanc Chenin blanc demi-sec white Loire Valley A barely off-dry Chenin can handle the ginger and the natural sweetness of the carrots. Un Chenin légèrement demi-sec accompagne bien le gingembre et la douceur naturelle des carottes. food soups"
+  },
+  {
+    "id": "gazpacho",
+    "type": "food",
+    "chapter_id": "soups",
+    "chapter_order": 10,
+    "title": {
+      "en": "Gaspacho",
+      "fr": "Gaspacho"
+    },
+    "subtitle": {
+      "en": "Celebrate summer with this refreshing, dairy-free soup.",
+      "fr": "Célébrez l’été avec cette soupe rafraîchissante sans produits laitiers."
+    },
+    "base_servings": 4,
+    "yield": {
+      "en": "about 2 quarts",
+      "fr": "environ 2 litres"
+    },
+    "prep_time": "20 minutes",
+    "cook_time": "35 minutes",
+    "dietary": {
+      "dairy": {
+        "status": "free"
+      },
+      "gluten": {
+        "status": "free"
+      },
+      "peanuts": {
+        "status": "free"
+      },
+      "tree_nuts": {
+        "status": "free"
+      },
+      "soy": {
+        "status": "free"
+      }
+    },
+    "citrus": {
+      "status": "adaptable",
+      "adaptation": {
+        "en": "Omit the lime juice and use a splash of sherry vinegar instead.",
+        "fr": "Omettez le jus de citron vert et remplacez-le par un trait de vinaigre de Xérès.",
+        "seasonality": null
+      },
+      "best_months": [
+        5,
+        6,
+        7
+      ],
+      "best_seasons": [
+        "summer"
+      ],
+      "peak_ingredients": [
+        "carrots",
+        "ginger"
+      ],
+      "notes": {
+        "en": "Best in cool weather, when carrots are sweet and soups feel especially welcome.",
+        "fr": "Idéale par temps frais, lorsque les carottes sont sucrées et les soupes particulièrement réconfortantes."
+      }
+    },
+    "tags": [
+      "soup",
+      "vegetarian",
+      "make-ahead"
+    ],
+    "ingredients": [
+      {
+        "quantity": 0.5,
+        "unit": "kg",
+        "item": {
+          "en": "avocados, peeled and pitted",
+          "fr": "avocats, épluchés et dénoyautés"
+        },
+        "scaling": "linear",
+        "index": "avocados"
+      },
+      {
+        "quantity": 350,
+        "unit": "g",
+        "item": {
+          "en": "tomatoes, peeled and chopped",
+          "fr": "tomates, épluchées et coupées en dés"
+        },
+        "scaling": "linear",
+        "index": "tomatoes"
+      },
+      {
+        "quantity": 1,
+        "unit": "each",
+        "item": {
+          "en": "jalapeño pepper",
+          "fr": "piment jalapeño"
+        },
+        "scaling": "linear",
+        "index": "jalapeño"
+      },
+      {
+        "quantity": 1,
+        "unit": "each",
+        "item": {
+          "en": "English cucumber, roughly chopped",
+          "fr": "concombre anglais, grossièrement coupé"
+        },
+        "scaling": "linear",
+        "index": "cucumber"
+      },
+      {
+        "quantity": 1,
+        "unit": "each",
+        "item": {
+          "en": "garlic clove",
+          "fr": "gousse d’ail"
+        },
+        "scaling": "to_taste"
+      },
+      {
+        "quantity": 1,
+        "unit": "medium",
+        "item": {
+          "en": "red onion, rough chopped",
+          "fr": "oignon rouge, grossièrement coupé"
+        },
+        "scaling": "linear",
+        "index": "red onion"
+      },
+      {
+        "quantity": 1,
+        "unit": "each",
+        "item": {
+          "en": "red bell pepper, rough chopped",
+          "fr": "poivron rouge, grossièrement coupé"
+        },
+        "scaling": "linear",
+        "index": "stock"
+      },
+      {
+        "quantity": 10,
+        "unit": "ml",
+        "item": {
+          "en": "balsamic vinegar",
+          "fr": "vinaigre balsamique"
+        },
+        "scaling": "linear",
+        "index": "balsamic vinegar"
+      },
+      {
+        "quantity": 1,
+        "unit": "tsp",
+        "item": {
+          "en": "kosher salt, plus more to taste",
+          "fr": "sel kasher, plus au goût"
+        },
+        "scaling": "to_taste",
+        "index": "salt"
+      },
+      {
+        "quantity": 10,
+        "unit": "ml",
+        "item": {
+          "en": "Worcestershire sauce",
+          "fr": "sauce Worcestershire"
+        },
+        "scaling": "linear",
+        "index": "Worcestershire sauce"
+      }
+    ],
+    "steps": [
+      {
+        "en": "Skin the tomatoes. Fill a 6-quart pot halfway with water and bring it to a boil. Prepare an ice bath large enough to submerge 2 to 3 tomatoes. Make an “X” with a paring knife on the bottom of each tomato.\nSubmerge the tomatoes in the boiling water for 15 seconds, then remove and immediately transfer them to the ice bath for 1 minute. Remove and pat dry.\nPeel, core, and seed the tomatoes. When seeding, place the seeds and pulp over a bowl and pass them through a fine-mesh strainer. Press to extract as much juice as possible. Use the tomato juice to bring the total amount of juice to 1 cup.\n",
+        "fr": "Pelez les tomates. Remplissez une casserole de 6 litres à moitié d’eau et portez à ébullition. Préparez un bain de glace suffisamment grand pour immerger 2 à 3 tomates. Faites un « X » avec un couteau d’office sur le fond des tomates. Plongez les tomates dans l’eau bouillante pendant 15 secondes, retirez-les et transférez-les immédiatement dans le bain de glace pendant 1 minute. Retirez-les et séchez-les. Pelez, épépinez et retirez le cœur. Pour l’épluchage, placez les graines et la pulpe au-dessus d’un bol et passez-les au tamis fin. Pressez autant de jus que possible. Utilisez le jus de tomate pour obtenir un total d’1 tasse de jus.\n"
+      },
+      {
+        "en": "Add the carrots and ginger, season lightly, and stir for two minutes.",
+        "fr": "Ajoutez les carottes et le gingembre, salez légèrement, puis mélangez pendant deux minutes."
+      },
+      {
+        "en": "Add the stock, bring to a simmer, and cook until the carrots are completely tender.",
+        "fr": "Ajoutez le bouillon, portez à frémissement et laissez cuire jusqu’à ce que les carottes soient parfaitement tendres."
+      },
+      {
+        "en": "Blend until very smooth. Add the coconut milk near the end and blend again. Adjust seasoning.",
+        "fr": "Mixez jusqu’à obtenir une texture très lisse. Ajoutez le lait de coco à la fin, mixez de nouveau et rectifiez l’assaisonnement."
+      }
+    ],
+    "notes": {
+      "en": "For the smoothest texture, cook the carrots longer than you think and blend in batches if needed.",
+      "fr": "Pour une texture parfaitement lisse, prolongez la cuisson des carottes et mixez en plusieurs fois si nécessaire."
+    },
+    "wine_pairings": [
+      {
+        "wine": {
+          "en": "Viognier or white Rhône blend",
+          "fr": "Viognier ou assemblage blanc du Rhône"
+        },
+        "style": "white",
+        "region": "Rhône Valley",
+        "notes": {
+          "en": "Look for a medium-bodied white with stone-fruit aroma and enough texture to echo the coconut milk without fighting the ginger.",
+          "fr": "Choisissez un blanc de corps moyen, aux arômes de fruits à noyau, avec assez de texture pour accompagner le lait de coco sans heurter le gingembre."
+        }
+      },
+      {
+        "wine": {
+          "en": "Off-dry Chenin Blanc",
+          "fr": "Chenin blanc demi-sec"
+        },
+        "style": "white",
+        "region": "Loire Valley",
+        "notes": {
+          "en": "A barely off-dry Chenin can handle the ginger and the natural sweetness of the carrots.",
+          "fr": "Un Chenin légèrement demi-sec accompagne bien le gingembre et la douceur naturelle des carottes."
+        }
+      }
+    ],
+    "photos": [
+      {
+        "role": "hero",
+        "path": "images/recipes/carrot-ginger-soup.jpg",
+        "caption": {
+          "en": "Carrot ginger coconut soup, finished with coconut milk.",
+          "fr": "Soupe carotte-gingembre au lait de coco."
+        },
+        "alt": {
+          "en": "A bowl of orange carrot ginger soup with a smooth texture.",
+          "fr": "Un bol de soupe orange carotte-gingembre à la texture lisse."
+        },
+        "layout": "full"
+      },
+      {
+        "role": "process",
+        "path": "images/step-by-step/carrot-ginger-soup-blending.jpg",
+        "caption": {
+          "en": "Blend only once the carrots are completely tender.",
+          "fr": "Mixez seulement lorsque les carottes sont parfaitement tendres."
+        },
+        "alt": {
+          "en": "A blender jar filled with cooked carrot soup before blending.",
+          "fr": "Un bol de blender rempli de soupe de carottes cuite avant mixage."
+        },
+        "after_step": 4,
+        "layout": "medium"
+      }
+    ],
+    "photo_groups": [
+      {
+        "layout": "two_up",
+        "photos": [
+          {
+            "path": "images/step-by-step/carrot-ginger-soup-before-blending.jpg",
+            "caption": {
+              "en": "Before blending: the carrots should be completely tender.",
+              "fr": "Avant de mixer : les carottes doivent être parfaitement tendres."
+            },
+            "alt": {
+              "en": "Cooked carrots and broth in a pot before blending.",
+              "fr": "Carottes cuites et bouillon dans une cocotte avant mixage."
+            }
+          },
+          {
+            "path": "images/step-by-step/carrot-ginger-soup-after-blending.jpg",
+            "caption": {
+              "en": "After blending: the soup should be smooth and glossy.",
+              "fr": "Après mixage : la soupe doit être lisse et brillante."
+            },
+            "alt": {
+              "en": "Smooth orange carrot soup after blending.",
+              "fr": "Soupe de carottes orange et lisse après mixage."
+            }
+          }
+        ]
+      },
+      {
+        "layout": "text_right",
+        "text": {
+          "en": "Texture note: cook the carrots longer than you think. If they resist the spoon at all, the finished soup can taste grainy rather than silky.",
+          "fr": "Note de texture : faites cuire les carottes plus longtemps que vous ne le pensez. Si elles résistent à la cuillère, la soupe peut rester granuleuse au lieu d’être soyeuse."
+        },
+        "photo": {
+          "path": "images/step-by-step/carrot-ginger-soup-blending.jpg",
+          "caption": {
+            "en": "Blend only once the carrots are fully tender.",
+            "fr": "Mixez seulement lorsque les carottes sont parfaitement tendres."
+          },
+          "alt": {
+            "en": "Soup in a blender jar before blending.",
+            "fr": "Soupe dans un bol de blender avant mixage."
+          }
+        }
+      }
+    ],
+    "search_text": "Gaspacho Gaspacho about 2 quarts environ 2 litres free free free free free 0.5 kg avocados, peeled and pitted avocats, épluchés et dénoyautés linear avocados 350 g tomatoes, peeled and chopped tomates, épluchées et coupées en dés linear tomatoes 1 each jalapeño pepper piment jalapeño linear jalapeño 1 each English cucumber, roughly chopped concombre anglais, grossièrement coupé linear cucumber 1 each garlic clove gousse d’ail to_taste 1 medium red onion, rough chopped oignon rouge, grossièrement coupé linear red onion 1 each red bell pepper, rough chopped poivron rouge, grossièrement coupé linear stock 10 ml balsamic vinegar vinaigre balsamique linear balsamic vinegar 1 tsp kosher salt, plus more to taste sel kasher, plus au goût to_taste salt 10 ml Worcestershire sauce sauce Worcestershire linear Worcestershire sauce Skin the tomatoes. Fill a 6-quart pot halfway with water and bring it to a boil. Prepare an ice bath large enough to submerge 2 to 3 tomatoes. Make an “X” with a paring knife on the bottom of each tomato.\nSubmerge the tomatoes in the boiling water for 15 seconds, then remove and immediately transfer them to the ice bath for 1 minute. Remove and pat dry.\nPeel, core, and seed the tomatoes. When seeding, place the seeds and pulp over a bowl and pass them through a fine-mesh strainer. Press to extract as much juice as possible. Use the tomato juice to bring the total amount of juice to 1 cup. Pelez les tomates. Remplissez une casserole de 6 litres à moitié d’eau et portez à ébullition. Préparez un bain de glace suffisamment grand pour immerger 2 à 3 tomates. Faites un « X » avec un couteau d’office sur le fond des tomates. Plongez les tomates dans l’eau bouillante pendant 15 secondes, retirez-les et transférez-les immédiatement dans le bain de glace pendant 1 minute. Retirez-les et séchez-les. Pelez, épépinez et retirez le cœur. Pour l’épluchage, placez les graines et la pulpe au-dessus d’un bol et passez-les au tamis fin. Pressez autant de jus que possible. Utilisez le jus de tomate pour obtenir un total d’1 tasse de jus. Add the carrots and ginger, season lightly, and stir for two minutes. Ajoutez les carottes et le gingembre, salez légèrement, puis mélangez pendant deux minutes. Add the stock, bring to a simmer, and cook until the carrots are completely tender. Ajoutez le bouillon, portez à frémissement et laissez cuire jusqu’à ce que les carottes soient parfaitement tendres. Blend until very smooth. Add the coconut milk near the end and blend again. Adjust seasoning. Mixez jusqu’à obtenir une texture très lisse. Ajoutez le lait de coco à la fin, mixez de nouveau et rectifiez l’assaisonnement. For the smoothest texture, cook the carrots longer than you think and blend in batches if needed. Pour une texture parfaitement lisse, prolongez la cuisson des carottes et mixez en plusieurs fois si nécessaire. Viognier or white Rhône blend Viognier ou assemblage blanc du Rhône white Rhône Valley Look for a medium-bodied white with stone-fruit aroma and enough texture to echo the coconut milk without fighting the ginger. Choisissez un blanc de corps moyen, aux arômes de fruits à noyau, avec assez de texture pour accompagner le lait de coco sans heurter le gingembre. Off-dry Chenin Blanc Chenin blanc demi-sec white Loire Valley A barely off-dry Chenin can handle the ginger and the natural sweetness of the carrots. Un Chenin légèrement demi-sec accompagne bien le gingembre et la douceur naturelle des carottes. food soups"
+  }
+]

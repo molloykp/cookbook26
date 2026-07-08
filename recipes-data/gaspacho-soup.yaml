@@ -1,0 +1,229 @@
+id: gazpacho
+
+type: food
+chapter_id: soups
+chapter_order: 10
+
+title:
+  en: Gaspacho
+  fr: Gaspacho
+subtitle:
+  en: Celebrate summer with this refreshing, dairy-free soup.
+  fr: Célébrez l’été avec cette soupe rafraîchissante sans produits laitiers.
+base_servings: 4
+yield:
+  en: about 2 quarts
+  fr: environ 2 litres
+prep_time: 20 minutes
+cook_time: 35 minutes
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+citrus:
+  status: adaptable
+  adaptation:
+    en: Omit the lime juice and use a splash of sherry vinegar instead.
+    fr: Omettez le jus de citron vert et remplacez-le par un trait de vinaigre de Xérès.
+    seasonality:
+  best_months:
+  - 5
+  - 6
+  - 7
+  best_seasons:
+  - summer
+  peak_ingredients:
+  - carrots
+  - ginger
+  notes:
+    en: Best in cool weather, when carrots are sweet and soups feel especially welcome.
+    fr: Idéale par temps frais, lorsque les carottes sont sucrées et les soupes particulièrement
+      réconfortantes.
+tags:
+- soup
+- vegetarian
+- make-ahead
+ingredients:
+- quantity: 0.5
+  unit: kg
+  item:
+    en: avocados, peeled and pitted
+    fr: avocats, épluchés et dénoyautés
+  scaling: linear
+  index: avocados
+- quantity: 350
+  unit: g
+  item:
+    en: tomatoes, peeled and chopped
+    fr: tomates, épluchées et coupées en dés
+  scaling: linear
+  index: tomatoes
+- quantity: 1
+  unit: each
+  item:
+    en: jalapeño pepper
+    fr: piment jalapeño
+  scaling: linear
+  index: jalapeño
+- quantity: 1
+  unit: each
+  item:
+    en: English cucumber, roughly chopped
+    fr: concombre anglais, grossièrement coupé
+  scaling: linear
+  index: cucumber
+- quantity: 1
+  unit: each
+  item:
+    en: garlic clove
+    fr: gousse d’ail
+  scaling: to_taste  
+- quantity: 1
+  unit: medium
+  item:
+    en: red onion, rough chopped
+    fr: oignon rouge, grossièrement coupé
+  scaling: linear
+  index: red onion
+- quantity: 1
+  unit: each
+  item:
+    en: red bell pepper, rough chopped
+    fr: poivron rouge, grossièrement coupé
+  scaling: linear
+  index: stock
+- quantity: 10
+  unit: ml
+  item:
+    en: balsamic vinegar
+    fr: vinaigre balsamique
+  scaling: linear
+  index: balsamic vinegar
+- quantity: 1
+  unit: tsp
+  item:
+    en: kosher salt, plus more to taste
+    fr: sel kasher, plus au goût
+  scaling: to_taste
+  index: salt
+- quantity: 10
+  unit: ml
+  item:
+    en: Worcestershire sauce
+    fr: sauce Worcestershire
+  scaling: linear
+  index: Worcestershire sauce
+
+steps:
+- en: >
+    Skin the tomatoes. Fill a 6-quart pot halfway with water and bring it
+    to a boil. Prepare an ice bath large enough to submerge 2 to 3 tomatoes.
+    Make an “X” with a paring knife on the bottom of each tomato.
+
+    Submerge the tomatoes in the boiling water for 15 seconds, then remove
+    and immediately transfer them to the ice bath for 1 minute. Remove and
+    pat dry.
+
+    Peel, core, and seed the tomatoes. When seeding, place the seeds and
+    pulp over a bowl and pass them through a fine-mesh strainer. Press to
+    extract as much juice as possible. Use the tomato juice to bring the
+    total amount of juice to 1 cup.
+  fr: >
+    Pelez les tomates. Remplissez une casserole de 6 litres à moitié d’eau et portez à ébullition. Préparez un bain de glace suffisamment grand pour immerger 2 à 3 tomates. Faites un « X » avec un couteau d’office sur le fond des tomates. Plongez les tomates dans l’eau bouillante pendant 15 secondes, retirez-les et transférez-les immédiatement dans le bain de glace pendant 1 minute. Retirez-les et séchez-les. Pelez, épépinez et retirez le cœur. Pour l’épluchage, placez les graines et la pulpe au-dessus d’un bol et passez-les au tamis fin. Pressez autant de jus que possible. Utilisez le jus de tomate pour obtenir un total d’1 tasse de jus.
+
+- en: Add the carrots and ginger, season lightly, and stir for two minutes.
+  fr: Ajoutez les carottes et le gingembre, salez légèrement, puis mélangez pendant
+    deux minutes.
+- en: Add the stock, bring to a simmer, and cook until the carrots are completely
+    tender.
+  fr: Ajoutez le bouillon, portez à frémissement et laissez cuire jusqu’à ce que les
+    carottes soient parfaitement tendres.
+- en: Blend until very smooth. Add the coconut milk near the end and blend again.
+    Adjust seasoning.
+  fr: Mixez jusqu’à obtenir une texture très lisse. Ajoutez le lait de coco à la fin,
+    mixez de nouveau et rectifiez l’assaisonnement.
+notes:
+  en: For the smoothest texture, cook the carrots longer than you think and blend
+    in batches if needed.
+  fr: Pour une texture parfaitement lisse, prolongez la cuisson des carottes et mixez
+    en plusieurs fois si nécessaire.
+wine_pairings:
+- wine:
+    en: Viognier or white Rhône blend
+    fr: Viognier ou assemblage blanc du Rhône
+  style: white
+  region: Rhône Valley
+  notes:
+    en: Look for a medium-bodied white with stone-fruit aroma and enough texture to
+      echo the coconut milk without fighting the ginger.
+    fr: Choisissez un blanc de corps moyen, aux arômes de fruits à noyau, avec assez
+      de texture pour accompagner le lait de coco sans heurter le gingembre.
+- wine:
+    en: Off-dry Chenin Blanc
+    fr: Chenin blanc demi-sec
+  style: white
+  region: Loire Valley
+  notes:
+    en: A barely off-dry Chenin can handle the ginger and the natural sweetness of
+      the carrots.
+    fr: Un Chenin légèrement demi-sec accompagne bien le gingembre et la douceur naturelle
+      des carottes.
+photos:
+- role: hero
+  path: images/recipes/carrot-ginger-soup.jpg
+  caption:
+    en: Carrot ginger coconut soup, finished with coconut milk.
+    fr: Soupe carotte-gingembre au lait de coco.
+  alt:
+    en: A bowl of orange carrot ginger soup with a smooth texture.
+    fr: Un bol de soupe orange carotte-gingembre à la texture lisse.
+  layout: full
+- role: process
+  path: images/step-by-step/carrot-ginger-soup-blending.jpg
+  caption:
+    en: Blend only once the carrots are completely tender.
+    fr: Mixez seulement lorsque les carottes sont parfaitement tendres.
+  alt:
+    en: A blender jar filled with cooked carrot soup before blending.
+    fr: Un bol de blender rempli de soupe de carottes cuite avant mixage.
+  after_step: 4
+  layout: medium
+photo_groups:
+- layout: two_up
+  photos:
+  - path: images/step-by-step/carrot-ginger-soup-before-blending.jpg
+    caption:
+      en: 'Before blending: the carrots should be completely tender.'
+      fr: 'Avant de mixer : les carottes doivent être parfaitement tendres.'
+    alt:
+      en: Cooked carrots and broth in a pot before blending.
+      fr: Carottes cuites et bouillon dans une cocotte avant mixage.
+  - path: images/step-by-step/carrot-ginger-soup-after-blending.jpg
+    caption:
+      en: 'After blending: the soup should be smooth and glossy.'
+      fr: 'Après mixage : la soupe doit être lisse et brillante.'
+    alt:
+      en: Smooth orange carrot soup after blending.
+      fr: Soupe de carottes orange et lisse après mixage.
+- layout: text_right
+  text:
+    en: 'Texture note: cook the carrots longer than you think. If they resist the
+      spoon at all, the finished soup can taste grainy rather than silky.'
+    fr: 'Note de texture : faites cuire les carottes plus longtemps que vous ne le
+      pensez. Si elles résistent à la cuillère, la soupe peut rester granuleuse au
+      lieu d’être soyeuse.'
+  photo:
+    path: images/step-by-step/carrot-ginger-soup-blending.jpg
+    caption:
+      en: Blend only once the carrots are fully tender.
+      fr: Mixez seulement lorsque les carottes sont parfaitement tendres.
+    alt:
+      en: Soup in a blender jar before blending.
+      fr: Soupe dans un bol de blender avant mixage.

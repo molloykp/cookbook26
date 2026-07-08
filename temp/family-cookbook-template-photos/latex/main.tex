@@ -1,0 +1,31 @@
+\documentclass[11pt,twoside,openany]{book}
+\usepackage{cookbook}
+
+\begin{document}
+
+\frontmatter
+
+\cookbooktitle
+  {Family Cookbook}
+  {Recipes, notes, and kitchen memories}
+  {Kevin Molloy}
+
+\chapter*{Foreword}
+\addcontentsline{toc}{chapter}{Foreword}
+\input{chapters/foreword}
+
+\tableofcontents
+
+\chapter*{Dietary and Seasonal Notes}
+\addcontentsline{toc}{chapter}{Dietary and Seasonal Notes}
+\input{chapters/dietary-seasonal-note}
+
+\mainmatter
+
+% This file is generated from recipes-data/*.yaml by scripts/generate_latex.py
+\input{generated/all_recipes}
+
+\backmatter
+\printindex
+
+\end{document}

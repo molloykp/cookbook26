@@ -1,0 +1,447 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{cookbook}[2026/07/05 Data-first family cookbook style]
+
+\RequirePackage{fontspec}
+\RequirePackage{geometry}
+\RequirePackage{graphicx}
+\RequirePackage{xcolor}
+\RequirePackage{microtype}
+\RequirePackage{titlesec}
+\RequirePackage{fancyhdr}
+\RequirePackage{enumitem}
+\RequirePackage[most]{tcolorbox}
+\RequirePackage{imakeidx}
+\RequirePackage{hyperref}
+\RequirePackage{etoolbox}
+\RequirePackage{caption}
+\RequirePackage{xparse}
+\RequirePackage{emptypage}
+
+
+% 7 x 10 inch Amazon KDP-style hardcover interior.
+% Confirm final margins and bleed against KDP before final upload.
+\geometry{
+  paperwidth=7in,
+  paperheight=10in,
+  inner=0.85in,
+  outer=0.60in,
+  top=0.70in,
+  bottom=0.80in,
+  includeheadfoot
+}
+
+\graphicspath{{../}}
+
+
+% Paragraph formatting
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.45\baselineskip}  
+% Slightly more open line spacing
+\linespread{1.05}
+
+\definecolor{CookbookInk}{HTML}{222222}
+\definecolor{CookbookAccent}{HTML}{7A3E2F}
+\definecolor{CookbookSoft}{HTML}{F4EEE8}
+
+\setmainfont{TeX Gyre Pagella}
+\setsansfont{TeX Gyre Heros}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=CookbookAccent,
+  urlcolor=CookbookAccent
+}
+
+\makeindex[title={Recipe, Ingredient, Dietary, Seasonal, and Wine Index}]
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE]{\small\nouppercase{\leftmark}}
+\fancyhead[RO]{\small\nouppercase{\rightmark}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+
+\titleformat{\chapter}[display]
+  {\normalfont\huge\bfseries\color{CookbookAccent}}
+  {\chaptertitlename\ \thechapter}
+  {0.5em}
+  {\Huge}
+
+\titleformat{\section}
+  {\normalfont\Large\bfseries\color{CookbookAccent}}
+  {}{0pt}{}
+
+\newcommand{\cookbooktitle}[3]{%
+  \begin{titlepage}
+  \centering
+  \vspace*{1.0in}
+  {\Huge\bfseries #1\par}
+  \vspace{0.25in}
+  {\Large #2\par}
+  \vfill
+  {\large #3\par}
+  \vspace*{0.75in}
+  \end{titlepage}
+}
+
+% \newenvironment{recipe}[2]{%
+%   \clearpage
+%   \section{#1}
+%   \markright{#1}
+%   \ifstrempty{#2}{}{\noindent\textit{#2}\par\medskip}
+% }{\par\bigskip}
+
+% Recipe title
+% Recipe title with optional hyperlink target
+% Usage:
+% \recipe{Carrot Ginger Coconut Soup}
+% \recipe[carrot-ginger-coconut-soup]{Carrot Ginger Coconut Soup}
+
+\NewDocumentCommand{\recipe}{O{} m}{%
+  \clearpage
+  \phantomsection
+  \IfBlankTF{#1}{%
+    \section{#2}%
+  }{%
+    \hypertarget{recipe:#1}{}%
+    \section{#2}%
+  }%
+  \markright{#2}%
+  \vspace{0.5em}%
+}
+
+% Recipe metadata line generated from YAML
+% Usage:
+% \recipemetadata{Serves 4 · about 2 quarts}
+\NewDocumentCommand{\recipemetadata}{m}{%
+  \begin{tcolorbox}[
+    colback=CookbookSoft,
+    colframe=CookbookSoft,
+    boxrule=0pt,
+    arc=2pt,
+    left=6pt,
+    right=6pt,
+    top=5pt,
+    bottom=5pt
+  ]
+  {\small\sffamily #1}
+  \end{tcolorbox}
+}
+
+
+% Single recipe photo
+% Usage:
+% \recipephoto[full]{path}{caption}{alt}
+% \recipephoto[medium]{path}{caption}{alt}
+% \recipephoto[small]{path}{caption}{alt}
+
+\NewDocumentCommand{\recipephoto}{O{full} m m m}{%
+  \begin{figure}[htbp]
+    \centering
+    \ifstrequal{#1}{hero}{%
+      \includegraphics[width=\linewidth]{#2}%
+    }{%
+    \ifstrequal{#1}{full}{%
+      \includegraphics[width=\linewidth]{#2}%
+    }{%
+    \ifstrequal{#1}{medium}{%
+      \includegraphics[width=0.78\linewidth]{#2}%
+    }{%
+    \ifstrequal{#1}{small}{%
+      \includegraphics[width=0.55\linewidth]{#2}%
+    }{%
+      \includegraphics[width=\linewidth]{#2}%
+    }}}}%
+    \if\relax\detokenize{#3}\relax
+    \else
+      \caption*{\small #3}%
+    \fi
+  \end{figure}
+}
+
+
+\newcommand{\step}[1]{\item #1}
+
+\newcommand{\recipebadges}[1]{%
+  \begin{tcolorbox}[colback=CookbookSoft,colframe=CookbookSoft,boxrule=0pt,arc=2pt]
+  \small\sffamily #1
+  \end{tcolorbox}
+}
+
+\newcommand{\seasonnote}[1]{%
+  \begin{tcolorbox}[title=Season,colback=CookbookSoft,colframe=CookbookAccent,arc=2pt]
+  #1
+  \end{tcolorbox}
+}
+
+\newcommand{\adaptationnote}[2]{%
+  \begin{tcolorbox}[title=#1 adaptation,colback=CookbookSoft,colframe=CookbookAccent,arc=2pt]
+  #2
+  \end{tcolorbox}
+}
+
+\newcommand{\winepairingnote}[2]{%
+  \begin{tcolorbox}[title=Wine pairing: #1,colback=CookbookSoft,colframe=CookbookAccent,arc=2pt]
+  #2
+  \end{tcolorbox}
+}
+
+\newcommand{\recipenote}[1]{%
+  \begin{tcolorbox}[title=Note,colback=CookbookSoft,colframe=CookbookAccent,arc=2pt]
+  #1
+  \end{tcolorbox}
+}
+
+% Two recipe photos side by side
+% Usage:
+% \tworecipephotos{path1}{caption1}{alt1}{path2}{caption2}{alt2}
+
+\NewDocumentCommand{\tworecipephotos}{m m m m m m}{%
+  \begin{figure}[htbp]
+    \centering
+    \begin{minipage}[t]{0.48\linewidth}
+      \centering
+      \includegraphics[width=\linewidth]{#1}
+      \if\relax\detokenize{#2}\relax
+      \else
+        \caption*{\small #2}
+      \fi
+    \end{minipage}
+    \hfill
+    \begin{minipage}[t]{0.48\linewidth}
+      \centering
+      \includegraphics[width=\linewidth]{#4}
+      \if\relax\detokenize{#5}\relax
+      \else
+        \caption*{\small #5}
+      \fi
+    \end{minipage}
+  \end{figure}
+}
+
+% Text plus photo side by side
+% Usage:
+% \textandrecipephoto[right]{text}{path}{caption}{alt}
+% \textandrecipephoto[left]{text}{path}{caption}{alt}
+
+% Text plus photo side by side
+% Usage:
+% \textandrecipephoto[right]{text}{path}{caption}{alt}
+% \textandrecipephoto[left]{text}{path}{caption}{alt}
+%
+% right = photo on right, text on left
+% left  = photo on left, text on right
+
+\NewDocumentCommand{\textandrecipephoto}{O{right} m m m m}{%
+  \par\medskip
+  \noindent
+  \ifstrequal{#1}{right}{%
+    \begin{minipage}[t]{0.46\linewidth}
+      \vspace{0pt}%
+      #2
+    \end{minipage}%
+    \hfill%
+    \begin{minipage}[t]{0.46\linewidth}
+      \vspace{0pt}%
+      \centering
+      \includegraphics[width=\linewidth]{#3}%
+      \if\relax\detokenize{#4}\relax
+      \else
+        \captionof*{figure}{\small #4}%
+      \fi
+    \end{minipage}%
+  }{%
+    \begin{minipage}[t]{0.46\linewidth}
+      \vspace{0pt}%
+      \centering
+      \includegraphics[width=\linewidth]{#3}%
+      \if\relax\detokenize{#4}\relax
+      \else
+        \captionof*{figure}{\small #4}%
+      \fi
+    \end{minipage}%
+    \hfill%
+    \begin{minipage}[t]{0.46\linewidth}
+      \vspace{0pt}%
+      #2
+    \end{minipage}%
+  }%
+  \par\medskip
+}
+
+% Story behind the recipe
+\NewDocumentCommand{\recipestory}{m}{%
+  \par\medskip
+  \begin{tcolorbox}[
+    enhanced,
+    breakable,
+    colback=black!3,
+    colframe=black!25,
+    boxrule=0.4pt,
+    arc=2mm,
+    left=6pt,
+    right=6pt,
+    top=6pt,
+    bottom=6pt,
+    title={Story Behind the Recipe}
+  ]
+  #1
+  \end{tcolorbox}
+  \par\medskip
+}
+
+\newcommand{\chefsnote}[1]{%
+  \begin{quote}
+  \textbf{Chef's Note}\par
+  #1
+  \end{quote}
+}
+
+\newcommand{\chapterintro}[1]{%
+  \vspace{0.5em}
+  {\large\itshape #1\par}
+  \vspace{1.25em}
+}
+
+\newcommand{\chapterquote}[2]{%
+  \begin{quote}
+    {\large\itshape ``#1''\par}
+    \if\relax\detokenize{#2}\relax
+    \else
+      \vspace{0.4em}
+      {\small --- #2\par}
+    \fi
+  \end{quote}
+  \vspace{1em}
+}
+
+\newcommand{\chapterhighlight}[2]{%
+  \begin{center}
+  \begin{minipage}{0.88\linewidth}
+    \textbf{#1}\par
+    \vspace{0.35em}
+    #2
+  \end{minipage}
+  \end{center}
+  \vspace{1em}
+}
+
+\NewDocumentCommand{\chapterphoto}{m m m}{%
+  \begin{center}
+    \includegraphics[width=0.9\linewidth]{#1}
+
+    \vspace{0.4em}
+    {\small #2}
+  \end{center}
+  \vspace{1.25em}
+}
+
+% Ingredient list
+\newenvironment{ingredientlist}{%
+  \par\medskip
+  \noindent{\large\sffamily\bfseries Ingredients}\par
+  \smallskip
+  \begin{itemize}[leftmargin=1.4em,itemsep=0.25em,topsep=0.25em]
+}{%
+  \end{itemize}
+  \par\medskip
+}
+
+% Individual ingredient
+\newcommand{\ingredient}[1]{%
+  \item #1%
+}
+
+% Ingredient section heading, generated from YAML section entries
+% Usage: \ingredientsection{Beef and Marinade}
+\newcommand{\ingredientsection}[1]{%
+  \item[]\textbf{\sffamily #1}%
+}
+
+% Backward compatibility for older hand-written ingredient environments
+\newenvironment{ingredients}{%
+  \begin{ingredientlist}
+}{%
+  \end{ingredientlist}
+}
+
+% Recipe steps / directions, generated from YAML
+% Usage:
+% \begin{recipesteps}
+%   \item ...
+% \end{recipesteps}
+\newenvironment{recipesteps}{%
+  \par\medskip
+  \noindent{\large\sffamily\bfseries Directions}\par
+  \smallskip
+  \begin{enumerate}[leftmargin=1.8em,itemsep=0.55em,topsep=0.25em]
+}{%
+  \end{enumerate}
+  \par\medskip
+}
+
+% Backward compatibility for older method environment
+% Allows \begin{method}...\end{method} to keep working
+% You already have method defined above, so do NOT add this alias unless you remove the old method environment.
+% \newenvironment{method}{%
+%   \begin{recipesteps}
+% }{%
+%   \end{recipesteps}
+% }
+
+% Optional generated step command, if any older generated files use \step{...}
+\renewcommand{\step}[1]{%
+  \item #1%
+}
+
+% Wine pairings, generated from YAML
+% Usage:
+% \begin{winepairings}
+%   \winepairing{Name}{Style · Region}{Notes}
+% \end{winepairings}
+\newenvironment{winepairings}{%
+  \par\medskip
+  \noindent{\large\sffamily\bfseries Wine Pairings}\par
+  \smallskip
+  \begin{itemize}[leftmargin=1.2em,itemsep=0.55em,topsep=0.25em]
+}{%
+  \end{itemize}
+  \par\medskip
+}
+
+\newcommand{\winepairing}[3]{%
+  \item \textbf{#1}\par
+  {\small\sffamily #2}\par
+  #3%
+}
+% Inline recipe link. Usage: \recipelink{simple-syrup}{simple syrup}
+\NewDocumentCommand{\recipelink}{m m}{%
+  \hyperlink{recipe:#1}{#2}%
+}
+
+% Related / preparation recipes box.
+% Generated from recipe_links, related_recipes, or component_recipes in YAML.
+\newenvironment{recipecrossrefs}{%
+  \par\medskip
+  \begin{tcolorbox}[
+    colback=CookbookSoft,
+    colframe=CookbookAccent,
+    boxrule=0.4pt,
+    arc=2pt,
+    title={Related Recipes}
+  ]
+  \begin{itemize}[leftmargin=1.2em,itemsep=0.25em,topsep=0.1em]
+}{%
+  \end{itemize}
+  \end{tcolorbox}
+  \par\medskip
+}
+
+% Usage: \recipelinkitem{simple-syrup}{Simple Syrup}{component}
+\NewDocumentCommand{\recipelinkitem}{m m m}{%
+  \item \recipelink{#1}{#2}%
+  \if\relax\detokenize{#3}\relax
+  \else
+    {\small\sffamily\space --- #3}%
+  \fi
+}

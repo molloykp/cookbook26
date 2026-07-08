@@ -1,0 +1,328 @@
+id: gazpacho
+
+type: food
+chapter_id: appetizers
+chapter_order: 10
+
+title:
+  en: Gazpacho
+  fr: Gaspacho
+
+base_servings: 4
+title:
+  en: Beef Crostini with Horseradish Spread
+  fr: Crostinis de bœuf à la crème de raifort
+
+base_servings: 4
+
+yield:
+  en: About 16 crostini
+  fr: Environ 16 crostinis
+
+time:
+  total:
+    quantity: 2
+    unit: hours
+  prep:
+    quantity: 15
+    unit: minutes
+  cook:
+    quantity: 10
+    unit: minutes
+  inactive:
+    quantity: 1
+    unit: hours
+
+dietary:
+  dairy:
+    status: contains
+    adaptation:
+      en: Replace the sour cream, cream cheese, and butter with dairy-free alternatives.
+      fr: Remplacez la crème aigre, le fromage à la crème et le beurre par des substituts sans produits laitiers.
+  gluten:
+    status: contains
+    adaptation:
+      en: Use gluten-free baguette or serve the beef and spread on cucumber rounds or roasted potato slices.
+      fr: Utilisez une baguette sans gluten ou servez le bœuf et la crème sur des rondelles de concombre ou des tranches de pommes de terre rôties.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+    adaptation:
+      en: Check the Worcestershire sauce and chili-garlic sauce labels; use soy-free versions if needed.
+      fr: Vérifiez les étiquettes de la sauce Worcestershire et de la sauce piment-ail ; utilisez des versions sans soja si nécessaire.
+  citrus:
+    status: contains
+    adaptation:
+      en: Omit the lemon juice and replace it with a small splash of white wine vinegar.
+      fr: Omettez le jus de citron et remplacez-le par un petit trait de vinaigre de vin blanc.
+
+seasonality:
+  best_seasons:
+    - fall
+    - winter
+  best_months: [10, 11, 12, 1, 2]
+  peak_ingredients:
+    - beef
+    - shallots
+    - horseradish
+  notes:
+    en: This is a rich appetizer that works especially well in cooler months or as part of a holiday menu.
+    fr: C’est une entrée riche qui convient particulièrement aux mois frais ou à un menu de fête.
+
+ingredients:
+  - section:
+      en: Beef and Marinade
+      fr: Bœuf et marinade
+
+  - quantity: 1.5
+    unit: lb
+    item:
+      en: rib eye or strip steak
+      fr: entrecôte ou contre-filet
+    scaling: linear
+
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: Worcestershire sauce
+      fr: sauce Worcestershire
+    scaling: linear
+
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: red wine vinegar
+      fr: vinaigre de vin rouge
+    scaling: linear
+
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: extra-virgin olive oil
+      fr: huile d’olive extra vierge
+    scaling: linear
+
+  - quantity: 1
+    unit: tsp
+    item:
+      en: chili-garlic sauce
+      fr: sauce piment-ail
+    scaling: to_taste
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: granulated sugar
+      fr: sucre en poudre
+    scaling: linear
+
+  - quantity: 1
+    unit: tsp
+    item:
+      en: coarse kosher salt
+      fr: gros sel kasher
+    scaling: to_taste
+
+  - quantity: 0.5
+    unit: tsp
+    item:
+      en: freshly ground black pepper
+      fr: poivre noir fraîchement moulu
+    scaling: to_taste
+
+  - section:
+      en: Horseradish Spread
+      fr: Crème de raifort
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: prepared horseradish
+      fr: raifort préparé
+    scaling: to_taste
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: mayonnaise
+      fr: mayonnaise
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: sour cream
+      fr: crème aigre
+    scaling: linear
+
+  - quantity: 4
+    unit: oz
+    item:
+      en: cream cheese, softened
+      fr: fromage à la crème, ramolli
+    scaling: linear
+
+  - quantity: 1
+    unit: tsp
+    item:
+      en: lemon juice
+      fr: jus de citron
+    scaling: to_taste
+
+  - quantity: 0.5
+    unit: tsp
+    item:
+      en: coarse kosher salt
+      fr: gros sel kasher
+    scaling: to_taste
+
+  - quantity: 0.25
+    unit: tsp
+    item:
+      en: freshly ground black pepper
+      fr: poivre noir fraîchement moulu
+    scaling: to_taste
+
+  - quantity: 1
+    unit: tsp
+    item:
+      en: Worcestershire sauce
+      fr: sauce Worcestershire
+    scaling: to_taste
+
+  - quantity: 1
+    unit: dash
+    item:
+      en: Tabasco sauce
+      fr: sauce Tabasco
+    scaling: to_taste
+
+  - section:
+      en: Assembly
+      fr: Montage
+
+  - quantity: 2
+    unit: each
+    item:
+      en: shallots, thinly sliced
+      fr: échalotes, finement émincées
+    scaling: linear
+
+  - quantity: 1
+    unit: each
+    item:
+      en: French baguette, sliced
+      fr: baguette française, coupée en tranches
+    scaling: linear
+
+  - quantity: 1.5
+    unit: tbsp
+    item:
+      en: unsalted butter, softened
+      fr: beurre doux, ramolli
+    scaling: linear
+
+steps:
+  - en: >
+      Marinate the beef. About 2 hours before serving, trim the beef and slice it
+      on the bias into strips sized to fit neatly on the sliced baguette. Combine
+      the Worcestershire sauce, red wine vinegar, olive oil, chili-garlic sauce,
+      sugar, salt, and pepper in a bowl. Add the beef and marinade to a zip-top
+      bag, squeeze out as much air as possible, and refrigerate.
+    fr: >
+      Faites mariner le bœuf. Environ 2 heures avant de servir, parez le bœuf
+      et coupez-le en biais en lanières adaptées à la taille des tranches de
+      baguette. Mélangez la sauce Worcestershire, le vinaigre de vin rouge,
+      l’huile d’olive, la sauce piment-ail, le sucre, le sel et le poivre dans
+      un bol. Mettez le bœuf et la marinade dans un sac refermable, chassez le
+      plus d’air possible et placez au réfrigérateur.
+
+  - en: >
+      Make the horseradish spread. Combine the prepared horseradish, mayonnaise,
+      sour cream, cream cheese, lemon juice, salt, pepper, Worcestershire sauce,
+      and Tabasco. Mix vigorously by hand or blend until smooth. Refrigerate
+      until ready to use.
+    fr: >
+      Préparez la crème de raifort. Mélangez le raifort préparé, la mayonnaise,
+      la crème aigre, le fromage à la crème, le jus de citron, le sel, le poivre,
+      la sauce Worcestershire et le Tabasco. Mélangez énergiquement à la main ou
+      mixez jusqu’à obtenir une texture lisse. Réservez au réfrigérateur.
+
+  - en: >
+      Cook the beef. Remove the beef from the refrigerator about 45 minutes
+      before cooking. Take it out of the marinade and pat both sides dry. Cook
+      quickly in a very hot pan or on a very hot grill, just until browned and
+      cooked to your preferred doneness.
+    fr: >
+      Faites cuire le bœuf. Sortez le bœuf du réfrigérateur environ 45 minutes
+      avant la cuisson. Retirez-le de la marinade et épongez-le soigneusement.
+      Faites-le cuire rapidement dans une poêle très chaude ou sur un gril très
+      chaud, juste jusqu’à ce qu’il soit bien saisi et cuit à votre goût.
+
+  - en: >
+      Fry or sauté the shallots. Cook the sliced shallots in oil until golden
+      and crisp. For a crisper result, fry them once at 275°F for about 8 minutes,
+      then again briefly at 350°F just until crisp.
+    fr: >
+      Faites frire ou sauter les échalotes. Faites cuire les échalotes émincées
+      dans l’huile jusqu’à ce qu’elles soient dorées et croustillantes. Pour un
+      résultat plus croustillant, faites-les frire une première fois à 135°C
+      pendant environ 8 minutes, puis une seconde fois brièvement à 175°C.
+
+  - en: >
+      Toast the baguette. Spread the softened butter on the baguette slices and
+      toast each side for about 90 seconds in a pan or on the grill.
+    fr: >
+      Faites griller la baguette. Tartinez les tranches de baguette avec le
+      beurre ramolli et faites-les griller environ 90 secondes de chaque côté
+      dans une poêle ou sur le gril.
+
+  - en: >
+      Assemble the crostini. Spread a little horseradish cream on each toasted
+      baguette slice. Top with beef and crispy shallots. Serve immediately.
+    fr: >
+      Montez les crostinis. Étalez un peu de crème de raifort sur chaque tranche
+      de baguette grillée. Ajoutez le bœuf et les échalotes croustillantes.
+      Servez immédiatement.
+
+notes:
+  en: >
+    The beef cooks very quickly because it is sliced thinly. Make sure the pan
+    or grill is very hot before the meat goes on.
+  fr: >
+    Le bœuf cuit très rapidement parce qu’il est coupé finement. Assurez-vous
+    que la poêle ou le gril est très chaud avant d’ajouter la viande.
+
+wine_pairings:
+  - wine:
+      en: Cabernet Franc
+      fr: Cabernet franc
+    style: red
+    body: medium
+    region: Loire Valley
+    notes:
+      en: The peppery, herbal character of Cabernet Franc works well with beef, shallots, and horseradish.
+      fr: Le caractère poivré et herbacé du Cabernet franc accompagne bien le bœuf, les échalotes et le raifort.
+
+  - wine:
+      en: Syrah or Northern Rhône red
+      fr: Syrah ou rouge du Rhône septentrional
+    style: red
+    body: medium
+    region: Northern Rhône
+    notes:
+      en: Syrah brings savory spice and enough structure for the beef without overwhelming the appetizer.
+      fr: La Syrah apporte des notes épicées et une structure suffisante pour le bœuf sans dominer l’entrée.
+
+  - wine:
+      en: Dry rosé
+      fr: Rosé sec
+    style: rose
+    body: light
+    region: Provence
+    notes:
+      en: A dry rosé is a lighter option, especially if serving these crostini as part of a summer small-plates meal.
+      fr: Un rosé sec est une option plus légère, surtout si ces crostinis sont servis dans un repas estival de petites assiettes.

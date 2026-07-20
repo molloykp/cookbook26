@@ -1,0 +1,133 @@
+id: sausage-lentil-soup-in-crock-pot
+type: food
+chapter_id: soups
+chapter_order: 90
+title:
+  en: Sausage Lentil Soup in Crock Pot
+  fr: Soupe de lentilles et saucisse à la mijoteuse
+base_servings: 8
+yield:
+  en: about 8 servings
+  fr: environ 8 portions
+time:
+  total:
+    quantity: 8.25
+    unit: hours
+  prep:
+    quantity: 15
+    unit: minutes
+  cook:
+    quantity: 8
+    unit: hours
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+  citrus:
+    status: contains
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: Good year-round; this is a hearty pantry-friendly soup.
+    fr: Bon toute l’année ; cette recette ne dépend pas fortement des produits de saison.
+ingredients:
+- section:
+    en: Soup
+    fr: Soupe
+- quantity: 1
+  unit: lb
+  item:
+    en: lentils, rinsed and drained
+    fr: lentilles, rincées et égouttées
+  scaling: linear
+- quantity: 1
+  unit: cup
+  item:
+    en: diced celery
+    fr: céleri en dés
+  scaling: linear
+- quantity: 1
+  unit: cup
+  item:
+    en: diced onion
+    fr: oignon en dés
+  scaling: linear
+- quantity: 1
+  unit: cup
+  item:
+    en: diced carrot
+    fr: carotte en dés
+  scaling: linear
+- quantity: 2
+  unit: clove
+  item:
+    en: garlic, coarsely chopped
+    fr: gousses d’ail, grossièrement hachées
+  scaling: linear
+- quantity: 12
+  unit: oz
+  item:
+    en: sausage, sliced
+    fr: saucisse, tranchée
+  scaling: linear
+- quantity: 6
+  unit: cup
+  item:
+    en: chicken broth
+    fr: bouillon de poulet
+  scaling: linear
+- quantity: 29
+  unit: oz
+  item:
+    en: diced tomatoes, undrained
+    fr: tomates en dés, non égouttées
+  scaling: linear
+- quantity: 2
+  unit: cup
+  item:
+    en: chopped fresh spinach or chard
+    fr: épinards ou blettes frais hachés
+  scaling: linear
+- quantity: 2
+  unit: tbsp
+  item:
+    en: fresh lemon juice
+    fr: jus de citron frais
+  scaling: linear
+- quantity: 0.25
+  unit: tsp
+  item:
+    en: ground black pepper
+    fr: poivre noir moulu
+  scaling: linear
+- quantity: null
+  unit: to_taste
+  item:
+    en: salt and pepper
+    fr: sel et poivre
+  scaling: to_taste
+steps:
+- en: Add all ingredients to the crock pot.
+  fr: Add all ingredients to the crock pot.
+- en: Cook on low for 6 to 8 hours, until the lentils are tender.
+  fr: Cook on low for 6 to 8 hours, until the lentils are tender.
+- en: For a thicker soup, blend 3 to 4 cups of soup, about 1 cup at a time, then stir it back
+    into the pot.
+  fr: For a thicker soup, blend 3 to 4 cups of soup, about 1 cup at a time, then stir it back
+    into the pot.
+notes:
+  en: Ingredient amounts can be adjusted. Smoked, andouille, chicken, turkey, or spicy sausage
+    all work.
+  fr: Les quantités peuvent être ajustées. Une saucisse fumée, andouille, poulet, dinde ou
+    épicée convient.
+photos: []

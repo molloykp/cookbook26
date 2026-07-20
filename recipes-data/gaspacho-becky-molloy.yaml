@@ -1,0 +1,152 @@
+id: gaspacho-becky-molloy
+type: food
+chapter_id: soups
+chapter_order: 120
+title:
+  en: Gaspacho
+  fr: Gaspacho
+base_servings: 6
+yield:
+  en: about 6 servings
+  fr: environ 6 portions
+time:
+  total:
+    quantity: 20
+    unit: minutes
+  prep:
+    quantity: 20
+    unit: minutes
+  cook:
+    quantity: 0
+    unit: minutes
+  inactive:
+    quantity: 2
+    unit: hours
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: adaptable
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: contains
+seasonality:
+  availability: seasonal
+  best_seasons:
+  - summer
+  best_months:
+  - 6
+  - 7
+  - 8
+  - 9
+  peak_ingredients:
+  - tomatoes
+  - cucumber
+  - red pepper
+  notes:
+    en: Best in summer when tomatoes, cucumbers, and peppers are at their peak.
+    fr: Bon toute l’année ; cette recette ne dépend pas fortement des produits de saison.
+ingredients:
+- section:
+    en: Soup
+    fr: Soupe
+- quantity: 3
+  unit: each
+  item:
+    en: medium tomatoes, about 3 cups
+    fr: tomates moyennes, environ 3 tasses
+  scaling: linear
+- quantity: 1
+  unit: each
+  item:
+    en: large cucumber, about 2 cups
+    fr: gros concombre, environ 2 tasses
+  scaling: linear
+- quantity: 1
+  unit: each
+  item:
+    en: red pepper, about 1 cup
+    fr: poivron rouge, environ 1 tasse
+  scaling: linear
+- quantity: 1
+  unit: each
+  item:
+    en: medium onion
+    fr: oignon moyen
+  scaling: linear
+- quantity: 3
+  unit: cup
+  item:
+    en: tomato juice
+    fr: jus de tomate
+  scaling: linear
+- quantity: 2
+  unit: tbsp
+  item:
+    en: fresh herbs, such as parsley
+    fr: herbes fraîches, comme le persil
+  scaling: linear
+- quantity: 0.25
+  unit: cup
+  item:
+    en: red wine vinegar
+    fr: vinaigre de vin rouge
+  scaling: linear
+- quantity: 2
+  unit: clove
+  item:
+    en: garlic, peeled and chopped
+    fr: gousses d’ail, pelées et hachées
+  scaling: linear
+- quantity: 2
+  unit: tsp
+  item:
+    en: tomato paste
+    fr: concentré de tomate
+  scaling: linear
+- quantity: 0.5
+  unit: each
+  item:
+    en: lemon, juiced
+    fr: citron, pressé
+  scaling: linear
+- quantity: null
+  unit: to_taste
+  item:
+    en: kosher salt
+    fr: sel casher
+  scaling: to_taste
+- quantity: null
+  unit: to_taste
+  item:
+    en: pepper
+    fr: poivre
+  scaling: to_taste
+- quantity: null
+  unit: to_taste
+  item:
+    en: croutons, for garnish
+    fr: croûtons, pour garnir
+  scaling: to_taste
+steps:
+- en: Roughly chop the tomatoes, cucumber, red pepper, and onion.
+  fr: Roughly chop the tomatoes, cucumber, red pepper, and onion.
+- en: Combine the vegetables, tomato juice, herbs, red wine vinegar, garlic, tomato paste,
+    and lemon juice in a blender or food processor. Blend to your preferred texture, smooth
+    or slightly chunky.
+  fr: Combine the vegetables, tomato juice, herbs, red wine vinegar, garlic, tomato paste,
+    and lemon juice in a blender or food processor. Blend to your preferred texture, smooth
+    or slightly chunky.
+- en: Season with kosher salt and pepper. Chill well before serving.
+  fr: Season with kosher salt and pepper. Chill well before serving.
+- en: Serve cold, garnished with croutons if desired.
+  fr: Serve cold, garnished with croutons if desired.
+story:
+  en: From Becky Molloy.
+  fr: De Becky Molloy.
+photos: []

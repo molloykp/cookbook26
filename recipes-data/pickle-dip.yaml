@@ -1,0 +1,94 @@
+id: pickle-dip
+type: food
+chapter_id: vegetarian
+chapter_order: 70
+title:
+  en: Pickle Dip
+  fr: Trempette aux cornichons
+base_servings: 6
+time:
+  prep: 15 minutes
+  total: 3 hours 15 minutes
+  inactive: 3 hours
+  need_to_start: 3 hours
+notes:
+  en: Best after chilling for at least 3 hours and up to 3 days. Serve with flat pretzels.
+needs_review:
+  en: The source contains an unrelated note about Parmesan crisps and risotto after this recipe.
+    It was not included as an instruction.
+ingredients:
+- quantity: 8
+  unit: oz
+  item:
+    en: cream cheese
+    fr: fromage à la crème
+  scaling: linear
+- quantity: 0.3333333333333333
+  unit: cup
+  item:
+    en: diced red onion
+    fr: oignon rouge en dés
+  scaling: linear
+- quantity: 2
+  unit: cup
+  item:
+    en: diced pickles
+    fr: cornichons en dés
+  scaling: linear
+- quantity: 2
+  unit: tbsp
+  item:
+    en: pickle juice
+    fr: jus de cornichon
+  scaling: linear
+- quantity: 1
+  unit: clove
+  item:
+    en: garlic, finely chopped
+    fr: ail, finement haché
+  scaling: linear
+- quantity: 1.5
+  unit: tsp
+  item:
+    en: Old Bay seasoning
+    fr: assaisonnement Old Bay
+  scaling: linear
+- quantity: 1
+  unit: tsp
+  item:
+    en: coarse ground black pepper
+    fr: poivre noir grossièrement moulu
+  scaling: linear
+- quantity: null
+  unit: to_taste
+  item:
+    en: flat pretzels, for serving
+    fr: bretzels plats, pour servir
+  scaling: to_taste
+steps:
+- en: 'Mix the base: In a large bowl, combine the slightly softened cream cheese, red onion,
+    pickle juice, garlic, Old Bay seasoning, and pepper. Mix with a hand mixer, but do not
+    blend.'
+- en: 'Add pickles: Fold in the diced pickles by hand.'
+- en: 'Chill: Refrigerate for at least 3 hours and up to 3 days.'
+- en: 'Serve: Serve with flat pretzels.'
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: unknown
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+  citrus:
+    status: free
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: Good year-round as a party dip or appetizer.

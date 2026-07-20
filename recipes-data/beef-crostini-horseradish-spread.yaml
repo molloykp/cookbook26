@@ -1,0 +1,315 @@
+id: beef-crostini-horseradish-spread
+
+type: food
+chapter_id: beef
+chapter_order: 30
+
+title:
+  en: Beef Crostini with Horseradish Spread
+  fr: Crostinis de bœuf à la crème de raifort
+
+base_servings: 4
+
+timing:
+  prep:
+    quantity: 15
+    unit: minutes
+  cook:
+    quantity: 10
+    unit: minutes
+  total:
+    quantity: 2
+    unit: hours
+
+ingredients:
+  - section:
+      en: Beef and Marinade
+      fr: Bœuf et marinade
+
+  - quantity: 1.5
+    unit: lb
+    item:
+      en: rib eye or strip steak
+      fr: entrecôte ou contre-filet
+    scaling: linear
+
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: Worcestershire sauce
+      fr: sauce Worcestershire
+    scaling: linear
+
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: red wine vinegar
+      fr: vinaigre de vin rouge
+    scaling: linear
+
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: extra-virgin olive oil
+      fr: huile d’olive extra-vierge
+    scaling: linear
+
+  - quantity: 1
+    unit: tsp
+    item:
+      en: garlic chili sauce
+      fr: sauce pimentée à l’ail
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: granulated sugar
+      fr: sucre en poudre
+    scaling: linear
+
+  - quantity: 1
+    unit: tsp
+    item:
+      en: coarse kosher salt
+      fr: sel casher gros
+    scaling: linear
+
+  - quantity: 0.5
+    unit: tsp
+    item:
+      en: black pepper
+      fr: poivre noir
+    scaling: linear
+
+  - section:
+      en: Horseradish Spread
+      fr: Crème de raifort
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: prepared horseradish
+      fr: raifort préparé
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: mayonnaise
+      fr: mayonnaise
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: sour cream
+      fr: crème aigre
+    scaling: linear
+
+  - quantity: 4
+    unit: oz
+    item:
+      en: cream cheese
+      fr: fromage à la crème
+    scaling: linear
+
+  - quantity: 1
+    unit: tsp
+    item:
+      en: lemon juice
+      fr: jus de citron
+    scaling: linear
+
+  - quantity: 0.5
+    unit: tsp
+    item:
+      en: coarse kosher salt
+      fr: sel casher gros
+    scaling: linear
+
+  - quantity: 0.25
+    unit: tsp
+    item:
+      en: black pepper
+      fr: poivre noir
+    scaling: linear
+
+  - quantity: 1
+    unit: tsp
+    item:
+      en: Worcestershire sauce
+      fr: sauce Worcestershire
+    scaling: linear
+
+  - quantity: null
+    unit: dash
+    item:
+      en: Tabasco
+      fr: Tabasco
+    scaling: to_taste
+
+  - section:
+      en: Assembly
+      fr: Assemblage
+
+  - quantity: 2
+    unit: each
+    item:
+      en: shallots
+      fr: échalotes
+    scaling: linear
+
+  - quantity: 1
+    unit: each
+    item:
+      en: French baguette
+      fr: baguette
+    scaling: linear
+
+  - quantity: 1.5
+    unit: tbsp
+    item:
+      en: softened butter
+      fr: beurre ramolli
+    scaling: linear
+
+steps:
+  - en: >
+      Marinate the meat: Two hours ahead of time, trim the beef and slice it on the
+      bias into strips that will fit nicely on sliced baguette. Combine all of the
+      marinade ingredients in a bowl, mix well, and place the meat and marinade in a
+      zip-top bag. Squeeze out the air so the meat is covered and rest in the refrigerator.
+    fr: >
+      Mariner la viande : Deux heures à l’avance, parez le bœuf et coupez-le en
+      biais en lanières qui tiendront bien sur des tranches de baguette. Mélangez
+      tous les ingrédients de la marinade dans un bol, puis mettez la viande et la
+      marinade dans un sac à fermeture. Chassez l’air pour que la viande soit bien
+      couverte et laissez reposer au réfrigérateur.
+
+  - en: >
+      Make the horseradish spread: Combine the horseradish spread ingredients. Use
+      a blender if you want, or mix vigorously by hand. Store in the refrigerator
+      until ready to assemble.
+    fr: >
+      Préparer la crème de raifort : Mélangez tous les ingrédients de la crème de
+      raifort. Utilisez un mixeur si vous le souhaitez, ou mélangez énergiquement à
+      la main. Gardez au réfrigérateur jusqu’au montage.
+
+  - en: >
+      Cook the beef: Let the meat rest in the bag, outside the refrigerator, for 45
+      minutes before cooking. Remove from the bag and pat both sides dry. Cook in a
+      very hot pan or on a very hot grill; the beef will cook quickly.
+    fr: >
+      Cuire le bœuf : Laissez la viande reposer dans le sac, hors du réfrigérateur,
+      pendant 45 minutes avant la cuisson. Retirez-la du sac et épongez bien les deux
+      faces. Faites cuire dans une poêle très chaude ou sur un gril très chaud ; le
+      bœuf cuit rapidement.
+
+  - en: >
+      Sauté or fry the shallots: Lightly fry or sauté sliced shallots in oil. For a
+      crisper garnish, double-fry them: 275°F for 8 minutes, then 350°F for just a
+      few seconds to crisp.
+    fr: >
+      Faire revenir ou frire les échalotes : Faites légèrement frire ou revenir les
+      échalotes émincées dans l’huile. Pour une garniture plus croustillante,
+      faites-les frire deux fois : à 275°F pendant 8 minutes, puis à 350°F pendant
+      quelques secondes seulement.
+
+  - en: >
+      Toast the baguette: Butter the bread and toast each side for about 90 seconds
+      on the grill or in the pan.
+    fr: >
+      Griller la baguette : Beurrez le pain et faites griller chaque face environ
+      90 secondes sur le gril ou dans la poêle.
+
+  - en: >
+      Assemble: Spread horseradish cream on each slice of toasted baguette and top
+      with beef and shallots. This pairs well with both light and full-bodied red wines.
+    fr: >
+      Assembler : Étalez la crème de raifort sur chaque tranche de baguette grillée,
+      puis ajoutez le bœuf et les échalotes. Ce plat s’accorde bien avec des vins
+      rouges légers comme avec des rouges plus puissants.
+
+story:
+  en: >
+    A small-plate beef recipe built around marinated steak, a creamy horseradish
+    spread, crisp shallots, and toasted baguette.
+  fr: >
+    Une petite assiette de bœuf composée de steak mariné, de crème de raifort,
+    d’échalotes croustillantes et de baguette grillée.
+
+notes:
+  en: >
+    Patting the beef dry before cooking is important; excess marinade will prevent a
+    good sear.
+  fr: >
+    Il est important de bien éponger le bœuf avant la cuisson ; trop de marinade
+    empêche une bonne saisie.
+
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: contains
+    adaptation:
+      en: >
+        Use gluten-free bread and confirm the Worcestershire sauce and garlic chili
+        sauce are gluten-free.
+      fr: >
+        Utilisez du pain sans gluten et vérifiez que la sauce Worcestershire et la
+        sauce pimentée à l’ail sont sans gluten.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+    adaptation:
+      en: >
+        Check mayonnaise, Worcestershire sauce, garlic chili sauce, Tabasco, and bread labels.
+      fr: >
+        Vérifiez les étiquettes de la mayonnaise, de la sauce Worcestershire, de la
+        sauce pimentée à l’ail, du Tabasco et du pain.
+  citrus:
+    status: contains
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      Good year-round as a small plate or party appetizer.
+    fr: >
+      Bon toute l’année en petite assiette ou en bouchée apéritive.
+
+wine_pairings:
+  - wine:
+      en: Cabernet Franc
+      fr: Cabernet franc
+    style: red
+    body: medium
+    region: Loire Valley or Virginia
+    notes:
+      en: >
+        Herbal and peppery Cabernet Franc works well with beef, shallots, and horseradish.
+      fr: >
+        Le Cabernet franc, herbacé et poivré, accompagne bien le bœuf, les échalotes
+        et le raifort.
+
+  - wine:
+      en: Syrah
+      fr: Syrah
+    style: red
+    body: full
+    region: Northern Rhône or other cool-climate Syrah regions
+    notes:
+      en: >
+        Syrah has enough savory depth for grilled beef and enough pepper to echo the sauce.
+      fr: >
+        La Syrah possède assez de profondeur pour le bœuf grillé et des notes poivrées
+        qui répondent à la sauce.
+
+photos: []

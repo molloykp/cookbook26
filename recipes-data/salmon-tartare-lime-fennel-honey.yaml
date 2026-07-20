@@ -1,0 +1,140 @@
+id: salmon-tartare-lime-fennel-honey
+type: food
+chapter_id: seafood
+chapter_order: 90
+title:
+  en: Salmon Tartare with Lime and Fennel Crunch with Acidulated Honey
+  fr: Tartare de saumon au citron vert, fenouil croquant et miel acidulé
+base_servings: 4
+times:
+  prep:
+    en: 20 minutes
+    fr: ''
+  cook:
+    en: 0 minutes
+    fr: ''
+ingredients:
+- section:
+    en: Fish Marinade
+    fr: Marinade du poisson
+- quantity: 150 g per person
+  unit: g
+  item:
+    en: salmon
+    fr: pavés de saumon
+  scaling: linear
+- quantity: 1.5
+  unit: each
+  item:
+    en: red onion, finely diced
+    fr: oignon rouge en petits dés
+  scaling: linear
+- quantity: 0.5
+  unit: bunch
+  item:
+    en: chives
+    fr: ciboulette
+  scaling: linear
+- quantity: 0.5
+  unit: each
+  item:
+    en: lemon
+    fr: citron jaune
+  scaling: linear
+- quantity: 20
+  unit: g
+  item:
+    en: fleur de sel
+    fr: fleur de sel
+  scaling: linear
+- quantity: null
+  unit: to_taste
+  item:
+    en: Espelette pepper
+    fr: piment d’Espelette
+  scaling: to_taste
+- section:
+    en: Fennel Vinaigrette
+    fr: Vinaigrette au fenouil
+- quantity: 2
+  unit: each
+  item:
+    en: fennel bulbs
+    fr: fenouils
+  scaling: linear
+- quantity: 0.5
+  unit: each
+  item:
+    en: lime zest
+    fr: zeste de citron vert
+  scaling: linear
+- quantity: 3.5
+  unit: cl
+  item:
+    en: blond beer
+    fr: bière blonde
+  scaling: linear
+- quantity: 2
+  unit: cl
+  item:
+    en: white balsamic vinegar
+    fr: vinaigre balsamique blanc
+  scaling: linear
+- quantity: 3.5
+  unit: cl
+  item:
+    en: rapeseed oil
+    fr: huile de colza
+  scaling: linear
+- quantity: 6.5
+  unit: g
+  item:
+    en: honey
+    fr: miel
+  scaling: linear
+steps:
+- en: 'Prepare the fish: remove the skin from the salmon fillets. Cut the fish into small cubes
+    and place in a bowl. Combine with lemon juice, red onion, chives, Espelette pepper, salt,
+    and olive oil. Store in the refrigerator.'
+  fr: ''
+- en: 'Prepare the vinaigrette: mix the honey, vinegar, lime zest, and beer, then gradually incorporate
+    the rapeseed oil.'
+  fr: ''
+- en: 'Prepare the fennel: wash the fennel and finely slice it with a mandoline. Mix with the
+    vinaigrette and season with salt and pepper.'
+  fr: ''
+- en: 'Presentation: serve on a cold plate. Arrange the salmon in a ring mold and top with the
+    fennel vinaigrette.'
+  fr: ''
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: contains
+    adaptation:
+      en: Use a gluten-free beer or replace the beer with a small amount of citrus juice or vinegar.
+      fr: ''
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: contains
+seasonality:
+  availability: seasonal
+  best_seasons:
+  - summer
+  best_months:
+  - 6
+  - 7
+  - 8
+  - 9
+  peak_ingredients:
+  - seafood
+equipment: []
+photos: []
+needs_review:
+- 'Source quantity for Espelette pepper appears as 20 cl / 3/4 cup, which is likely an error;
+  converted to to_taste. Raw fish dish: use sushi-grade salmon and appropriate food-safety handling.'

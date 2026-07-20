@@ -1,0 +1,120 @@
+id: scallops-watercress-cream
+type: food
+chapter_id: seafood
+chapter_order: 70
+title:
+  en: Scallops in Watercress Cream
+  fr: Saint-Jacques à la crème de cresson
+base_servings: 4
+times:
+  prep:
+    en: 15 minutes
+    fr: ''
+  cook:
+    en: 35 minutes
+    fr: ''
+ingredients:
+- quantity: 12
+  unit: each
+  item:
+    en: scallops
+    fr: noix de Saint-Jacques
+  scaling: linear
+- quantity: 1.5
+  unit: bunch
+  item:
+    en: watercress
+    fr: cresson
+  scaling: linear
+- quantity: 1.5
+  unit: each
+  item:
+    en: shallots
+    fr: échalotes
+  scaling: linear
+- quantity: 15
+  unit: cl
+  item:
+    en: chicken stock
+    fr: bouillon de volaille
+  scaling: linear
+- quantity: 20
+  unit: cl
+  item:
+    en: cream
+    fr: crème
+  scaling: linear
+- quantity: 26
+  unit: g
+  item:
+    en: butter
+    fr: beurre doux
+  scaling: linear
+- quantity: null
+  unit: to_taste
+  item:
+    en: pepper
+    fr: poivre
+  scaling: to_taste
+- quantity: 5
+  unit: pinch
+  item:
+    en: coarse salt
+    fr: gros sel
+  scaling: linear
+steps:
+- en: 'Make the sauce: finely chop the shallots. Wash and separate the watercress leaves and stems,
+    keeping both. Reserve 3 leaves per serving for garnish.'
+  fr: ''
+- en: Sweat the shallots in a high-sided saucepan with a little olive oil and salt over medium
+    heat for 4 to 6 minutes.
+  fr: ''
+- en: Add the watercress stems and cook for 2 to 3 minutes.
+  fr: ''
+- en: Add the chicken stock and reduce by half over high heat.
+  fr: ''
+- en: Add the cream and reduce over medium-high heat until thick, about 20 to 25 minutes. Be careful
+    not to let the cream boil over. Strain and reserve the cream.
+  fr: ''
+- en: While the cream reduces, boil salted water in a large saucepan. Boil the watercress leaves
+    for 5 minutes, then chill them in ice water. Drain and crush with a mortar and pestle to make
+    a purée, then strain.
+  fr: ''
+- en: Rinse and clean the scallops. Pat dry and season both sides with coarse salt.
+  fr: ''
+- en: Heat olive oil in a pan over high heat. Brown the scallops on the presentation side first,
+    2 to 3 minutes. Turn, reduce heat to medium, add butter and water, and finish cooking for
+    3 to 4 minutes depending on thickness.
+  fr: ''
+- en: Warm the white cream sauce and green purée. Season with salt. Pour the cream into small
+    bowls, place the scallops on top, and garnish with shoots and watercress leaves.
+  fr: ''
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: free
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+equipment: []
+photos:
+- role: hero
+  layout: side_by_side_with_ingredients
+  path: images/recipes/ScallopsWatercress.jpg
+  caption:
+    en: Scallops in a watercress cream.
+    fr: Saint-Jacques à la crème de cresson.
+  alt:
+    en: Scallops served in a pale watercress cream sauce.
+    fr: Saint-Jacques servies dans une crème de cresson.

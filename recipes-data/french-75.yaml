@@ -1,0 +1,150 @@
+id: french-75
+
+type: drink
+chapter_id: drinks
+
+title:
+  en: French 75
+  fr: French 75
+
+base_servings: 1
+
+yield:
+  en: 1 cocktail
+  fr: 1 cocktail
+
+time:
+  total:
+    quantity: 5
+    unit: minutes
+  prep:
+    quantity: 5
+    unit: minutes
+  cook:
+    quantity: 0
+    unit: minutes
+
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: contains
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      Good year-round; this cocktail uses pantry bar ingredients and sparkling wine.
+    fr: >
+      Bon toute l’année ; ce cocktail utilise des ingrédients de bar et du vin
+      pétillant.
+
+intro:
+  en: >
+    The French 75 is a bright, sparkling gin cocktail with lemon and simple syrup.
+    It is light enough for an apéritif but festive enough for a celebration.
+  fr: >
+    Le French 75 est un cocktail pétillant au gin, au citron et au sirop simple.
+    Il est assez léger pour l’apéritif, mais assez festif pour une célébration.
+
+ingredients:
+  - quantity: 1
+    unit: oz
+    item:
+      en: gin
+      fr: gin
+    scaling: linear
+
+  - quantity: 0.5
+    unit: oz
+    item:
+      en: fresh lemon juice
+      fr: jus de citron frais
+    scaling: linear
+
+  - quantity: 0.5
+    unit: oz
+    item:
+      en: simple syrup
+      fr: sirop simple
+    scaling: linear
+    recipe_id: simple-syrup
+
+  - quantity: 3
+    unit: oz
+    item:
+      en: chilled Champagne or dry sparkling wine
+      fr: Champagne ou vin pétillant sec bien frais
+    scaling: linear
+    notes:
+      en: Add enough to top the drink, about 3 oz.
+      fr: Ajoutez-en assez pour compléter le verre, environ 3 oz.
+
+  - quantity: null
+    unit: garnish
+    item:
+      en: lemon twist
+      fr: zeste de citron
+    scaling: fixed
+
+steps:
+  - en: >
+      Add the gin, lemon juice, and simple syrup to a shaker with ice. Shake until
+      well chilled.
+    fr: >
+      Versez le gin, le jus de citron et le sirop simple dans un shaker avec de la
+      glace. Secouez jusqu’à ce que le mélange soit bien froid.
+
+  - en: >
+      Strain into a chilled Champagne flute, coupe, or small wine glass.
+    fr: >
+      Filtrez dans une flûte à Champagne, une coupe ou un petit verre à vin bien
+      frais.
+
+  - en: >
+      Top with chilled Champagne or dry sparkling wine. Stir very gently once, if
+      needed, and garnish with a lemon twist.
+    fr: >
+      Complétez avec le Champagne ou le vin pétillant sec bien frais. Remuez très
+      délicatement une fois, si nécessaire, et garnissez d’un zeste de citron.
+
+chef_note:
+  en: >
+    For a drier, sharper French 75, reduce the simple syrup to 1/4 oz. For a softer
+    party-style version, use 1/2 oz syrup and a generous pour of sparkling wine.
+    Champagne is classic, but a dry crémant or other traditional-method sparkling
+    wine also works well.
+  fr: >
+    Pour un French 75 plus sec et plus vif, réduisez le sirop simple à 1/4 oz. Pour
+    une version plus douce et festive, utilisez 1/2 oz de sirop et une généreuse
+    quantité de vin pétillant. Le Champagne est classique, mais un crémant sec ou
+    un autre vin pétillant de méthode traditionnelle convient très bien.
+
+notes:
+  en: >
+    Serve immediately while the drink is very cold and the sparkling wine is lively.
+  fr: >
+    Servez immédiatement, pendant que le cocktail est très froid et que le vin
+    pétillant est encore vif.
+
+recipe_links:
+  - id: simple-syrup
+    title:
+      en: Simple Syrup
+      fr: Sirop simple
+    note:
+      en: Used to sweeten and balance the cocktail.
+      fr: Utilisé pour sucrer et équilibrer le cocktail.
+
+photos: []

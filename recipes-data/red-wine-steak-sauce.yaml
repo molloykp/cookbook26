@@ -1,0 +1,170 @@
+id: red-wine-steak-sauce
+
+type: sauce
+chapter_id: sauces_condiments_rubs
+chapter_order: 30
+
+title:
+  en: Red Wine Steak Sauce
+  fr: Sauce au vin rouge pour steak
+
+base_servings: null
+
+yield:
+  quantity: null
+  unit:
+    en: sauce for steak
+    fr: sauce pour steak
+
+times:
+  prep:
+    quantity: null
+    unit: minutes
+  cook:
+    quantity: null
+    unit: minutes
+  total:
+    quantity: null
+    unit: minutes
+
+ingredients:
+  - quantity: 4
+    unit: tbsp
+    item:
+      en: balsamic vinegar
+      fr: vinaigre balsamique
+    scaling: linear
+
+  - quantity: 1
+    unit: cup
+    item:
+      en: red wine
+      fr: vin rouge
+    scaling: linear
+
+  - quantity: 1
+    unit: cup
+    item:
+      en: beef stock
+      fr: bouillon de bœuf
+    scaling: linear
+
+  - quantity: 1
+    unit: tsp
+    item:
+      en: butter
+      fr: beurre
+    scaling: linear
+
+  - quantity: 1.5
+    unit: tsp
+    item:
+      en: flour
+      fr: farine
+    scaling: linear
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: salt
+      fr: sel
+    scaling: to_taste
+
+steps:
+  - en: >
+      Reduce the liquids: Reduce the balsamic vinegar, stirring while it reduces.
+      Add the red wine and reduce by half over medium-high heat. Add the beef
+      stock and reduce by about one third.
+    fr: >
+      Réduire les liquides : Faites réduire le vinaigre balsamique en remuant.
+      Ajoutez le vin rouge et faites réduire de moitié à feu moyen-vif. Ajoutez
+      le bouillon de bœuf et faites réduire d’environ un tiers.
+
+  - en: >
+      Thicken the sauce: Mix the butter and flour into a small ball. Add it to
+      the pan and stir until incorporated. Reduce until the sauce reaches the
+      desired thickness, remembering that it will thicken more as it cools.
+      Season with salt to taste, though it usually needs none.
+    fr: >
+      Épaissir la sauce : Mélangez le beurre et la farine pour former une petite
+      boule. Ajoutez-la à la poêle et remuez jusqu’à incorporation. Faites
+      réduire jusqu’à la consistance désirée, en gardant à l’esprit que la sauce
+      épaissira encore en refroidissant. Salez au goût, même si cela n’est
+      généralement pas nécessaire.
+
+story:
+  en: >
+    A straightforward red wine sauce for steak, built from balsamic vinegar, red
+    wine, and beef stock.
+  fr: >
+    Une sauce simple au vin rouge pour steak, préparée avec du vinaigre
+    balsamique, du vin rouge et du bouillon de bœuf.
+
+chef_note:
+  en: >
+    The butter-flour paste thickens the sauce gently; add it gradually and stop
+    reducing just before the sauce looks perfect, since it thickens as it cools.
+  fr: >
+    Le mélange beurre-farine épaissit la sauce doucement ; ajoutez-le
+    progressivement et arrêtez la réduction juste avant que la sauce semble
+    parfaite, car elle épaissit en refroidissant.
+
+notes:
+  en: >
+    This sauce pairs naturally with steak, roast beef, or tenderloin.
+  fr: >
+    Cette sauce accompagne naturellement le steak, le rôti de bœuf ou le filet.
+
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: contains
+    adaptation:
+      en: >
+        Use a gluten-free flour or cornstarch slurry and a gluten-free beef stock.
+      fr: >
+        Utilisez une farine sans gluten ou une liaison à la fécule de maïs, ainsi
+        qu’un bouillon de bœuf sans gluten.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+    adaptation:
+      en: >
+        Check the beef stock label and use a soy-free version if needed.
+      fr: >
+        Vérifiez l’étiquette du bouillon de bœuf et utilisez une version sans soja
+        si nécessaire.
+  citrus:
+    status: free
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      Good year-round with steak or roasted beef.
+    fr: >
+      Bon toute l’année avec un steak ou du bœuf rôti.
+
+wine_pairings:
+  - wine:
+      en: Cabernet Sauvignon
+      fr: Cabernet sauvignon
+    style: red
+    body: full
+    region: Napa Valley, Bordeaux, or other Cabernet regions
+    notes:
+      en: >
+        A structured Cabernet echoes the red wine sauce and has the tannin to
+        work with steak.
+      fr: >
+        Un Cabernet structuré rappelle la sauce au vin rouge et possède les
+        tanins nécessaires pour accompagner le steak.
+
+photos: []

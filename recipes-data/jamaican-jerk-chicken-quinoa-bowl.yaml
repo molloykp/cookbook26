@@ -1,0 +1,208 @@
+id: jamaican-jerk-chicken-quinoa-bowl
+
+type: food
+chapter_id: chicken
+chapter_order: 30
+
+needs_review: true
+review_notes:
+  en: >
+    The title and ingredient list describe a Jamaican jerk chicken quinoa bowl
+    with pineapple salsa and spiced bananas, but the directions in the source
+    text appear to describe a different Korean-style pork marinade with pear,
+    gochugaru, sugar, sesame oil, and scallions. The YAML preserves the provided
+    ingredients and captures the mismatched directions for review.
+  fr: >
+    Le titre et la liste d'ingrédients décrivent un bol de quinoa au poulet jerk
+    jamaïcain avec salsa d'ananas et bananes épicées, mais les instructions du
+    texte source semblent décrire une autre marinade de style coréen pour porc,
+    avec poire, gochugaru, sucre, huile de sésame et cébettes. Le YAML conserve
+    les ingrédients fournis et garde les instructions incohérentes pour révision.
+
+title:
+  en: Jamaican Jerk Chicken Quinoa Bowl with Pineapple Salsa and Spiced Bananas
+  fr: Bol de quinoa au poulet jerk jamaïcain, salsa d'ananas et bananes épicées
+
+base_servings: 4
+
+time:
+  start:
+    quantity: 8
+    unit: hours
+  prep:
+    quantity: 10
+    unit: minutes
+
+story:
+  en: >
+    Jessie found this online, and it was awesome.
+  fr: >
+    Jessie a trouvé cette recette en ligne, et elle était excellente.
+
+ingredients:
+  - quantity: 2
+    unit: each
+    item:
+      en: large chicken breasts, cut into bite-sized chunks
+      fr: gros blancs de poulet, coupés en morceaux
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: lime juice
+      fr: jus de citron vert
+    scaling: linear
+
+  - quantity: 0.5
+    unit: cup
+    item:
+      en: low-sodium soy sauce
+      fr: sauce soja réduite en sel
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: canola oil
+      fr: huile de canola
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: fresh ginger, minced
+      fr: gingembre frais, haché
+    notes:
+      en: use 2 tablespoons or more
+      fr: utilisez 2 cuillères à soupe ou plus
+    scaling: linear
+
+  - quantity: 2
+    unit: clove
+    item:
+      en: garlic, minced
+      fr: ail, haché
+    scaling: linear
+
+  - quantity: 4
+    unit: each
+    item:
+      en: green onions, chopped
+      fr: oignons verts, hachés
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: jerk seasoning
+      fr: mélange d'épices jerk
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: vegetable oil
+      fr: huile végétale
+    scaling: linear
+
+  - quantity: 1
+    unit: bunch
+    item:
+      en: scallions
+      fr: cébettes
+    scaling: linear
+
+steps:
+  - en: >
+      Make the marinade: The source directions appear mismatched. They say to
+      combine pear, garlic, soy sauce, gochugaru, ginger, sugar, and sesame oil
+      in a large ziplock bag, then slice pork into thin pieces, let sit at room
+      temperature for 30 minutes, and refrigerate for 6 to 8 hours.
+    fr: >
+      Préparer la marinade : Les instructions source semblent ne pas correspondre
+      à cette recette. Elles indiquent de mélanger poire, ail, sauce soja,
+      gochugaru, gingembre, sucre et huile de sésame dans un grand sac ziplock,
+      puis de couper du porc en fines tranches, de le laisser 30 minutes à
+      température ambiante et de le réfrigérer 6 à 8 heures.
+
+  - en: >
+      Cook the meat: The source directions say to cook in two batches in a large
+      skillet over medium-high heat with oil. Let the meat brown without moving it
+      for 60 to 90 seconds, then flip and cook through, about 3 more minutes.
+    fr: >
+      Cuire la viande : Les instructions source indiquent de cuire en deux fois
+      dans une grande poêle à feu moyen-vif avec de l'huile. Laissez dorer sans
+      remuer pendant 60 à 90 secondes, puis retournez et poursuivez la cuisson,
+      environ 3 minutes de plus.
+
+  - en: >
+      Top with scallions cut on the bias. The source note suggests serving the
+      meat over Korean short-grain white rice with crisp beer, Chardonnay, or a
+      slightly sweet Riesling.
+    fr: >
+      Garnir de cébettes coupées en biais. La note source suggère de servir la
+      viande sur du riz blanc coréen à grain court avec une bière fraîche, un
+      Chardonnay ou un Riesling légèrement doux.
+
+notes:
+  en: >
+    This recipe needs reconstruction before use. The missing components implied
+    by the title include quinoa, pineapple salsa, and spiced bananas.
+  fr: >
+    Cette recette doit être reconstruite avant utilisation. Les éléments manquants
+    suggérés par le titre sont le quinoa, la salsa d'ananas et les bananes épicées.
+
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: unknown
+    adaptation:
+      en: >
+        Use gluten-free tamari instead of soy sauce and verify the jerk seasoning.
+      fr: >
+        Utilisez du tamari sans gluten à la place de la sauce soja et vérifiez le
+        mélange d'épices jerk.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: contains
+    adaptation:
+      en: >
+        Replace soy sauce with a soy-free alternative if needed.
+      fr: >
+        Remplacez la sauce soja par une alternative sans soja si nécessaire.
+  citrus:
+    status: contains
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      Good year-round once the recipe is corrected; pineapple and lime make it
+      especially appealing in warm weather.
+    fr: >
+      Bon toute l'année une fois la recette corrigée ; l'ananas et le citron vert
+      la rendent particulièrement agréable par temps chaud.
+
+wine_pairings:
+  - wine:
+      en: Off-dry Riesling
+      fr: Riesling demi-sec
+    style: white
+    body: light
+    region: Germany or Alsace
+    notes:
+      en: >
+        A touch of sweetness helps with jerk spice, lime, ginger, and soy.
+      fr: >
+        Une légère douceur accompagne bien les épices jerk, le citron vert, le
+        gingembre et la sauce soja.
+
+photos: []

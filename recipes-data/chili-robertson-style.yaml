@@ -1,0 +1,259 @@
+id: chili-robertson-style
+
+type: food
+chapter_id: beef
+chapter_order: 50
+
+title:
+  en: Chili — Robertson Style
+  fr: Chili façon Robertson
+
+base_servings: 16
+yield:
+  en: about 6 quarts
+  fr: environ 6 quarts
+
+timing:
+  prep:
+    quantity: 1
+    unit: hour
+  cook:
+    quantity: 24
+    unit: hours
+  total:
+    quantity: 25
+    unit: hours
+
+ingredients:
+  - quantity: 1
+    unit: lb
+    item:
+      en: ground pork
+      fr: porc haché
+    scaling: linear
+
+  - quantity: 2
+    unit: lb
+    item:
+      en: lean ground beef, or ground chicken or turkey
+      fr: bœuf haché maigre, ou poulet ou dinde hachés
+    scaling: linear
+
+  - quantity: 3-4
+    unit: each
+    item:
+      en: Vidalia or yellow onions
+      fr: oignons Vidalia ou jaunes
+    scaling: linear
+
+  - quantity: 2
+    unit: each
+    item:
+      en: green bell peppers
+      fr: poivrons verts
+    scaling: linear
+
+  - quantity: 2
+    unit: each
+    item:
+      en: hot peppers, such as jalapeño, habanero, or serrano
+      fr: piments forts, comme jalapeño, habanero ou serrano
+    scaling: linear
+
+  - quantity: 5-6
+    unit: cloves
+    item:
+      en: garlic, minced
+      fr: ail haché
+    scaling: linear
+
+  - quantity: 3
+    unit: cans
+    item:
+      en: pinto and/or kidney beans
+      fr: haricots pinto et/ou rouges
+    scaling: linear
+
+  - quantity: 3
+    unit: cans
+    item:
+      en: chopped or crushed tomatoes, 16 oz cans
+      fr: tomates concassées ou broyées, boîtes de 16 oz
+    scaling: linear
+
+  - quantity: 6-8
+    unit: tbsp
+    item:
+      en: chili powder
+      fr: poudre de chili
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: flour
+      fr: farine
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: dried oregano, Mexican if possible
+      fr: origan séché, mexicain si possible
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: red wine vinegar
+      fr: vinaigre de vin rouge
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: brown sugar
+      fr: cassonade
+    scaling: linear
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: salt
+      fr: sel
+    scaling: to_taste
+
+  - quantity: 3
+    unit: each
+    item:
+      en: bay leaves
+      fr: feuilles de laurier
+    scaling: linear
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: cumin
+      fr: cumin
+    scaling: to_taste
+    needs_review: true
+
+steps:
+  - en: >
+      Onions and ground meat: Dice the onions. Brown the onions and ground meat. If
+      not using beef, add a little olive oil. Drain the fat or oil, then add the
+      flour and mix.
+    fr: >
+      Oignons et viande hachée : Coupez les oignons en dés. Faites revenir les
+      oignons et la viande hachée. Si vous n’utilisez pas de bœuf, ajoutez un peu
+      d’huile d’olive. Égouttez la graisse ou l’huile, puis ajoutez la farine et mélangez.
+
+  - en: >
+      Add seasoning: Transfer the meat and onions to the pot or slow cooker you will
+      use for the chili. Add the chili powder, garlic, and all peppers, and mix well.
+      Over low heat, cook for 10 to 15 minutes.
+    fr: >
+      Ajouter les assaisonnements : Transférez la viande et les oignons dans la
+      marmite ou la mijoteuse utilisée pour le chili. Ajoutez la poudre de chili,
+      l’ail et tous les piments, puis mélangez bien. Faites cuire à feu doux pendant
+      10 à 15 minutes.
+
+  - en: >
+      Cook: Mince the hot peppers and include seeds if you want extra heat. Add all
+      remaining ingredients, adding the beans last. Bring to a simmer over low-medium
+      heat. Reduce to low and cook for at least 2 hours, stirring every 30 minutes if
+      you can. After one hour, taste the chili and adjust with salt, peppers, and
+      other seasonings to taste.
+    fr: >
+      Cuire : Hachez les piments forts et gardez les graines si vous voulez plus de
+      chaleur. Ajoutez tous les ingrédients restants, en mettant les haricots en
+      dernier. Portez à frémissement à feu doux-moyen. Réduisez à feu doux et faites
+      cuire au moins 2 heures, en remuant toutes les 30 minutes si possible. Après
+      une heure, goûtez et ajustez le sel, les piments et les assaisonnements.
+
+  - en: >
+      Serve: If you need to thicken the chili, add some tomato paste. Serve hot with
+      bread, sour cream, and shredded sharp cheddar cheese.
+    fr: >
+      Servir : Si vous devez épaissir le chili, ajoutez un peu de concentré de
+      tomate. Servez chaud avec du pain, de la crème aigre et du cheddar fort râpé.
+
+notes:
+  en: >
+    The source timing says 24 hours of cooking, but the directions say to cook at
+    least 2 hours. Keep the longer time if using a slow cooker and adjust based on texture.
+  fr: >
+    Le minutage source indique 24 heures de cuisson, mais les instructions disent de
+    cuire au moins 2 heures. Gardez le temps long si vous utilisez une mijoteuse et
+    ajustez selon la texture.
+
+dietary:
+  dairy:
+    status: adaptable
+    adaptation:
+      en: >
+        The chili itself can be dairy-free if served without sour cream and cheddar.
+      fr: >
+        Le chili lui-même peut être sans produits laitiers s’il est servi sans crème
+        aigre ni cheddar.
+  gluten:
+    status: contains
+    adaptation:
+      en: >
+        Omit the flour or replace it with a gluten-free thickener.
+      fr: >
+        Omettez la farine ou remplacez-la par un épaississant sans gluten.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+    adaptation:
+      en: >
+        Check canned beans, tomatoes, chili powder, and optional toppings.
+      fr: >
+        Vérifiez les conserves de haricots, les tomates, la poudre de chili et les
+        garnitures facultatives.
+  citrus:
+    status: free
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      Good year-round, especially in cooler weather or for a crowd.
+    fr: >
+      Bon toute l’année, particulièrement par temps frais ou pour un grand groupe.
+
+wine_pairings:
+  - wine:
+      en: Zinfandel
+      fr: Zinfandel
+    style: red
+    body: full
+    region: California
+    notes:
+      en: >
+        Zinfandel has fruit, spice, and enough body for chili, beans, and slow-cooked meat.
+      fr: >
+        Le Zinfandel apporte fruit, épices et corps pour accompagner le chili, les
+        haricots et la viande mijotée.
+
+  - wine:
+      en: Côtes du Rhône
+      fr: Côtes du Rhône
+    style: red
+    body: medium
+    region: Rhône Valley
+    notes:
+      en: >
+        A Grenache-based red works well with tomatoes, chili spices, and ground meat.
+      fr: >
+        Un rouge à base de Grenache accompagne bien les tomates, les épices du chili
+        et la viande hachée.
+
+photos: []

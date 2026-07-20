@@ -1,0 +1,31 @@
+id: rougets-red-mullet
+type: food
+chapter_id: seafood
+chapter_order: 170
+title:
+  en: Rougets / Red Mullet
+  fr: Rougets
+ingredients: []
+steps: []
+dietary:
+  dairy:
+    status: unknown
+  gluten:
+    status: unknown
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+  citrus:
+    status: unknown
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+equipment: []
+photos: []
+needs_review:
+- The source contains only the section heading “Rougets/Red Mullet” and no recipe content.

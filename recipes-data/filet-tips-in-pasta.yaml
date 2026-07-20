@@ -1,0 +1,115 @@
+id: filet-tips-in-pasta
+
+type: food
+chapter_id: beef
+chapter_order: 40
+
+title:
+  en: Filet Tips in Pasta
+  fr: Pointes de filet avec pâtes
+
+base_servings: 4
+
+timing:
+  prep:
+    quantity: 40
+    unit: minutes
+  total:
+    quantity: 40
+    unit: minutes
+
+ingredients:
+  - quantity: 1.5
+    unit: lb
+    item:
+      en: filet tips
+      fr: pointes de filet
+    scaling: linear
+
+  - quantity: 0.5
+    unit: cup
+    item:
+      en: silver tequila
+      fr: tequila blanche
+    scaling: linear
+
+  - quantity: 3
+    unit: tbsp
+    item:
+      en: lime juice, from about 2 large limes
+      fr: jus de citron vert, environ 2 gros citrons verts
+    scaling: linear
+
+  - quantity: 2
+    unit: each
+    item:
+      en: limes, zested
+      fr: citrons verts, zestés
+    scaling: linear
+
+  - quantity: 6
+    unit: each
+    item:
+      en: shallots
+      fr: échalotes
+    scaling: linear
+
+  - quantity: 0.5
+    unit: tsp
+    item:
+      en: sugar
+      fr: sucre
+    scaling: linear
+
+steps: []
+
+notes:
+  en: >
+    The source notes include ingredients and timing but no directions. Complete the
+    method before using this recipe in the final cookbook.
+  fr: >
+    Les notes source contiennent les ingrédients et le minutage, mais pas les
+    instructions. Complétez la méthode avant d’utiliser cette recette dans le livre final.
+
+needs_review:
+  status: true
+  reason:
+    en: >
+      Directions are missing from the source notes.
+    fr: >
+      Les instructions manquent dans les notes source.
+
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: contains
+    adaptation:
+      en: >
+        Use gluten-free pasta if this dish is completed as a pasta recipe for someone
+        avoiding gluten.
+      fr: >
+        Utilisez des pâtes sans gluten si vous finalisez cette recette pour une
+        personne qui évite le gluten.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+  citrus:
+    status: contains
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      Likely usable year-round once the recipe is completed.
+    fr: >
+      Probablement utilisable toute l’année une fois la recette complétée.
+
+wine_pairings: []
+photos: []

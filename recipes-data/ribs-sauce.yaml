@@ -1,0 +1,151 @@
+id: ribs-sauce
+
+type: component
+chapter_id: pork
+chapter_order: 80
+
+title:
+  en: Ribs Sauce
+  fr: Sauce pour ribs
+
+base_servings: 6
+yield:
+  en: about 1 cup sauce
+  fr: environ 1 tasse de sauce
+
+time:
+  total:
+    quantity: 30
+    unit: minute
+  prep:
+    quantity: 20
+    unit: minute
+  cook:
+    quantity: 10
+    unit: minute
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      A year-round barbecue sauce.
+    fr: >
+      Une sauce barbecue pour toute l’année.
+
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: unknown
+    adaptation:
+      en: >
+        Check ketchup, hot sauce, and any packaged ingredients.
+      fr: >
+        Vérifiez le ketchup, la sauce piquante et les ingrédients du commerce.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: free
+
+credits:
+  public:
+    - type: inspired_by
+      name: Inspired Taste
+      work: ribs sauce
+      note:
+        en: >
+          The source note says this sauce was adapted from Inspired Taste.
+        fr: >
+          La note indique que cette sauce est adaptée d’Inspired Taste.
+
+ingredients:
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: olive oil
+      fr: huile d’olive
+    scaling: linear
+
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: onion, finely chopped
+      fr: oignon, finement haché
+    scaling: linear
+
+  - quantity: 0.5
+    unit: tsp
+    item:
+      en: ground cumin
+      fr: cumin moulu
+    scaling: linear
+
+  - quantity: 0.5
+    unit: cup
+    item:
+      en: ketchup
+      fr: ketchup
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: hot sauce, such as Sriracha
+      fr: sauce piquante, comme Sriracha
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: light brown sugar
+      fr: cassonade claire
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: apple cider vinegar
+      fr: vinaigre de cidre
+    scaling: linear
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: salt
+      fr: sel
+    scaling: to_taste
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: black pepper
+      fr: poivre noir
+    scaling: to_taste
+
+steps:
+  - en: >
+      Sauté the onions: Finely chop the onion. Add the oil to a small pot over
+      medium heat. Once hot, add the onion and cook until translucent, 5 to
+      7 minutes.
+    fr: >
+      Faire revenir les oignons : hachez finement l’oignon. Chauffez l’huile
+      dans une petite casserole à feu moyen. Ajoutez l’oignon et faites cuire
+      jusqu’à ce qu’il soit translucide, 5 à 7 minutes.
+
+  - en: >
+      Cook the sauce: Stir in the cumin and cook for 15 to 20 seconds. Add the
+      remaining ingredients and cook for 2 to 3 minutes over medium heat,
+      stirring occasionally. Season with salt and pepper.
+    fr: >
+      Cuire la sauce : ajoutez le cumin et faites cuire 15 à 20 secondes.
+      Ajoutez le reste des ingrédients et faites cuire 2 à 3 minutes à feu
+      moyen, en remuant de temps en temps. Salez et poivrez.
+
+photos: []

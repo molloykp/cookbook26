@@ -1,0 +1,356 @@
+id: cider-maple-magret-duck-breast-salad
+
+type: food
+chapter_id: chicken
+chapter_order: 10
+
+title:
+  en: Cider and Maple Magret Duck Breast Salad
+  fr: Salade de magret de canard au cidre et à l’érable
+
+base_servings: 4
+
+time:
+  total:
+    quantity: 25
+    unit: hour
+  prep:
+    quantity: 24.5
+    unit: hour
+  cook:
+    quantity: 20
+    unit: minute
+  inactive:
+    quantity: 24
+    unit: hour
+
+seasonality:
+  availability: year_round
+  best_seasons:
+    - fall
+    - winter
+  best_months: [9, 10, 11, 12, 1, 2]
+  peak_ingredients:
+    - apples
+    - duck breast
+  notes:
+    en: >
+      Good year-round, but the apple, cider, maple, and duck combination feels
+      especially appropriate in fall and winter.
+    fr: >
+      Bonne toute l’année, mais l’association pomme, cidre, érable et canard
+      convient particulièrement à l’automne et à l’hiver.
+
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: contains
+    adaptation:
+      en: >
+        Omit the walnuts if cooking for someone avoiding tree nuts.
+      fr: >
+        Omettez les noix si vous cuisinez pour une personne qui évite les fruits
+        à coque.
+  soy:
+    status: free
+  citrus:
+    status: contains
+    adaptation:
+      en: >
+        Replace the lime juice with apple cider vinegar if avoiding citrus.
+      fr: >
+        Remplacez le jus de lime par du vinaigre de cidre si vous évitez les
+        agrumes.
+
+credits:
+  public:
+    - type: inspired_by
+      name: Maillard
+      work: Cider and Maple Magret Duck Breast Salad
+      source: Maillard.co
+      note:
+        en: >
+          Inspired by the Maillard recipe. The directions have been rewritten
+          and adapted to this cookbook format.
+        fr: >
+          Inspiré de la recette Maillard. Les instructions ont été réécrites
+          et adaptées au format de ce livre.
+
+story:
+  en: >
+    A fresh salad built around seared magret duck breast, apples, cider, maple,
+    radishes, greens, and walnuts.
+  fr: >
+    Une salade fraîche autour du magret de canard poêlé, des pommes, du cidre,
+    de l’érable, des radis, des verdures et des noix.
+
+ingredients:
+  - section:
+      en: Duck
+      fr: Canard
+
+  - quantity: 2
+    unit: each
+    item:
+      en: magret duck breasts, about 375 g each, skin scored
+      fr: magrets de canard, environ 375 g chacun, peau quadrillée
+    scaling: linear
+
+  - section:
+      en: Marinade
+      fr: Marinade
+
+  - quantity: 0.5
+    unit: cup
+    item:
+      en: apple cider
+      fr: cidre de pomme
+    scaling: linear
+
+  - quantity: 0.5
+    unit: each
+    item:
+      en: lime, juiced and zested
+      fr: lime, jus et zeste
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: maple syrup
+      fr: sirop d’érable
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: olive oil
+      fr: huile d’olive
+    scaling: linear
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: salt
+      fr: sel
+    scaling: to_taste
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: freshly ground black pepper
+      fr: poivre noir fraîchement moulu
+    scaling: to_taste
+
+  - section:
+      en: Vinaigrette
+      fr: Vinaigrette
+
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: apple cider
+      fr: cidre de pomme
+    scaling: linear
+
+  - quantity: 3
+    unit: tbsp
+    item:
+      en: Dijon mustard
+      fr: moutarde de Dijon
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: maple syrup
+      fr: sirop d’érable
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: white balsamic vinegar
+      fr: vinaigre balsamique blanc
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: olive oil
+      fr: huile d’olive
+    scaling: linear
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: salt
+      fr: sel
+    scaling: to_taste
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: freshly ground black pepper
+      fr: poivre noir fraîchement moulu
+    scaling: to_taste
+
+  - section:
+      en: Salad
+      fr: Salade
+
+  - quantity: 6
+    unit: cup
+    item:
+      en: mixed salad greens
+      fr: mesclun
+    scaling: linear
+
+  - quantity: 1
+    unit: cup
+    item:
+      en: bean sprouts
+      fr: pousses de haricot
+    scaling: linear
+
+  - quantity: 10
+    unit: each
+    item:
+      en: radishes, cut into small wedges
+      fr: radis, coupés en petits quartiers
+    scaling: linear
+
+  - quantity: 2
+    unit: each
+    item:
+      en: red Lobo apples, cut into sticks
+      fr: pommes Lobo rouges, coupées en bâtonnets
+    scaling: linear
+
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: red onion, finely sliced
+      fr: oignon rouge, finement émincé
+    scaling: linear
+
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: walnuts, coarsely chopped
+      fr: noix, grossièrement hachées
+    scaling: linear
+
+steps:
+  - en: >
+      Marinate the duck: Place the scored duck breasts in a large airtight dish.
+      In a bowl, combine the apple cider, lime juice and zest, maple syrup, olive
+      oil, salt, and pepper. Pour over the duck, turn to coat well, cover, and
+      refrigerate for 24 hours.
+    fr: >
+      Mariner le canard : placez les magrets quadrillés dans un grand plat
+      hermétique. Dans un bol, mélangez le cidre, le jus et le zeste de lime,
+      le sirop d’érable, l’huile d’olive, le sel et le poivre. Versez sur le
+      canard, retournez pour bien enrober, couvrez et réfrigérez 24 heures.
+
+  - en: >
+      Make the vinaigrette: In a bowl, whisk together the apple cider, Dijon
+      mustard, maple syrup, white balsamic vinegar, olive oil, salt, and pepper.
+      Set aside.
+    fr: >
+      Préparer la vinaigrette : dans un bol, fouettez le cidre, la moutarde de
+      Dijon, le sirop d’érable, le vinaigre balsamique blanc, l’huile d’olive,
+      le sel et le poivre. Réservez.
+
+  - en: >
+      Render the duck fat: Drain the duck breasts from the marinade. Place them
+      skin-side down in a cold skillet and set the skillet over low heat. Cook
+      for 12 to 15 minutes, moving the breasts regularly and spooning off excess
+      fat as it renders.
+    fr: >
+      Faire fondre le gras du canard : égouttez les magrets. Placez-les côté
+      peau dans une poêle froide et chauffez à feu doux. Faites cuire 12 à
+      15 minutes, en déplaçant régulièrement les magrets et en retirant le gras
+      rendu au fur et à mesure.
+
+  - en: >
+      Finish the duck: Increase the heat to medium, turn the breasts over, and
+      cook for 5 to 7 minutes more, or until the internal temperature reaches
+      135°F / 57°C. Transfer to a plate, cover loosely with foil, and rest for
+      5 minutes. Slice thinly.
+    fr: >
+      Finir le canard : augmentez le feu à moyen, retournez les magrets et
+      poursuivez la cuisson 5 à 7 minutes, ou jusqu’à ce que la température
+      interne atteigne 57°C / 135°F. Transférez sur une assiette, couvrez
+      légèrement de papier aluminium et laissez reposer 5 minutes. Tranchez
+      finement.
+
+  - en: >
+      Assemble the salad: In a large bowl, combine the salad greens, bean
+      sprouts, radishes, apple sticks, red onion, and walnuts. Add vinaigrette
+      to taste and toss well.
+    fr: >
+      Assembler la salade : dans un grand bol, mélangez les verdures, les
+      pousses de haricot, les radis, les bâtonnets de pomme, l’oignon rouge et
+      les noix. Ajoutez la vinaigrette au goût et mélangez bien.
+
+  - en: >
+      Serve: Transfer the salad to a large serving platter, arrange the duck
+      slices on top, and serve immediately.
+    fr: >
+      Servir : transférez la salade sur un grand plat, disposez les tranches
+      de canard sur le dessus et servez immédiatement.
+
+chef_note:
+  en: >
+    Start the duck in a cold pan over low heat. This gently renders the thick
+    layer of fat under the skin before the meat cooks through.
+  fr: >
+    Commencez la cuisson du canard dans une poêle froide à feu doux. Cela fait
+    fondre doucement l’épaisse couche de gras sous la peau avant que la viande
+    ne cuise complètement.
+
+notes:
+  en: >
+    Dress the salad just before serving so the greens stay crisp. Save the
+    rendered duck fat for potatoes or another savory use.
+  fr: >
+    Assaisonnez la salade juste avant de servir pour garder les verdures
+    croquantes. Gardez le gras de canard rendu pour des pommes de terre ou une
+    autre préparation salée.
+
+wine_pairings:
+  - wine:
+      en: Pinot Noir
+      fr: Pinot Noir
+    style: red
+    body: light
+    region: Burgundy or cool-climate regions
+    notes:
+      en: >
+        Pinot Noir has enough fruit for maple and apple while staying light
+        enough for salad greens.
+      fr: >
+        Le Pinot Noir a assez de fruit pour l’érable et la pomme tout en restant
+        assez léger pour les verdures.
+
+  - wine:
+      en: Off-dry Riesling
+      fr: Riesling demi-sec
+    style: white
+    body: light
+    region: Alsace or Germany
+    notes:
+      en: >
+        A lightly off-dry Riesling works with apple, maple, lime, and the rich
+        duck breast.
+      fr: >
+        Un Riesling légèrement demi-sec accompagne bien la pomme, l’érable, la
+        lime et la richesse du magret.
+
+photos: []

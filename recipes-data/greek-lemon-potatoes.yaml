@@ -1,0 +1,296 @@
+id: greek-lemon-potatoes
+
+type: food
+chapter_id: sides
+chapter_order: 10
+
+title:
+  en: Greek Lemon Potatoes
+  fr: Pommes de terre grecques au citron
+
+base_servings: 6
+
+yield:
+  en: 6 side-dish servings
+  fr: 6 portions d'accompagnement
+
+time:
+  prep:
+    quantity: 10
+    unit: minutes
+  cook:
+    quantity: 80
+    unit: minutes
+  total:
+    quantity: 90
+    unit: minutes
+
+source:
+  type: inspired_by
+  name: Natasha's Kitchen
+  url: https://natashaskitchen.com/greek-lemon-potatoes/
+  note:
+    en: >
+      Inspired by Natasha's Kitchen Greek Lemon Potatoes, with wording and
+      annotations adapted for our family cookbook format.
+    fr: >
+      Inspiré des pommes de terre grecques au citron de Natasha's Kitchen,
+      avec une rédaction et des annotations adaptées au format de notre livre
+      de recettes familial.
+
+story:
+  en: >
+    These lemony roasted potatoes are a bright, Mediterranean-style side dish:
+    tender inside, lightly crisp around the edges, and especially good with
+    chicken, lamb, salmon, or a simple grilled dinner.
+  fr: >
+    Ces pommes de terre rôties au citron sont un accompagnement lumineux aux
+    accents méditerranéens : fondantes à l'intérieur, légèrement croustillantes
+    sur les bords, et particulièrement bonnes avec du poulet, de l'agneau, du
+    saumon ou un dîner grillé tout simple.
+
+ingredients:
+  - section:
+      en: Potatoes
+      fr: Pommes de terre
+
+  - quantity: 3
+    unit: lb
+    item:
+      en: Yukon Gold potatoes, scrubbed and cut into 1-inch wedges
+      fr: pommes de terre Yukon Gold, brossées et coupées en quartiers d'environ 2,5 cm
+    scaling: linear
+
+  - section:
+      en: Lemon-Garlic Broth
+      fr: Bouillon citron-ail
+
+  - quantity: 1
+    unit: cup
+    item:
+      en: chicken stock
+      fr: bouillon de volaille
+    scaling: linear
+
+  - quantity: 0.5
+    unit: cup
+    item:
+      en: extra-virgin olive oil
+      fr: huile d'olive extra-vierge
+    scaling: linear
+
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: fresh lemon juice
+      fr: jus de citron frais
+    scaling: linear
+
+  - quantity: 4
+    unit: each
+    item:
+      en: garlic cloves, minced
+      fr: gousses d'ail, hachées
+    scaling: linear
+
+  - quantity: 2
+    unit: tsp
+    item:
+      en: dried oregano
+      fr: origan séché
+    scaling: linear
+
+  - quantity: 2
+    unit: tsp
+    item:
+      en: fine sea salt
+      fr: sel fin de mer
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: unsalted butter, cut into small pieces
+      fr: beurre doux, coupé en petits morceaux
+    scaling: linear
+
+  - section:
+      en: Garnish
+      fr: Garniture
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: finely chopped fresh parsley
+      fr: persil frais finement haché
+    scaling: linear
+
+steps:
+  - en: >
+      Preheat the oven to 400°F. In a 9-by-13-inch baking dish, stir together
+      the chicken stock, olive oil, lemon juice, garlic, oregano, and salt.
+    fr: >
+      Préchauffez le four à 200°C. Dans un plat de cuisson d'environ 23 x 33 cm,
+      mélangez le bouillon de volaille, l'huile d'olive, le jus de citron, l'ail,
+      l'origan et le sel.
+
+  - en: >
+      Add the potato wedges and toss until they are well coated with the lemony
+      broth. Spread them into an even layer; they do not need to be completely
+      submerged. Dot the top with the pieces of butter.
+    fr: >
+      Ajoutez les quartiers de pommes de terre et mélangez pour bien les enrober
+      de bouillon citronné. Étalez-les en une couche régulière ; ils n'ont pas
+      besoin d'être complètement immergés. Répartissez les morceaux de beurre
+      sur le dessus.
+
+  - en: >
+      Roast for 70 to 80 minutes, stirring the potatoes a couple of times so
+      they stay coated in the pan juices. They are ready when tender all the way
+      through and most of the liquid has been absorbed.
+    fr: >
+      Faites rôtir pendant 70 à 80 minutes, en remuant les pommes de terre une
+      ou deux fois pour les enrober du jus de cuisson. Elles sont prêtes quand
+      elles sont tendres à cœur et que la plus grande partie du liquide a été
+      absorbée.
+
+  - en: >
+      For more browned edges, broil the potatoes for 3 to 4 minutes at the end,
+      watching closely so they do not burn.
+    fr: >
+      Pour des bords plus dorés, passez les pommes de terre sous le gril pendant
+      3 à 4 minutes à la fin de la cuisson, en surveillant attentivement pour
+      éviter qu'elles ne brûlent.
+
+  - en: >
+      Toss the potatoes once more in the remaining pan sauce. Serve directly
+      from the baking dish or transfer to a platter, spooning a little pan sauce
+      over the top and finishing with chopped parsley.
+    fr: >
+      Mélangez encore une fois les pommes de terre avec le jus restant dans le
+      plat. Servez directement dans le plat de cuisson ou transférez sur un
+      plat de service, ajoutez un peu de jus par-dessus et terminez avec le
+      persil haché.
+
+chef_note:
+  en: >
+    Yukon Gold potatoes are a good choice because they hold their shape while
+    becoming creamy inside. Leaving the skins on gives better texture, but the
+    potatoes can be peeled if you prefer.
+  fr: >
+    Les pommes de terre Yukon Gold sont un bon choix car elles gardent leur
+    forme tout en devenant fondantes à l'intérieur. Garder la peau apporte une
+    meilleure texture, mais vous pouvez les éplucher si vous préférez.
+
+notes:
+  en: >
+    These potatoes are best served hot from the oven. To prepare ahead, cut the
+    potatoes earlier in the day and hold them in cold water in the refrigerator;
+    drain and dry them very well before roasting. Leftovers keep 3 to 4 days in
+    the refrigerator. Reheat in the oven or air fryer for better texture. Do not
+    freeze, as the potatoes can become mealy.
+  fr: >
+    Ces pommes de terre sont meilleures servies chaudes à la sortie du four.
+    Pour prendre de l'avance, coupez les pommes de terre plus tôt dans la journée
+    et gardez-les dans de l'eau froide au réfrigérateur ; égouttez-les et séchez-
+    les très soigneusement avant de les rôtir. Les restes se conservent 3 à 4
+    jours au réfrigérateur. Réchauffez-les au four ou à la friteuse à air pour
+    une meilleure texture. Évitez de les congeler, car leur texture peut devenir
+    farineuse.
+
+dietary:
+  dairy:
+    status: contains
+    adaptation:
+      en: >
+        Omit the butter or replace it with additional olive oil for a dairy-free
+        version.
+      fr: >
+        Omettez le beurre ou remplacez-le par un peu plus d'huile d'olive pour
+        une version sans produits laitiers.
+
+  gluten:
+    status: adaptable
+    adaptation:
+      en: >
+        Use certified gluten-free chicken stock, or vegetable stock, if cooking
+        for someone who must avoid gluten.
+      fr: >
+        Utilisez un bouillon de volaille certifié sans gluten, ou un bouillon de
+        légumes, si vous cuisinez pour une personne qui doit éviter le gluten.
+
+  peanuts:
+    status: free
+
+  tree_nuts:
+    status: free
+
+  soy:
+    status: unknown
+    adaptation:
+      en: >
+        Check the chicken stock and butter labels; use soy-free versions if
+        needed.
+      fr: >
+        Vérifiez les étiquettes du bouillon de volaille et du beurre ; utilisez
+        des versions sans soja si nécessaire.
+
+  citrus:
+    status: contains
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      Good year-round as a side dish; especially useful for Easter, spring menus,
+      grilled dinners, and Mediterranean meals.
+    fr: >
+      Bon toute l'année comme accompagnement ; particulièrement utile pour Pâques,
+      les menus de printemps, les repas grillés et les repas méditerranéens.
+
+wine_pairings:
+  - wine:
+      en: Assyrtiko
+      fr: Assyrtiko
+    style: white
+    body: medium
+    region: Santorini or other Greek regions
+    notes:
+      en: >
+        A mineral, high-acid Assyrtiko is a natural match for lemon, oregano,
+        garlic, and olive oil.
+      fr: >
+        Un Assyrtiko minéral et très vif s'accorde naturellement avec le citron,
+        l'origan, l'ail et l'huile d'olive.
+
+  - wine:
+      en: Sauvignon Blanc
+      fr: Sauvignon blanc
+    style: white
+    body: light
+    region: Loire Valley or cool-climate regions
+    notes:
+      en: >
+        Crisp acidity keeps the potatoes lively and works well with the lemony
+        pan sauce.
+      fr: >
+        Une acidité vive garde l'accord frais et accompagne bien la sauce citronnée.
+
+  - wine:
+      en: Dry Rosé
+      fr: Rosé sec
+    style: rose
+    body: light
+    region: Provence or Mediterranean regions
+    notes:
+      en: >
+        A dry rosé is versatile enough for the lemon potatoes and most grilled
+        meats or fish served alongside them.
+      fr: >
+        Un rosé sec est assez polyvalent pour accompagner les pommes de terre au
+        citron ainsi que les viandes ou poissons grillés servis avec elles.
+
+photos: []

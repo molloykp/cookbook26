@@ -1,0 +1,188 @@
+id: zippy-shepherds-pie
+type: food
+chapter_id: beef
+chapter_order: 60
+title:
+  en: Zippy Shepherd's Pie
+  fr: Parmentier de bœuf relevé
+base_servings: 4
+yield:
+  en: 4 servings
+  fr: 4 portions
+time:
+  total:
+    quantity: 45
+    unit: minutes
+  prep:
+    quantity: 20
+    unit: minutes
+  cook:
+    quantity: 25
+    unit: minutes
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: contains
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: contains
+  citrus:
+    status: free
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: Good year-round; this is a comfort-food casserole using common staples.
+    fr: Bon toute l’année ; cette recette ne dépend pas fortement des produits de saison.
+ingredients:
+- section:
+    en: Potato Topping
+    fr: Garniture de pommes de terre
+- quantity: 1
+  unit: lb
+  item:
+    en: potatoes, peeled and chopped
+    fr: pommes de terre, pelées et coupées
+  scaling: linear
+- quantity: 0.25
+  unit: cup
+  item:
+    en: milk
+    fr: lait
+  scaling: linear
+- quantity: 1
+  unit: tbsp
+  item:
+    en: butter
+    fr: beurre
+  scaling: linear
+- quantity: 1
+  unit: cup
+  item:
+    en: shredded extra-sharp Cheddar cheese
+    fr: cheddar extra-fort râpé
+  scaling: linear
+- section:
+    en: Meat Filling
+    fr: Garniture de viande
+- quantity: 1
+  unit: tbsp
+  item:
+    en: canola oil
+    fr: huile de canola
+  scaling: linear
+- quantity: 1
+  unit: lb
+  item:
+    en: ground beef
+    fr: bœuf haché
+  scaling: linear
+- quantity: 1
+  unit: each
+  item:
+    en: large onion, finely chopped
+    fr: gros oignon, finement haché
+  scaling: linear
+- quantity: 1
+  unit: each
+  item:
+    en: red bell pepper, finely chopped
+    fr: poivron rouge, finement haché
+  scaling: linear
+- quantity: 2
+  unit: clove
+  item:
+    en: garlic, finely chopped
+    fr: gousses d’ail, finement hachées
+  scaling: linear
+- quantity: 14
+  unit: oz
+  item:
+    en: beef broth
+    fr: bouillon de bœuf
+  scaling: linear
+- quantity: 2
+  unit: tbsp
+  item:
+    en: ketchup
+    fr: ketchup
+  scaling: linear
+- quantity: 1
+  unit: tbsp
+  item:
+    en: soy sauce
+    fr: sauce soja
+  scaling: linear
+- quantity: 1
+  unit: tbsp
+  item:
+    en: Worcestershire sauce
+    fr: sauce Worcestershire
+  scaling: linear
+- quantity: 1
+  unit: tsp
+  item:
+    en: mild curry powder
+    fr: poudre de curry douce
+  scaling: linear
+- quantity: 1
+  unit: tbsp
+  item:
+    en: cornstarch
+    fr: fécule de maïs
+  scaling: linear
+- quantity: 2
+  unit: each
+  item:
+    en: tomatoes, coarsely chopped
+    fr: tomates, grossièrement hachées
+  scaling: linear
+- quantity: 16
+  unit: oz
+  item:
+    en: frozen mixed peas and carrots
+    fr: mélange surgelé de petits pois et carottes
+  scaling: linear
+- quantity: null
+  unit: to_taste
+  item:
+    en: salt and pepper
+    fr: sel et poivre
+  scaling: to_taste
+steps:
+- en: Boil the potatoes in lightly salted water until tender, about 15 minutes. Drain and
+    return to the pan.
+  fr: Boil the potatoes in lightly salted water until tender, about 15 minutes. Drain and
+    return to the pan.
+- en: While the potatoes cook, heat the oil in a large skillet. Brown the ground beef with
+    the onion, red pepper, and garlic.
+  fr: While the potatoes cook, heat the oil in a large skillet. Brown the ground beef with
+    the onion, red pepper, and garlic.
+- en: Stir in the beef broth, ketchup, soy sauce, Worcestershire sauce, and curry powder.
+    Bring to a boil and simmer for 3 to 4 minutes.
+  fr: Stir in the beef broth, ketchup, soy sauce, Worcestershire sauce, and curry powder.
+    Bring to a boil and simmer for 3 to 4 minutes.
+- en: Mix the cornstarch with a little water to make a slurry. Stir it into the skillet with
+    the tomatoes, peas, and carrots. Cook until thickened, then season with salt and pepper.
+    Spoon into a casserole dish.
+  fr: Mix the cornstarch with a little water to make a slurry. Stir it into the skillet with
+    the tomatoes, peas, and carrots. Cook until thickened, then season with salt and pepper.
+    Spoon into a casserole dish.
+- en: Mash the cooked potatoes with the milk and butter until smooth. Spoon over the meat
+    mixture and sprinkle with Cheddar.
+  fr: Mash the cooked potatoes with the milk and butter until smooth. Spoon over the meat
+    mixture and sprinkle with Cheddar.
+- en: Broil for 3 to 5 minutes, until the cheese is melted and speckled brown.
+  fr: Broil for 3 to 5 minutes, until the cheese is melted and speckled brown.
+notes:
+  en: The meat mixture can be made ahead and frozen. Instant mashed potatoes can be used in
+    a hurry.
+  fr: La garniture de viande peut être préparée à l’avance et congelée. On peut utiliser une
+    purée instantanée si l’on est pressé.
+photos: []

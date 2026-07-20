@@ -47,6 +47,80 @@ def slugify(text: str) -> str:
     return text or "recipe"
 
 
+
+
+def _coerce_sort_value(value: Any) -> tuple[int, float, str] | None:
+    """Coerce optional sort fields into a stable comparable value."""
+    if value is None:
+        return None
+    if isinstance(value, str) and not value.strip():
+        return None
+    try:
+        return (0, float(value), "")
+    except (TypeError, ValueError):
+        return (1, 0.0, str(value).casefold())
+
+
+def recipe_sort_key(recipe: dict[str, Any]) -> tuple[Any, ...]:
+    """Sort recipes within a chapter.
+
+    Recipes with chapter_order come first, sorted by chapter_order. Recipes
+    without chapter_order come after, sorted alphabetically. If no recipes in a
+    chapter have chapter_order, the whole chapter is alphabetical.
+    """
+    title = localized(recipe.get("title")).casefold()
+    rid = str(recipe.get("id", "")).casefold()
+    order = _coerce_sort_value(recipe.get("chapter_order"))
+    if order is None:
+        return (1, 0, 0.0, "", title, rid)
+    kind, number, text = order
+    return (0, kind, number, text, title, rid)
+
+
+def chapter_sort_key(chapter: dict[str, Any]) -> tuple[Any, ...]:
+    """Sort chapters using sort_order, or order as a friendly alias."""
+    title = localized(chapter.get("title")).casefold()
+    cid = str(chapter.get("id", "")).casefold()
+    order = _coerce_sort_value(chapter.get("sort_order", chapter.get("order")))
+    if order is None:
+        return (1, 0, 0.0, "", title, cid)
+    kind, number, text = order
+    return (0, kind, number, text, title, cid)
+
+
+def month_range_label(best_months: Any) -> str:
+    """Return a compact label for best_months, such as Apr-Jun."""
+    if not isinstance(best_months, list):
+        return ""
+    month_names = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+    months: list[int] = []
+    for m in best_months:
+        try:
+            n = int(m)
+        except (TypeError, ValueError):
+            continue
+        if 1 <= n <= 12 and n not in months:
+            months.append(n)
+    if not months:
+        return ""
+    months.sort()
+    ranges: list[tuple[int, int]] = []
+    start = prev = months[0]
+    for n in months[1:]:
+        if n == prev + 1:
+            prev = n
+        else:
+            ranges.append((start, prev))
+            start = prev = n
+    ranges.append((start, prev))
+    parts: list[str] = []
+    for start, end in ranges:
+        if start == end:
+            parts.append(month_names[start - 1])
+        else:
+            parts.append(f"{month_names[start - 1]}-{month_names[end - 1]}")
+    return ", ".join(parts)
+
 def load_yaml_file(path: Path) -> Any:
     with path.open("r", encoding="utf-8") as f:
         return yaml.safe_load(f)
@@ -70,14 +144,13 @@ def load_recipes() -> list[dict[str, Any]]:
                 data["chapter_id"] = "drinks"
             else:
                 data["chapter_id"] = "recipes"
-        data.setdefault("chapter_order", 9999)
         normalize_recipe_links(data)
         badge = seasonality_badge(data, "en")
         if badge:
             data["seasonality_badge"] = badge
         data["search_text"] = build_search_text(data)
         recipes.append(data)
-    recipes.sort(key=lambda r: (r.get("chapter_id", ""), r.get("chapter_order", 9999), localized(r.get("title")).lower()))
+    recipes.sort(key=lambda r: (str(r.get("chapter_id", "")).casefold(),) + recipe_sort_key(r))
     return recipes
 
 
@@ -103,8 +176,7 @@ def load_chapters() -> list[dict[str, Any]]:
     for ch in chapters:
         if not isinstance(ch, dict) or not ch.get("id"):
             raise ValueError(f"Bad chapter entry in {CHAPTERS_FILE}: {ch!r}")
-        ch.setdefault("sort_order", 999)
-    chapters.sort(key=lambda c: (c.get("sort_order", 999), localized(c.get("title")).lower()))
+    chapters.sort(key=chapter_sort_key)
     return chapters
 
 
@@ -148,7 +220,7 @@ def normalize_recipe_links(recipe: dict[str, Any]) -> None:
 
 def build_search_text(recipe: dict[str, Any]) -> str:
     keys = [
-        "title", "yield", "dietary", "seasonality", "ingredients", "steps",
+        "title", "intro", "yield", "dietary", "seasonality", "storage", "ingredients", "steps",
         "notes", "story", "chef_note", "wine_pairings", "recipe_links", "related_recipes", "component_recipes", "type", "chapter_id"
     ]
     parts: list[str] = []
@@ -169,11 +241,20 @@ def seasonality_badge(recipe: dict[str, Any], lang: str = "en") -> str:
 
     availability = str(seasonality.get("availability", "")).strip().lower().replace("-", "_")
     labels = {
-        "en": {"year_round": "Year-round", "holiday": "Holiday", "pantry": "Pantry"},
-        "fr": {"year_round": "Toute l’année", "holiday": "Fête", "pantry": "Placard"},
+        "en": {"seasonal": "Seasonal", "year_round": "Year-round", "holiday": "Holiday", "pantry": "Pantry"},
+        "fr": {"seasonal": "Saisonnier", "year_round": "Toute l’année", "holiday": "Fête", "pantry": "Placard"},
     }
+
+    badge_parts: list[str] = []
     if availability in labels.get(lang, labels["en"]):
-        return labels.get(lang, labels["en"])[availability]
+        badge_parts.append(labels.get(lang, labels["en"])[availability])
+
+    months = month_range_label(seasonality.get("best_months"))
+    if months:
+        badge_parts.append(f"Best {months}")
+
+    if badge_parts:
+        return " · ".join(badge_parts)
 
     seasons = seasonality.get("best_seasons") or []
     if seasons:

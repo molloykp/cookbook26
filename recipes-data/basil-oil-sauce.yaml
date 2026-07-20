@@ -1,0 +1,137 @@
+id: basil-oil-sauce
+
+type: sauce
+chapter_id: sauces_condiments_rubs
+chapter_order: 20
+
+title:
+  en: Basil Oil Sauce
+  fr: Sauce à l’huile de basilic
+
+base_servings: null
+
+yield:
+  quantity: null
+  unit:
+    en: sauce
+    fr: sauce
+
+times:
+  prep:
+    quantity: null
+    unit: minutes
+  cook:
+    quantity: null
+    unit: minutes
+  total:
+    quantity: null
+    unit: minutes
+
+ingredients:
+  - quantity: 1
+    unit: each
+    item:
+      en: garlic clove
+      fr: gousse d’ail
+    scaling: linear
+
+  - quantity: 1
+    unit: bunch
+    item:
+      en: basil
+      fr: basilic
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: mashed potatoes
+      fr: purée de pomme de terre
+    scaling: linear
+
+  - quantity: 1
+    unit: each
+    item:
+      en: ice cube
+      fr: glaçon
+    scaling: linear
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: olive oil, as needed for consistency
+      fr: huile d’olive, selon la consistance désirée
+    scaling: to_taste
+
+steps:
+  - en: >
+      Blanch the basil: Blanch the basil for 2 to 3 minutes, then cool it in ice
+      water. Press the basil to remove excess water.
+    fr: >
+      Blanchir le basilic : Blanchissez le basilic pendant 2 à 3 minutes, puis
+      refroidissez-le dans de l’eau glacée. Pressez le basilic pour enlever
+      l’excès d’eau.
+
+  - en: >
+      Blend the sauce: Blend the basil, ice cube, garlic, and mashed potatoes.
+      Add olive oil until the sauce reaches the desired consistency.
+    fr: >
+      Mixer la sauce : Mixez le basilic, le glaçon, l’ail et la purée de pomme
+      de terre. Ajoutez de l’huile d’olive jusqu’à obtenir la consistance désirée.
+
+story:
+  en: >
+    A basil oil sauce from Fifi, using a spoonful of mashed potatoes to help give
+    the sauce body.
+  fr: >
+    Une sauce à l’huile de basilic de Fifi, avec une cuillerée de purée de pomme
+    de terre pour donner du corps à la sauce.
+
+chef_note:
+  en: >
+    The mashed potato acts as a gentle thickener and helps the basil oil emulsify.
+  fr: >
+    La purée de pomme de terre agit comme épaississant doux et aide l’huile au
+    basilic à s’émulsionner.
+
+notes:
+  en: >
+    The mashed potatoes can be leftover from the night before or frozen in small
+    portions for this sauce.
+  fr: >
+    La purée peut venir d’un reste de la veille ou être congelée en petites
+    portions pour cette sauce.
+
+dietary:
+  dairy:
+    status: adaptable
+    adaptation:
+      en: >
+        Use dairy-free mashed potatoes if needed.
+      fr: >
+        Utilisez une purée de pomme de terre sans produits laitiers si nécessaire.
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: free
+
+seasonality:
+  availability: seasonal
+  best_seasons:
+    - summer
+  best_months: [6, 7, 8, 9]
+  peak_ingredients:
+    - basil
+  notes:
+    en: >
+      Best when basil is abundant and aromatic.
+    fr: >
+      Meilleure lorsque le basilic est abondant et très parfumé.
+
+photos: []

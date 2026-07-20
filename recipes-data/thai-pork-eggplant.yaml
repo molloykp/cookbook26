@@ -1,0 +1,245 @@
+id: thai-pork-eggplant
+
+type: food
+chapter_id: pork
+chapter_order: 60
+
+title:
+  en: Thai Pork and Eggplant
+  fr: Porc thaï à l’aubergine
+
+base_servings: 6
+
+time:
+  total:
+    quantity: 18
+    unit: hour
+  prep:
+    quantity: 40
+    unit: minute
+  cook:
+    quantity: 25
+    unit: minute
+  inactive:
+    quantity: 8-18
+    unit: hour
+
+seasonality:
+  availability: seasonal
+  best_seasons:
+    - summer
+    - fall
+  best_months: [7, 8, 9, 10]
+  peak_ingredients:
+    - eggplant
+    - basil
+  notes:
+    en: >
+      Best when eggplant and basil are plentiful.
+    fr: >
+      Meilleur lorsque les aubergines et le basilic sont abondants.
+
+dietary:
+  dairy:
+    status: contains
+    adaptation:
+      en: >
+        The milk is used to soak the eggplant. It can be omitted or replaced
+        with water if needed, though the result may differ.
+      fr: >
+        Le lait sert à tremper l’aubergine. Il peut être omis ou remplacé par
+        de l’eau si nécessaire, mais le résultat changera.
+  gluten:
+    status: unknown
+    adaptation:
+      en: >
+        Use gluten-free tamari and verify the oyster sauce and fish sauce.
+      fr: >
+        Utilisez du tamari sans gluten et vérifiez la sauce d’huître et la
+        sauce poisson.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: contains
+  citrus:
+    status: free
+
+story:
+  en: >
+    Another Dan Veltri-inspired special, built around pork, eggplant, basil,
+    and a savory Thai-style sauce.
+  fr: >
+    Une autre spécialité inspirée par Dan Veltri, autour du porc, de l’aubergine,
+    du basilic et d’une sauce savoureuse d’inspiration thaïe.
+
+ingredients:
+  - quantity: 2
+    unit: lb
+    item:
+      en: pork loin
+      fr: longe de porc
+    scaling: linear
+
+  - quantity: 2-3
+    unit: each
+    item:
+      en: eggplants
+      fr: aubergines
+    scaling: linear
+
+  - quantity: 1-2
+    unit: each
+    item:
+      en: red bell peppers
+      fr: poivrons rouges
+    scaling: linear
+
+  - quantity: 1
+    unit: large
+    item:
+      en: yellow onion
+      fr: oignon jaune
+    scaling: linear
+
+  - quantity: 20-30
+    unit: leaves
+    item:
+      en: basil
+      fr: basilic
+    scaling: linear
+
+  - quantity: 0.33
+    unit: cup
+    item:
+      en: oyster sauce
+      fr: sauce d’huître
+    scaling: linear
+
+  - quantity: 4
+    unit: tbsp
+    item:
+      en: soy sauce
+      fr: sauce soja
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: fish sauce
+      fr: sauce poisson
+    scaling: linear
+
+  - quantity: 1
+    unit: tsp
+    item:
+      en: brown sugar
+      fr: cassonade
+    scaling: linear
+
+  - quantity: 1-2
+    unit: clove
+    item:
+      en: garlic, minced
+      fr: ail, haché
+    scaling: linear
+
+  - quantity: 1.5
+    unit: tbsp
+    item:
+      en: ginger, minced
+      fr: gingembre, haché
+    scaling: linear
+
+  - quantity: 2
+    unit: cup
+    item:
+      en: milk, for soaking eggplant
+      fr: lait, pour tremper l’aubergine
+    scaling: linear
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: vegetable oil
+      fr: huile végétale
+    scaling: to_taste
+
+steps:
+  - en: >
+      Marinate the pork: Trim and slice the pork into thin strips. Combine some
+      soy sauce with 1 teaspoon brown sugar and add it with the pork to a
+      plastic bag. Marinate overnight in the refrigerator, or start in the
+      morning for dinner. If you only have 30 minutes, it will still work.
+    fr: >
+      Mariner le porc : parez et coupez le porc en fines lanières. Mélangez un
+      peu de sauce soja avec 1 cuillère à café de cassonade et mettez le tout
+      avec le porc dans un sac plastique. Faites mariner toute la nuit au
+      réfrigérateur, ou commencez le matin pour le dîner. Si vous n’avez que
+      30 minutes, cela fonctionnera quand même.
+
+  - en: >
+      Make the sauce: Combine the oyster sauce, soy sauce, 1 tablespoon
+      vegetable oil, brown sugar, minced garlic, and minced ginger. Optionally
+      add a few red pepper flakes for heat.
+    fr: >
+      Préparer la sauce : mélangez la sauce d’huître, la sauce soja, 1 cuillère
+      à soupe d’huile végétale, la cassonade, l’ail haché et le gingembre
+      haché. Ajoutez éventuellement quelques flocons de piment.
+
+  - en: >
+      Prepare the eggplant: Fill a large bowl with milk. Cut the eggplant into
+      bite-size pieces, leaving the skin on if desired, and submerge them in
+      the milk. Let sit for 20 minutes, turning once or twice.
+    fr: >
+      Préparer l’aubergine : remplissez un grand bol de lait. Coupez l’aubergine
+      en morceaux, en gardant la peau si vous le souhaitez, et immergez-les dans
+      le lait. Laissez reposer 20 minutes, en les retournant une ou deux fois.
+
+  - en: >
+      Brown the pork: Add a little oil to a large skillet and brown the pork,
+      about 2 minutes per side depending on thickness. Set aside and cover to
+      keep warm.
+    fr: >
+      Dorer le porc : ajoutez un peu d’huile dans une grande poêle et faites
+      dorer le porc, environ 2 minutes par face selon l’épaisseur. Réservez et
+      couvrez pour garder au chaud.
+
+  - en: >
+      Cook the eggplant and vegetables: Add a little more oil to the skillet
+      and cook the eggplant over medium heat. After 2 or 3 minutes, add the
+      chopped red pepper and onion. Cook until the eggplant is slightly
+      translucent, about 10 minutes. If needed, add a little water and cover
+      briefly to steam.
+    fr: >
+      Cuire l’aubergine et les légumes : ajoutez un peu d’huile dans la poêle
+      et faites cuire l’aubergine à feu moyen. Après 2 ou 3 minutes, ajoutez
+      le poivron rouge et l’oignon hachés. Faites cuire jusqu’à ce que
+      l’aubergine soit légèrement translucide, environ 10 minutes. Si nécessaire,
+      ajoutez un peu d’eau et couvrez brièvement pour cuire à la vapeur.
+
+  - en: >
+      Combine and add basil: Add the pork and prepared sauce and mix for a few
+      minutes to heat through. Turn off the heat and add the basil leaves.
+      Remove from the heat just as the basil starts to wilt. Serve over jasmine
+      rice.
+    fr: >
+      Mélanger et ajouter le basilic : ajoutez le porc et la sauce préparée,
+      puis mélangez quelques minutes pour réchauffer. Coupez le feu et ajoutez
+      les feuilles de basilic. Retirez du feu dès qu’elles commencent à flétrir.
+      Servez sur du riz jasmin.
+
+notes:
+  en: >
+    Most prep can be done in advance except browning the pork and cooking the
+    vegetables. Jasmine rice usually takes 10 to 12 minutes to cook, so start it
+    as you begin cooking the vegetables. This can become vegetarian by replacing
+    the pork with tofu or omitting it.
+  fr: >
+    La plupart des étapes peuvent être faites à l’avance, sauf dorer le porc et
+    cuire les légumes. Le riz jasmin prend généralement 10 à 12 minutes, donc
+    commencez-le au moment de cuire les légumes. Ce plat peut devenir végétarien
+    en remplaçant le porc par du tofu ou en l’omettant.
+
+photos: []

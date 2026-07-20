@@ -1,0 +1,90 @@
+id: hasty-chocolate-pudding
+type: food
+chapter_id: desserts
+chapter_order: 70
+title:
+  en: Hasty Chocolate Pudding
+  fr: Pouding au chocolat rapide
+base_servings: 4
+yield:
+  en: 4 servings
+  fr: 4 portions
+time:
+  total:
+    quantity: 15
+    unit: minutes
+  prep:
+    quantity: 5
+    unit: minutes
+  cook:
+    quantity: 10
+    unit: minutes
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: free
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: Good year-round; this is a quick pantry dessert.
+    fr: Bon toute l’année ; cette recette ne dépend pas fortement des produits de saison.
+ingredients:
+- section:
+    en: Pudding
+    fr: Pouding
+- quantity: 0.5
+  unit: cup
+  item:
+    en: white sugar
+    fr: sucre blanc
+  scaling: linear
+- quantity: 0.333
+  unit: cup
+  item:
+    en: unsweetened cocoa powder
+    fr: cacao non sucré
+  scaling: linear
+- quantity: 3
+  unit: tbsp
+  item:
+    en: cornstarch
+    fr: fécule de maïs
+  scaling: linear
+- quantity: 2
+  unit: cup
+  item:
+    en: milk
+    fr: lait
+  scaling: linear
+- quantity: 2
+  unit: tsp
+  item:
+    en: vanilla extract
+    fr: extrait de vanille
+  scaling: linear
+steps:
+- en: In a microwave-safe bowl, whisk together the sugar, cocoa, and cornstarch.
+  fr: In a microwave-safe bowl, whisk together the sugar, cocoa, and cornstarch.
+- en: Whisk in the milk gradually so the mixture has no dry lumps.
+  fr: Whisk in the milk gradually so the mixture has no dry lumps.
+- en: Microwave on high for 3 minutes. Stir, then continue microwaving in 1-minute intervals,
+    stirring after each, for 2 to 4 minutes more, until shiny and thick.
+  fr: Microwave on high for 3 minutes. Stir, then continue microwaving in 1-minute intervals,
+    stirring after each, for 2 to 4 minutes more, until shiny and thick.
+- en: Stir in the vanilla.
+  fr: Stir in the vanilla.
+- en: Press plastic wrap directly onto the surface to prevent a skin and chill. Serve cold.
+  fr: Press plastic wrap directly onto the surface to prevent a skin and chill. Serve cold.
+photos: []

@@ -1,0 +1,149 @@
+id: monkfish-lotte
+type: food
+chapter_id: seafood
+chapter_order: 160
+title:
+  en: Monkfish / Lotte
+  fr: Lotte enroulée de poitrine fumée
+base_servings: 4
+times:
+  prep:
+    en: 8 minutes
+    fr: ''
+  cook:
+    en: 20 minutes
+    fr: ''
+  total:
+    en: 30 minutes
+    fr: ''
+story:
+  en: Monkfish might not be the prettiest fish, but it is tasty. This technique came from one
+    of the pork butchers in Toulouse, and it has become one of the most requested meals in the
+    house.
+  fr: ''
+ingredients:
+- quantity: 200 g each
+  unit: g
+  item:
+    en: monkfish
+    fr: queue de lotte
+  scaling: linear
+- quantity: 4
+  unit: cup
+  item:
+    en: savoy cabbage
+    fr: chou de Savoie
+  scaling: linear
+- quantity: 2
+  unit: cup
+  item:
+    en: chicken stock
+    fr: bouillon de volaille
+  scaling: linear
+- quantity: 0.5
+  unit: lb
+  item:
+    en: bacon
+    fr: poitrine de porc
+  scaling: linear
+- quantity: 2
+  unit: tbsp
+  item:
+    en: coriander or cilantro
+    fr: coriandre
+  scaling: linear
+- quantity: 4
+  unit: tbsp
+  item:
+    en: butter
+    fr: beurre
+  scaling: linear
+- quantity: 4
+  unit: tbsp
+  item:
+    en: mayonnaise
+    fr: mayonnaise
+  scaling: linear
+- quantity: 1
+  unit: each
+  item:
+    en: lemon
+    fr: citron
+  scaling: linear
+steps:
+- en: 'Dress the monkfish: season the fish with lemon zest and fresh pepper. Do not salt it, because
+    the bacon will provide plenty of salt. Wrap the monkfish with bacon slices, choosing the wrapping
+    method based on the cut of fish.'
+  fr: ''
+- en: 'Bacon, cabbage, and stock: cook the remaining bacon and set aside. Cook the cabbage in
+    the chicken stock for 3 to 4 minutes. Chop the cooked bacon into bits, add it to the cabbage,
+    and cook for another minute.'
+  fr: ''
+- en: 'Cook the fish: preheat the oven to 180°C / 350°F. Heat an oven-safe pan over medium to
+    medium-high heat. Add olive oil and cook the fish 1 to 1.5 minutes per side to brown the bacon.
+    Transfer the pan to the oven and cook for 8 to 10 minutes more, depending on thickness.'
+  fr: ''
+- en: 'Sauce: in a small bowl, combine half the lemon juice, mayonnaise, and a little pepper.
+    It should be tangy, so add more lemon juice to taste.'
+  fr: ''
+- en: 'Presentation: reheat the cabbage if necessary and mix in finely chopped coriander. Make
+    a bed of cabbage and lay the monkfish on top. If using a large piece of fish, cut it in half
+    and arrange the pieces on the cabbage. Serve the mayonnaise on the side, along with steamed
+    or grilled asparagus if desired.'
+  fr: ''
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: unknown
+    adaptation:
+      en: Verify the chicken stock, bacon, and mayonnaise labels if gluten-free is required.
+      fr: ''
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+  citrus:
+    status: contains
+seasonality:
+  availability: seasonal
+  best_seasons:
+  - summer
+  best_months:
+  - 6
+  - 7
+  - 8
+  - 9
+  peak_ingredients:
+  - seafood
+equipment: []
+photos:
+- role: process
+  layout: three_up
+  path: images/recipes/monkfish_bacon.jpg
+  caption:
+    en: Thick fatty bacon.
+    fr: Poitrine de porc épaisse et grasse.
+  alt:
+    en: Thick fatty bacon for wrapping monkfish.
+    fr: Poitrine de porc épaisse pour enrouler la lotte.
+- role: process
+  layout: three_up
+  path: images/recipes/monkfish_wrapped.jpg
+  caption:
+    en: Monkfish wrapped in bacon.
+    fr: Lotte enroulée dans la poitrine.
+  alt:
+    en: Monkfish wrapped in bacon before cooking.
+    fr: Lotte enroulée dans la poitrine avant cuisson.
+- role: hero
+  layout: three_up
+  path: images/recipes/monkfish_presentation.jpg
+  caption:
+    en: Monkfish on a bed of cabbage with sauce.
+    fr: Lotte sur lit de chou avec sauce.
+  alt:
+    en: Cooked monkfish on cabbage with sauce.
+    fr: Lotte cuite sur du chou avec sauce.

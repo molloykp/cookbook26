@@ -1,0 +1,261 @@
+id: asian-chicken-noodle-soup
+type: food
+chapter_id: soups
+chapter_order: 20
+
+title:
+  en: Asian Chicken Noodle Soup
+  fr: Soupe asiatique au poulet et aux nouilles
+
+base_servings: 4
+
+yield:
+  en: 4 servings
+  fr: 4 portions
+
+time:
+  total:
+    quantity: 30
+    unit: minutes
+  prep:
+    quantity: 10
+    unit: minutes
+  cook:
+    quantity: 20
+    unit: minutes
+
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: contains
+    adaptation:
+      en: >
+        Use gluten-free ramen or rice noodles and confirm that the chicken broth
+        and rotisserie chicken are gluten-free.
+      fr: >
+        Utilisez des ramen sans gluten ou des nouilles de riz, et vérifiez que
+        le bouillon de poulet et le poulet rôti sont sans gluten.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+    adaptation:
+      en: >
+        Check the ramen noodles, chicken broth, and rotisserie chicken labels if
+        soy is a concern.
+      fr: >
+        Vérifiez les étiquettes des ramen, du bouillon de poulet et du poulet
+        rôti si le soja est une préoccupation.
+  citrus:
+    status: contains
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      Good year-round; this soup uses vegetables and pantry ingredients that are
+      generally available throughout the year.
+    fr: >
+      Bonne toute l’année ; cette soupe utilise des légumes et des ingrédients
+      de base généralement disponibles toute l’année.
+
+ingredients:
+  - section:
+      en: Soup
+      fr: Soupe
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: coconut oil, or olive oil for a less coconut-forward flavor
+      fr: huile de coco, ou huile d’olive pour un goût de coco moins marqué
+    scaling: linear
+
+  - quantity: 1
+    unit: each
+    item:
+      en: yellow onion, chopped
+      fr: oignon jaune, haché
+    scaling: linear
+
+  - quantity: 2
+    unit: each
+    item:
+      en: red bell peppers, chopped
+      fr: poivrons rouges, hachés
+    scaling: linear
+
+  - quantity: 1
+    unit: each
+    item:
+      en: large carrot, cut into thin 2-inch pieces
+      fr: grosse carotte, coupée en fins morceaux de 5 cm
+    scaling: linear
+
+  - quantity: 2
+    unit: each
+    item:
+      en: garlic cloves, minced
+      fr: gousses d’ail, hachées
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: curry powder
+      fr: poudre de curry
+    scaling: linear
+
+  - quantity: 0.125
+    unit: tsp
+    item:
+      en: cayenne pepper, or to taste
+      fr: piment de Cayenne, ou au goût
+    scaling: to_taste
+    notes:
+      en: >
+        The original amount was higher, but even 1/4 teaspoon can be quite spicy.
+        Start with 1/8 teaspoon and adjust.
+      fr: >
+        La quantité originale était plus élevée, mais même 1/4 de cuillère à café
+        peut être assez piquant. Commencez avec 1/8 de cuillère à café et ajustez.
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: kosher salt
+      fr: sel casher
+    scaling: to_taste
+
+  - quantity: 2
+    unit: 13.5-oz can
+    item:
+      en: coconut milk, shaken well
+      fr: lait de coco, bien secoué
+    scaling: linear
+
+  - quantity: 3
+    unit: cup
+    item:
+      en: chicken broth
+      fr: bouillon de poulet
+    scaling: linear
+
+  - quantity: 2
+    unit: cup
+    item:
+      en: shredded rotisserie chicken
+      fr: poulet rôti effiloché
+    scaling: linear
+
+  - quantity: 0.333
+    unit: cup
+    item:
+      en: chopped fresh cilantro, plus more for garnish
+      fr: coriandre fraîche hachée, plus un peu pour garnir
+    scaling: linear
+
+  - quantity: 1
+    unit: package
+    item:
+      en: ramen noodles, seasoning packet discarded
+      fr: nouilles ramen, sachet d’assaisonnement jeté
+    scaling: linear
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: lime wedges, for serving
+      fr: quartiers de citron vert, pour servir
+    scaling: to_taste
+
+steps:
+  - en: >
+      Heat the coconut oil in a large pot over medium heat. Add the onion, bell
+      peppers, and carrot and cook until just tender, 6 to 8 minutes. Keep the
+      vegetables slightly crisp rather than cooking them until completely soft.
+    fr: >
+      Faites chauffer l’huile de coco dans une grande casserole à feu moyen.
+      Ajoutez l’oignon, les poivrons et la carotte, puis faites cuire jusqu’à ce
+      qu’ils soient juste tendres, 6 à 8 minutes. Gardez les légumes légèrement
+      croquants plutôt que de les cuire jusqu’à ce qu’ils soient complètement
+      tendres.
+
+  - en: >
+      Add the garlic and cook, stirring, until fragrant, about 1 minute. Add the
+      curry powder and cayenne, season with kosher salt, and stir until combined.
+    fr: >
+      Ajoutez l’ail et faites cuire en remuant jusqu’à ce qu’il soit parfumé,
+      environ 1 minute. Ajoutez la poudre de curry et le piment de Cayenne,
+      salez, puis mélangez.
+
+  - en: >
+      Pour in the coconut milk and chicken broth and bring to a simmer. Add the
+      shredded chicken, cilantro, and ramen noodles. Simmer until the noodles are
+      al dente, about 5 minutes.
+    fr: >
+      Versez le lait de coco et le bouillon de poulet, puis portez à frémissement.
+      Ajoutez le poulet effiloché, la coriandre et les nouilles ramen. Laissez
+      mijoter jusqu’à ce que les nouilles soient al dente, environ 5 minutes.
+
+  - en: >
+      Ladle into bowls, garnish with additional cilantro, and serve with lime
+      wedges.
+    fr: >
+      Versez dans des bols, garnissez de coriandre supplémentaire et servez avec
+      des quartiers de citron vert.
+
+chef_note:
+  en: >
+    Use olive oil instead of coconut oil if you want the coconut flavor to come
+    mainly from the coconut milk. Add the cayenne cautiously; the soup should be
+    warm and aromatic, not overwhelmingly hot.
+  fr: >
+    Utilisez de l’huile d’olive à la place de l’huile de coco si vous voulez que
+    le goût de coco vienne surtout du lait de coco. Ajoutez le piment de Cayenne
+    avec prudence ; la soupe doit être chaude et aromatique, sans être trop forte.
+
+notes:
+  en: >
+    The ramen seasoning packet is not used. If making ahead, prepare the soup
+    base without the noodles and add the noodles when reheating so they do not
+    become soft.
+  fr: >
+    Le sachet d’assaisonnement des ramen n’est pas utilisé. Si vous préparez la
+    soupe à l’avance, faites la base sans les nouilles et ajoutez-les au moment
+    de réchauffer afin qu’elles ne ramollissent pas.
+
+wine_pairings:
+  - wine:
+      en: Off-dry Riesling
+      fr: Riesling demi-sec
+    style: white
+    body: light
+    region: Germany or Alsace
+    notes:
+      en: >
+        A little sweetness handles the curry, coconut milk, lime, and gentle heat.
+      fr: >
+        Une légère douceur accompagne bien le curry, le lait de coco, le citron
+        vert et le piquant modéré.
+
+  - wine:
+      en: Gewürztraminer
+      fr: Gewurztraminer
+    style: white
+    body: medium
+    region: Alsace
+    notes:
+      en: >
+        Its floral aromatics work well with coconut, curry, cilantro, and ginger-like spice notes.
+      fr: >
+        Ses arômes floraux se marient bien avec le lait de coco, le curry, la
+        coriandre et les notes épicées.
+
+photos: []

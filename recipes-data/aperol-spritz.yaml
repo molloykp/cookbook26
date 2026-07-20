@@ -1,6 +1,7 @@
 id: aperol-spritz
 
 type: drink
+chapter_id: drinks
 
 title:
   en: Aperol Spritz
@@ -12,6 +13,17 @@ yield:
   en: 1 cocktail
   fr: 1 cocktail
 
+intro:
+  en: >
+    Great summer cocktail, the Aperol Spritz is a refreshing mix of Prosecco, Aperol, and 
+    sparkling water. The Aperol does a great job of adding bitterness and herbal notes
+    and making the drink less sweet.
+    Serve over ice with an orange slice.
+  fr: >
+    Excellent cocktail d’été, le Spritz à l’Aperol est un mélange rafraîchissant de
+    Prosecco, d’Aperol et d’eau gazeuse. L’Aperol ajoute de l’amertume et des notes
+    herbacées, ce qui rend la boisson moins sucrée. Servez sur glace avec une tranche
+    d’orange.
 time:
   total:
     quantity: 5
@@ -104,12 +116,11 @@ steps:
 
 story:
   en: >
-    Add a short story here about where this drink came from, when you first made
-    it, or why it belongs in the cookbook.
+    A favorite that we discussed during our time in France that now seems to be
+    everywhere.
   fr: >
-    Ajoutez ici une courte histoire sur l’origine de cette boisson, la première
-    fois que vous l’avez préparée ou pourquoi elle mérite sa place dans le livre.
-
+    Un favori dont nous avons parlé pendant notre séjour en France et qui semble
+    maintenant être partout.
 chef_note:
   en: >
     Add the sparkling ingredients gently so the drink stays lively. The glass,
@@ -118,14 +129,7 @@ chef_note:
     Ajoutez les ingrédients pétillants délicatement afin que la boisson reste
     vive. Le verre, le vin et l’eau doivent être bien froids avant le mélange.
 
-notes:
-  en: >
-    Adjust the ratio to taste. For a lighter drink, increase the sparkling water;
-    for a stronger, more bitter drink, increase the Aperol slightly.
-  fr: >
-    Ajustez les proportions selon votre goût. Pour une boisson plus légère,
-    augmentez l’eau gazeuse ; pour une boisson plus amère et plus soutenue,
-    augmentez légèrement l’Aperol.
+
 
 # photos:
 #   - role: hero

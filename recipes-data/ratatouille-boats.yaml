@@ -1,0 +1,172 @@
+id: ratatouille-boats
+type: food
+chapter_id: vegetarian
+chapter_order: 90
+title:
+  en: Ratatouille Boats
+  fr: Barquettes de courgette à la ratatouille
+base_servings: 10
+time:
+  prep: 40 minutes
+  cook: 20 minutes
+  total: 1 hour
+  need_to_start: 1 hour
+notes:
+  en: The cooked ratatouille keeps well, so you can make the full amount and use leftovers
+    by themselves or over pasta. Adjust the number of zucchini boats to match the number of
+    servings you want.
+needs_review:
+  en: The source ingredient table has several mismatched French entries. The English ingredient
+    list and directions were used as the basis for this YAML.
+ingredients:
+- section:
+    en: Ratatouille
+- quantity: 3
+  unit: clove
+  item:
+    en: garlic
+    fr: ail
+  scaling: linear
+- quantity: 1
+  unit: each
+  item:
+    en: onion
+    fr: oignon
+  scaling: linear
+- quantity: 2
+  unit: each
+  item:
+    en: eggplants
+    fr: aubergines
+  scaling: linear
+- quantity: 1
+  unit: each
+  item:
+    en: red bell pepper
+    fr: poivron rouge
+  scaling: linear
+- quantity: 1
+  unit: each
+  item:
+    en: yellow squash
+    fr: courge jaune
+  scaling: linear
+- quantity: 1
+  unit: each
+  item:
+    en: zucchini
+    fr: courgette
+  scaling: linear
+- quantity: 20
+  unit: g
+  item:
+    en: tomatoes
+    fr: tomates
+  scaling: linear
+  note:
+    en: Source says 20 g / 1 tbsp, but this likely needs review.
+- quantity: null
+  unit: to_taste
+  item:
+    en: thyme
+    fr: thym
+  scaling: to_taste
+- quantity: null
+  unit: to_taste
+  item:
+    en: parsley
+    fr: persil
+  scaling: to_taste
+- quantity: null
+  unit: to_taste
+  item:
+    en: olive oil
+    fr: huile d’olive
+  scaling: to_taste
+- quantity: null
+  unit: to_taste
+  item:
+    en: basil
+    fr: basilic
+  scaling: to_taste
+- quantity: null
+  unit: to_taste
+  item:
+    en: kosher salt
+    fr: gros sel
+  scaling: to_taste
+- quantity: null
+  unit: to_taste
+  item:
+    en: red pepper flakes
+    fr: flocons de piment rouge
+  scaling: to_taste
+- section:
+    en: Boats
+- quantity: 5
+  unit: each
+  item:
+    en: zucchini, for boats
+    fr: courgettes, pour les barquettes
+  scaling: linear
+- quantity: 3
+  unit: ball
+  item:
+    en: mozzarella
+    fr: mozzarella
+  scaling: linear
+steps:
+- en: 'Cook the vegetables: Warm olive oil in a large pot over medium-high heat. Sauté the
+    garlic and onion briefly, about 3 minutes. Add the eggplant and cook until softened and
+    lightly browned.'
+- en: 'Add the remaining vegetables: Reduce the heat to medium. Add the bell pepper, squash,
+    zucchini, and tomatoes and simmer until softened. Season with salt and red pepper flakes
+    and mix well.'
+- en: 'Make the boats: Cut the zucchini lengthwise and scoop out the seedy portion to form
+    boats. Large zucchini may make two servings per zucchini.'
+- en: 'Fill and bake: Line the scooped section of each zucchini with sliced mozzarella, then
+    top with cooked ratatouille. Bake at 400°F / 200°C for 10 to 15 minutes. Add a little
+    more mozzarella and bake about 5 minutes more.'
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: free
+seasonality:
+  availability: seasonal
+  best_seasons:
+  - summer
+  - early fall
+  best_months:
+  - 7
+  - 8
+  - 9
+  peak_ingredients:
+  - zucchini
+  - eggplant
+  - tomatoes
+  - bell peppers
+  - basil
+wine_pairings:
+- wine:
+    en: Côtes du Rhône red
+  style: red
+  body: medium
+  region: Rhône Valley
+  notes:
+    en: A soft Rhône red works well with ratatouille vegetables, herbs, and mozzarella.
+- wine:
+    en: Provençal rosé
+  style: rose
+  body: light
+  region: Provence
+  notes:
+    en: Dry rosé keeps the dish summery and fresh.

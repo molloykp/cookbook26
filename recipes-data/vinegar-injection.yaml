@@ -1,0 +1,110 @@
+id: vinegar-injection
+
+type: component
+chapter_id: pork
+chapter_order: 100
+
+title:
+  en: Vinegar Injection
+  fr: Injection au vinaigre
+
+base_servings: 1
+yield:
+  en: enough injection for one pork shoulder
+  fr: assez d’injection pour une épaule de porc
+
+time:
+  total:
+    quantity: 5
+    unit: minute
+  prep:
+    quantity: 5
+    unit: minute
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      Useful year-round for smoked pork shoulder.
+    fr: >
+      Utile toute l’année pour l’épaule de porc fumée.
+
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: free
+
+story:
+  en: >
+    When smoking pork shoulder, this is a good brine-style liquid to inject
+    into the meat.
+  fr: >
+    Pour fumer une épaule de porc, ce liquide de type saumure est très utile
+    en injection.
+
+needs_review: true
+review_notes:
+  en: >
+    The source ingredient table has one blank ingredient row with an amount of
+    2 tablespoons and French text that appears to be accidental. I preserved
+    the clear ingredients and left the blank row out.
+  fr: >
+    Le tableau source contient une ligne d’ingrédient vide avec une quantité de
+    2 cuillères à soupe et du texte français qui semble accidentel. Les
+    ingrédients clairs ont été conservés et la ligne vide a été omise.
+
+ingredients:
+  - quantity: 1
+    unit: cup
+    item:
+      en: apple juice
+      fr: jus de pomme
+    scaling: linear
+
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: brown sugar
+      fr: cassonade
+    scaling: linear
+
+  - quantity: 0.5
+    unit: tsp
+    item:
+      en: salt
+      fr: sel
+    scaling: linear
+
+  - quantity: 0.5
+    unit: tsp
+    item:
+      en: black pepper
+      fr: poivre noir
+    scaling: linear
+
+steps:
+  - en: >
+      Combine the apple juice, brown sugar, salt, and pepper. Stir until the
+      sugar and salt dissolve.
+    fr: >
+      Mélangez le jus de pomme, la cassonade, le sel et le poivre. Remuez
+      jusqu’à dissolution du sucre et du sel.
+
+  - en: >
+      Inject into pork shoulder before smoking.
+    fr: >
+      Injectez dans l’épaule de porc avant de la fumer.
+
+photos: []

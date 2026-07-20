@@ -1,0 +1,115 @@
+id: taco-soup-in-crock-pot
+type: food
+chapter_id: soups
+chapter_order: 80
+title:
+  en: Taco Soup in Crock Pot
+  fr: Soupe taco à la mijoteuse
+base_servings: 6
+yield:
+  en: about 6 servings
+  fr: environ 6 portions
+time:
+  total:
+    quantity: 8.25
+    unit: hours
+  prep:
+    quantity: 15
+    unit: minutes
+  cook:
+    quantity: 8
+    unit: hours
+dietary:
+  dairy:
+    status: adaptable
+  gluten:
+    status: unknown
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+  citrus:
+    status: free
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: Good year-round; this is a pantry and freezer-friendly slow-cooker soup.
+    fr: Bon toute l’année ; cette recette ne dépend pas fortement des produits de saison.
+ingredients:
+- section:
+    en: Soup
+    fr: Soupe
+- quantity: 1
+  unit: lb
+  item:
+    en: ground turkey or chopped cooked chicken
+    fr: dinde hachée ou poulet cuit haché
+  scaling: linear
+- quantity: 16
+  unit: oz
+  item:
+    en: frozen vegetables
+    fr: légumes surgelés
+  scaling: linear
+- quantity: 1.25
+  unit: oz
+  item:
+    en: taco seasoning mix
+    fr: mélange d’assaisonnement taco
+  scaling: linear
+- quantity: 49.5
+  unit: oz
+  item:
+    en: chicken broth, approximate
+    fr: bouillon de poulet, environ
+  scaling: linear
+- quantity: 16
+  unit: oz
+  item:
+    en: salsa, up to 24 oz
+    fr: salsa, jusqu’à 24 oz
+  scaling: linear
+- quantity: 1
+  unit: can
+  item:
+    en: corn, drained
+    fr: maïs en conserve, égoutté
+  scaling: linear
+- quantity: 14
+  unit: oz
+  item:
+    en: diced tomatoes
+    fr: tomates en dés
+  scaling: linear
+- quantity: 1
+  unit: can
+  item:
+    en: black beans, drained and rinsed
+    fr: haricots noirs, égouttés et rincés
+  scaling: linear
+- section:
+    en: Optional Garnishes
+    fr: Garnitures facultatives
+- quantity: null
+  unit: to_taste
+  item:
+    en: cheese, sour cream, extra salsa, and tortilla chips
+    fr: fromage, crème aigre, salsa supplémentaire et croustilles de maïs
+  scaling: to_taste
+steps:
+- en: Add all soup ingredients to the slow cooker. If using ground turkey, there is no need
+    to precook it; break it up well in the crock.
+  fr: Add all soup ingredients to the slow cooker. If using ground turkey, there is no need
+    to precook it; break it up well in the crock.
+- en: Cook on low all day, about 6 to 8 hours, until the meat is cooked and the soup is hot
+    and flavorful.
+  fr: Cook on low all day, about 6 to 8 hours, until the meat is cooked and the soup is hot
+    and flavorful.
+- en: Serve with cheese, sour cream, extra salsa, and tortilla chips, if desired.
+  fr: Serve with cheese, sour cream, extra salsa, and tortilla chips, if desired.
+photos: []

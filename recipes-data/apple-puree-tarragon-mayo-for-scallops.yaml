@@ -1,0 +1,109 @@
+id: apple-puree-tarragon-mayo-for-scallops
+type: food
+chapter_id: seafood
+chapter_order: 80
+title:
+  en: Apple Purée and Tarragon Mayo for Scallops
+  fr: Purée de pommes et mayonnaise à l’estragon pour Saint-Jacques
+times:
+  prep:
+    en: 25 minutes
+    fr: ''
+ingredients:
+- section:
+    en: Apple Purée
+    fr: Purée de pommes
+- quantity: 8
+  unit: each
+  item:
+    en: apples
+    fr: pommes
+  scaling: linear
+- quantity: 3
+  unit: cup
+  item:
+    en: apple juice
+    fr: jus de pomme
+  scaling: linear
+- quantity: 0.5
+  unit: cup
+  item:
+    en: sugar
+    fr: sucre
+  scaling: linear
+- quantity: 0.5
+  unit: cup
+  item:
+    en: apple cider vinegar
+    fr: vinaigre de cidre
+  scaling: linear
+- quantity: 1
+  unit: tsp
+  item:
+    en: salt
+    fr: sel
+  scaling: linear
+- section:
+    en: Tarragon Mayo
+    fr: Mayonnaise à l’estragon
+- quantity: 8
+  unit: null
+  item:
+    en: apple cider vinegar
+    fr: vinaigre de cidre
+  scaling: linear
+- quantity: 3
+  unit: cup
+  item:
+    en: mayonnaise
+    fr: mayonnaise
+  scaling: linear
+- quantity: null
+  unit: to_taste
+  item:
+    en: tarragon, thinly sliced
+    fr: estragon finement émincé
+  scaling: to_taste
+- quantity: null
+  unit: to_taste
+  item:
+    en: salt and pepper
+    fr: sel et poivre
+  scaling: to_taste
+steps:
+- en: 'Apple purée: slice the apples very thinly on a mandoline. Add the apples, apple juice,
+    sugar, apple cider vinegar, and salt to a small pot with a lid. Simmer until the apples are
+    very soft, about 20 minutes. Blend until smooth.'
+  fr: ''
+- en: 'Tarragon mayo: thinly slice the tarragon, combine with the mayonnaise and apple cider vinegar,
+    and season with salt and pepper.'
+  fr: ''
+- en: 'Use for plating scallops: place each scallop on apple purée or cauliflower purée, then
+    dot tarragon mayo between the scallops.'
+  fr: ''
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: unknown
+    adaptation:
+      en: Verify the mayonnaise and vinegar labels if gluten-free is required.
+      fr: ''
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+  citrus:
+    status: free
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+equipment: []
+photos: []
+needs_review:
+- The tarragon mayo ingredient table lists “Apple Cider Vinegar — 8” without a unit; preserved
+  for review.

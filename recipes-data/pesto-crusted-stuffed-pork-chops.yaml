@@ -1,0 +1,228 @@
+id: pesto-crusted-stuffed-pork-chops
+
+type: food
+chapter_id: pork
+chapter_order: 70
+
+title:
+  en: Pesto-Crusted Stuffed Pork Chops
+  fr: Côtes de porc farcies au pesto
+
+base_servings: 4
+
+time:
+  total:
+    quantity: 5
+    unit: hour
+  prep:
+    quantity: 20
+    unit: minute
+  cook:
+    quantity: 30
+    unit: minute
+  inactive:
+    quantity: 4
+    unit: hour
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients:
+    - basil
+  notes:
+    en: >
+      Works year-round if using prepared pesto, and is especially good when
+      fresh basil is abundant.
+    fr: >
+      Fonctionne toute l’année avec du pesto préparé, et particulièrement bien
+      lorsque le basilic frais est abondant.
+
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: adaptable
+    adaptation:
+      en: >
+        Use a gluten-free brine/flavoring and verify the pesto if needed.
+      fr: >
+        Utilisez une saumure et des aromates sans gluten et vérifiez le pesto
+        si nécessaire.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: unknown
+    adaptation:
+      en: >
+        Many pesto sauces contain pine nuts or other nuts. Use nut-free pesto
+        if needed.
+      fr: >
+        Beaucoup de pestos contiennent des pignons ou d’autres fruits à coque.
+        Utilisez un pesto sans fruits à coque si nécessaire.
+  soy:
+    status: unknown
+  citrus:
+    status: adaptable
+    adaptation:
+      en: >
+        Use vinegar rather than lemon juice if using the brine and avoiding citrus.
+      fr: >
+        Utilisez du vinaigre plutôt que du jus de citron dans la saumure si
+        vous évitez les agrumes.
+
+story:
+  en: >
+    Another Dan Veltri recipe, using thick pork chops stuffed with sun-dried
+    tomatoes, basil, cheese, and pesto.
+  fr: >
+    Une autre recette de Dan Veltri, avec de grosses côtes de porc farcies aux
+    tomates séchées, basilic, fromage et pesto.
+
+recipe_links:
+  - id: pork-brine-formula
+    label:
+      en: Pork Brine Formula
+      fr: Formule de saumure pour le porc
+    relation:
+      en: preparation
+      fr: préparation
+
+ingredients:
+  - quantity: 4
+    unit: each
+    item:
+      en: thick pork chops
+      fr: grosses côtes de porc
+    scaling: linear
+
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: chopped fresh basil
+      fr: basilic frais haché
+    scaling: linear
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: fresh feta
+      fr: feta fraîche
+    scaling: to_taste
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: sun-dried tomatoes, thinly sliced
+      fr: tomates séchées, finement tranchées
+    scaling: to_taste
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: pesto sauce
+      fr: pesto
+    scaling: to_taste
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: coarse sea salt
+      fr: gros sel de mer
+    scaling: to_taste
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: black pepper
+      fr: poivre noir
+    scaling: to_taste
+
+steps:
+  - en: >
+      Brine the pork chops for 4 hours using the pork brine formula. After
+      removing from the brine, apply a small amount of coarse sea salt and
+      pepper to help dry the surface for browning.
+    fr: >
+      Faites saumurer les côtes de porc pendant 4 heures avec la formule de
+      saumure. Après les avoir sorties, assaisonnez avec un peu de gros sel et
+      de poivre pour aider la surface à sécher avant de dorer.
+
+  - en: >
+      Brown the meat: With a little olive oil and a small amount of butter,
+      lightly brown each side of the pork chops. Do not brown the edges, because
+      the chops will be cut open for stuffing.
+    fr: >
+      Dorer la viande : avec un peu d’huile d’olive et un peu de beurre, faites
+      légèrement dorer chaque face des côtes de porc. Ne dorez pas les bords,
+      car les côtes seront ouvertes pour être farcies.
+
+  - en: >
+      Add the stuffing: Slice three-quarters of the way through the center of
+      each pork chop so it opens like a book. Add sun-dried tomatoes, cheese,
+      and basil. Place the pork chops in a baking dish and cover both sides
+      generously with pesto.
+    fr: >
+      Ajouter la farce : coupez chaque côte aux trois quarts dans l’épaisseur
+      pour l’ouvrir comme un livre. Ajoutez les tomates séchées, le fromage et
+      le basilic. Placez les côtes dans un plat de cuisson et couvrez généreusement
+      les deux faces de pesto.
+
+  - en: >
+      Bake at 350°F / 170°C for about 22 minutes, depending on thickness. Halfway
+      through cooking, flip the chops and apply more pesto.
+    fr: >
+      Faites cuire à 170°C / 350°F pendant environ 22 minutes, selon l’épaisseur.
+      À mi-cuisson, retournez les côtes et ajoutez encore du pesto.
+
+  - en: >
+      Rest: Cover the pork and let it rest for 5 minutes. If you plan to crust
+      the top, start heating the broiler.
+    fr: >
+      Repos : couvrez le porc et laissez reposer 5 minutes. Si vous voulez
+      gratiner le dessus, commencez à chauffer le gril.
+
+  - en: >
+      Optional crusting: Place the pork chops under the broiler for 3 minutes,
+      4 minutes maximum, until hot and the pesto on top sizzles.
+    fr: >
+      Croûte optionnelle : placez les côtes sous le gril pendant 3 minutes,
+      4 minutes maximum, jusqu’à ce qu’elles soient chaudes et que le pesto
+      grésille.
+
+notes:
+  en: >
+    If the sun-dried tomatoes are fresh or moist, you can roast them under the
+    broiler for a few minutes before stuffing.
+  fr: >
+    Si les tomates séchées sont fraîches ou très moelleuses, vous pouvez les
+    passer quelques minutes sous le gril avant de farcir.
+
+photos:
+  - role: process
+    layout: three_up
+    path: images/recipes/pork_pesto_for_stuffing.jpg
+    caption:
+      en: Pork chops browned and ready for stuffing.
+      fr: Côtes de porc dorées et prêtes à être farcies.
+    alt:
+      en: Browned pork chops opened for stuffing.
+      fr: Côtes de porc dorées ouvertes pour être farcies.
+  - role: process
+    layout: three_up
+    path: images/recipes/pork_pesto_in_pan.jpg
+    caption:
+      en: Stuffed pork chops after baking.
+      fr: Côtes de porc farcies après cuisson.
+    alt:
+      en: Stuffed pork chops in a baking pan.
+      fr: Côtes de porc farcies dans un plat de cuisson.
+  - role: finished
+    layout: three_up
+    path: images/recipes/pork_pesto_served.jpg
+    caption:
+      en: Finished pesto-stuffed pork chop.
+      fr: Côte de porc farcie au pesto terminée.
+    alt:
+      en: A plated stuffed pork chop with pesto.
+      fr: Une côte de porc farcie au pesto dressée.

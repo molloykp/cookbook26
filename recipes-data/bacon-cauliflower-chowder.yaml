@@ -1,0 +1,222 @@
+id: bacon-cauliflower-chowder
+type: food
+chapter_id: soups
+chapter_order: 50
+
+title:
+  en: Bacon Cauliflower Chowder
+  fr: Chaudrée de chou-fleur au bacon
+
+base_servings: 6
+
+yield:
+  en: 6 to 8 servings
+  fr: 6 à 8 portions
+
+time:
+  total:
+    quantity: 35
+    unit: minutes
+  prep:
+    quantity: 10
+    unit: minutes
+  cook:
+    quantity: 25
+    unit: minutes
+
+difficulty:
+  en: Easy
+  fr: Facile
+
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: contains
+    adaptation:
+      en: >
+        Use a gluten-free flour blend or cornstarch slurry to thicken, and confirm
+        that the broth and bacon are gluten-free.
+      fr: >
+        Utiliser un mélange de farine sans gluten ou une fécule délayée pour épaissir,
+        et vérifier que le bouillon et le bacon sont sans gluten.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+    adaptation:
+      en: >
+        Check the labels on the vegetable broth and bacon.
+      fr: >
+        Vérifier les étiquettes du bouillon de légumes et du bacon.
+  citrus:
+    status: free
+
+seasonality:
+  availability: year_round
+  best_seasons:
+    - fall
+    - winter
+  best_months: [10, 11, 12, 1, 2, 3]
+  peak_ingredients:
+    - cauliflower
+  notes:
+    en: >
+      This chowder can be made year-round, but it is especially satisfying in
+      cooler months when cauliflower is in season.
+    fr: >
+      Cette chaudrée peut être préparée toute l’année, mais elle est particulièrement
+      réconfortante pendant les mois frais, lorsque le chou-fleur est de saison.
+
+ingredients:
+  - section:
+      en: Chowder
+      fr: Chaudrée
+
+  - quantity: 4
+    unit: slice
+    item:
+      en: bacon, cut into lardons
+      fr: bacon, coupé en lardons
+    scaling: linear
+
+  - quantity: 1
+    unit: each
+    item:
+      en: medium yellow onion, chopped
+      fr: oignon jaune moyen, haché
+    scaling: linear
+
+  - quantity: 2
+    unit: each
+    item:
+      en: medium carrots, peeled and chopped
+      fr: carottes moyennes, pelées et hachées
+    scaling: linear
+
+  - quantity: 2
+    unit: stalk
+    item:
+      en: celery, chopped
+      fr: céleri, haché
+    scaling: linear
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: kosher salt
+      fr: sel casher
+    scaling: to_taste
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: freshly ground black pepper
+      fr: poivre noir fraîchement moulu
+    scaling: to_taste
+
+  - quantity: 2
+    unit: clove
+    item:
+      en: garlic, minced
+      fr: ail, haché
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: all-purpose flour
+      fr: farine tout usage
+    scaling: linear
+    notes:
+      en: >
+        Use up to 4 tbsp total for a thicker chowder.
+      fr: >
+        Utiliser jusqu’à 4 c. à soupe au total pour une chaudrée plus épaisse.
+
+  - quantity: 2
+    unit: sprig
+    item:
+      en: fresh thyme, leaves stripped and chopped
+      fr: thym frais, feuilles retirées et hachées
+    scaling: linear
+
+  - quantity: 1
+    unit: head
+    item:
+      en: cauliflower, cut into small florets
+      fr: chou-fleur, coupé en petits bouquets
+    scaling: linear
+
+  - quantity: 1
+    unit: qt
+    item:
+      en: vegetable broth
+      fr: bouillon de légumes
+    scaling: linear
+
+  - quantity: 1
+    unit: cup
+    item:
+      en: whole milk
+      fr: lait entier
+    scaling: linear
+
+steps:
+  - en: >
+      In a large pot over medium heat, cook the bacon until crisp. Transfer the
+      bacon to paper towels and drain off all but about 2 tablespoons of the fat
+      from the pot.
+    fr: >
+      Dans une grande casserole à feu moyen, cuire le bacon jusqu’à ce qu’il soit
+      croustillant. Le transférer sur du papier absorbant et retirer l’excès de gras,
+      en laissant environ 2 c. à soupe dans la casserole.
+
+  - en: >
+      Add the onion, carrots, and celery to the pot. Season with salt and pepper
+      and cook until slightly softened, about 5 minutes.
+    fr: >
+      Ajouter l’oignon, les carottes et le céleri dans la casserole. Saler, poivrer
+      et cuire jusqu’à ce que les légumes soient légèrement tendres, environ 5 minutes.
+
+  - en: >
+      Add the garlic and cook until fragrant, about 1 minute. Sprinkle in the flour
+      and cook, stirring, for 2 minutes. Stir in the thyme and cauliflower.
+    fr: >
+      Ajouter l’ail et cuire jusqu’à ce qu’il soit parfumé, environ 1 minute. Saupoudrer
+      de farine et cuire, en remuant, pendant 2 minutes. Ajouter le thym et le chou-fleur.
+
+  - en: >
+      Pour in the vegetable broth and whole milk. Bring to a boil, then immediately
+      reduce to a simmer. Cook until the cauliflower is fork-tender, about 15 minutes.
+    fr: >
+      Verser le bouillon de légumes et le lait entier. Porter à ébullition, puis réduire
+      immédiatement à feu doux. Laisser mijoter jusqu’à ce que le chou-fleur soit tendre
+      à la fourchette, environ 15 minutes.
+
+  - en: >
+      Taste and adjust the seasoning. Ladle into bowls and garnish with the crisp bacon.
+    fr: >
+      Goûter et rectifier l’assaisonnement. Servir dans des bols et garnir avec le bacon
+      croustillant.
+
+chef_note:
+  en: >
+    For a thicker chowder, increase the flour from 2 tablespoons to 4 tablespoons total.
+    Cook the flour briefly before adding the liquid so the finished soup does not taste
+    raw or pasty.
+  fr: >
+    Pour une chaudrée plus épaisse, augmenter la farine de 2 à 4 c. à soupe au total.
+    Cuire brièvement la farine avant d’ajouter le liquide afin que la soupe n’ait pas
+    un goût de farine crue.
+
+notes:
+  en: >
+    The original calorie estimate was about 211 calories per serving, depending on
+    whether the recipe is divided into 6 or 8 servings and on the exact bacon, milk,
+    and broth used.
+  fr: >
+    L’estimation originale était d’environ 211 calories par portion, selon que la recette
+    est divisée en 6 ou 8 portions et selon le bacon, le lait et le bouillon utilisés.

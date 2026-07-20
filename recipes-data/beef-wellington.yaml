@@ -1,0 +1,192 @@
+id: beef-wellington
+
+type: food
+chapter_id: beef
+chapter_order: 20
+
+title:
+  en: Beef Wellington
+  fr: Bœuf Wellington
+
+base_servings: 4
+yield:
+  en: 4 to 5 servings
+  fr: 4 à 5 portions
+
+timing:
+  prep:
+    quantity: 30
+    unit: minutes
+  cook:
+    quantity: 10
+    unit: minutes
+  total:
+    quantity: 2
+    unit: hours
+
+story:
+  en: >
+    This entry was present in the original beef chapter, but the directions were
+    incomplete in the source notes.
+  fr: >
+    Cette recette figurait dans le chapitre original consacré au bœuf, mais les
+    instructions étaient incomplètes dans les notes source.
+
+ingredients:
+  - quantity: 2
+    unit: pieces
+    item:
+      en: beef tenderloin, about 1 lb each
+      fr: filets de bœuf, environ 1 lb chacun
+    scaling: linear
+
+  - quantity: 1
+    unit: lb
+    item:
+      en: mixed mushrooms
+      fr: champignons mélangés
+    scaling: linear
+
+  - quantity: 1
+    unit: lb
+    item:
+      en: puff pastry
+      fr: pâte feuilletée
+    scaling: linear
+
+  - quantity: 8-10
+    unit: slices
+    item:
+      en: Parma ham
+      fr: jambon de Parme
+    scaling: linear
+
+  - quantity: 2
+    unit: each
+    item:
+      en: egg yolks
+      fr: jaunes d’œufs
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: ingredient missing from source notes
+      fr: ingrédient manquant dans les notes source
+    scaling: linear
+    needs_review: true
+
+  - quantity: 1
+    unit: tsp
+    item:
+      en: coarse kosher salt
+      fr: sel casher gros
+    scaling: linear
+
+  - quantity: 0.5
+    unit: tsp
+    item:
+      en: black pepper
+      fr: poivre noir
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: horseradish spread
+      fr: crème de raifort
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: mayonnaise
+      fr: mayonnaise
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: sour cream
+      fr: crème aigre
+    scaling: linear
+
+  - quantity: 4
+    unit: oz
+    item:
+      en: cream cheese
+      fr: fromage à la crème
+    scaling: linear
+
+  - quantity: null
+    unit: unknown
+    item:
+      en: lemon juice
+      fr: jus de citron
+    scaling: linear
+    needs_review: true
+
+steps: []
+
+notes:
+  en: >
+    Source notes include ingredients but no directions. Review and complete before
+    using this recipe in the final cookbook.
+  fr: >
+    Les notes source contiennent les ingrédients mais pas les instructions. À relire
+    et compléter avant d’utiliser cette recette dans le livre final.
+
+needs_review:
+  status: true
+  reason:
+    en: >
+      Directions are missing and two ingredient entries are incomplete in the source notes.
+    fr: >
+      Les instructions manquent et deux ingrédients sont incomplets dans les notes source.
+
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: contains
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+    adaptation:
+      en: >
+        Check puff pastry, mayonnaise, Parma ham, and prepared horseradish labels.
+      fr: >
+        Vérifiez les étiquettes de la pâte feuilletée, de la mayonnaise, du jambon de
+        Parme et du raifort préparé.
+  citrus:
+    status: contains
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      A year-round special-occasion dish once the recipe is completed.
+    fr: >
+      Un plat de fête adapté à toute l’année une fois la recette complétée.
+
+wine_pairings:
+  - wine:
+      en: Red Burgundy or Pinot Noir
+      fr: Bourgogne rouge ou Pinot Noir
+    style: red
+    body: medium
+    region: Burgundy or cool-climate Pinot Noir regions
+    notes:
+      en: >
+        Pinot Noir pairs naturally with mushrooms, pastry, ham, and tender beef.
+      fr: >
+        Le Pinot Noir s’accorde naturellement avec les champignons, la pâte, le jambon
+        et le filet de bœuf.
+
+photos: []

@@ -1,0 +1,188 @@
+id: chicken-mushroom-wild-rice-casserole
+type: food
+chapter_id: chicken
+chapter_order: 50
+title:
+  en: Chicken, Mushroom, and Wild Rice Casserole
+  fr: Gratin de poulet, champignons et riz sauvage
+base_servings: 8
+yield:
+  en: 8 servings
+  fr: 8 portions
+time:
+  total:
+    quantity: 1.75
+    unit: hours
+  prep:
+    quantity: 35
+    unit: minutes
+  cook:
+    quantity: 70
+    unit: minutes
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: contains
+  peanuts:
+    status: free
+  tree_nuts:
+    status: contains
+  soy:
+    status: unknown
+  citrus:
+    status: free
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: Good year-round; this is a make-ahead casserole.
+    fr: Bon toute l’année ; cette recette ne dépend pas fortement des produits de saison.
+ingredients:
+- section:
+    en: Casserole
+    fr: Gratin
+- quantity: 2
+  unit: cup
+  item:
+    en: water
+    fr: eau
+  scaling: linear
+- quantity: 0.5
+  unit: cup
+  item:
+    en: wild rice
+    fr: riz sauvage
+  scaling: linear
+- quantity: 2
+  unit: lb
+  item:
+    en: boneless, skinless chicken breasts, trimmed
+    fr: poitrines de poulet désossées et sans peau, parées
+  scaling: linear
+- quantity: 2
+  unit: tbsp
+  item:
+    en: extra-virgin olive oil
+    fr: huile d’olive extra-vierge
+  scaling: linear
+- quantity: 2
+  unit: each
+  item:
+    en: leeks, chopped and rinsed
+    fr: poireaux, hachés et rincés
+  scaling: linear
+- quantity: 1.5
+  unit: lb
+  item:
+    en: mushrooms, sliced
+    fr: champignons, tranchés
+  scaling: linear
+- quantity: 1
+  unit: cup
+  item:
+    en: dry sherry
+    fr: xérès sec
+  scaling: linear
+- quantity: 0.25
+  unit: cup
+  item:
+    en: all-purpose flour
+    fr: farine tout usage
+  scaling: linear
+- quantity: 2
+  unit: cup
+  item:
+    en: low-fat milk
+    fr: lait faible en gras
+  scaling: linear
+- quantity: 0.5
+  unit: cup
+  item:
+    en: grated Parmesan cheese
+    fr: parmesan râpé
+  scaling: linear
+- quantity: 0.5
+  unit: cup
+  item:
+    en: reduced-fat sour cream
+    fr: crème aigre allégée
+  scaling: linear
+- quantity: 0.333
+  unit: cup
+  item:
+    en: chopped flat-leaf parsley
+    fr: persil plat haché
+  scaling: linear
+- quantity: 1
+  unit: tsp
+  item:
+    en: salt
+    fr: sel
+  scaling: linear
+- quantity: 0.5
+  unit: tsp
+  item:
+    en: freshly ground pepper
+    fr: poivre fraîchement moulu
+  scaling: linear
+- quantity: 2
+  unit: cup
+  item:
+    en: frozen French-cut green beans
+    fr: haricots verts français surgelés
+  scaling: linear
+- quantity: 0.5
+  unit: cup
+  item:
+    en: sliced almonds
+    fr: amandes effilées
+  scaling: linear
+steps:
+- en: Combine the water and wild rice in a small heavy saucepan. Bring to a boil, cover, reduce
+    to a simmer, and cook until tender, 35 to 40 minutes. Drain.
+  fr: Combine the water and wild rice in a small heavy saucepan. Bring to a boil, cover, reduce
+    to a simmer, and cook until tender, 35 to 40 minutes. Drain.
+- en: Meanwhile, place the chicken in a large skillet or saucepan, cover with lightly salted
+    water, and bring to a boil. Cover, reduce the heat, and simmer gently until cooked through,
+    10 to 15 minutes. Cool and cut into bite-size pieces.
+  fr: Meanwhile, place the chicken in a large skillet or saucepan, cover with lightly salted
+    water, and bring to a boil. Cover, reduce the heat, and simmer gently until cooked through,
+    10 to 15 minutes. Cool and cut into bite-size pieces.
+- en: Heat the oil in a Dutch oven or large high-sided skillet over medium heat. Add the leeks
+    and cook until just starting to brown, 4 to 5 minutes.
+  fr: Heat the oil in a Dutch oven or large high-sided skillet over medium heat. Add the leeks
+    and cook until just starting to brown, 4 to 5 minutes.
+- en: Add the mushrooms and cook until their liquid has released and evaporated, 12 to 14
+    minutes. Add sherry, increase the heat to high, and cook until most of the liquid evaporates,
+    5 to 7 minutes.
+  fr: Add the mushrooms and cook until their liquid has released and evaporated, 12 to 14
+    minutes. Add sherry, increase the heat to high, and cook until most of the liquid evaporates,
+    5 to 7 minutes.
+- en: Sprinkle the vegetables with flour and stir to coat. Add the milk, bring to a simmer,
+    and cook 1 minute, stirring. Stir in Parmesan, sour cream, parsley, salt, and pepper.
+    Remove from heat.
+  fr: Sprinkle the vegetables with flour and stir to coat. Add the milk, bring to a simmer,
+    and cook 1 minute, stirring. Stir in Parmesan, sour cream, parsley, salt, and pepper.
+    Remove from heat.
+- en: Heat the oven to 350°F. Coat a 9-by-13-inch baking dish with cooking spray. Spread the
+    rice in an even layer, top with chicken and green beans, then pour the sauce over everything.
+    Sprinkle with almonds.
+  fr: Heat the oven to 350°F. Coat a 9-by-13-inch baking dish with cooking spray. Spread the
+    rice in an even layer, top with chicken and green beans, then pour the sauce over everything.
+    Sprinkle with almonds.
+- en: Bake until bubbling and the almonds are golden, about 30 minutes. Let stand 10 minutes
+    before serving.
+  fr: Bake until bubbling and the almonds are golden, about 30 minutes. Let stand 10 minutes
+    before serving.
+notes:
+  en: Make ahead through assembly; cover and refrigerate up to 2 days or freeze up to 1 month.
+    Thaw in the refrigerator, let stand at room temperature 30 minutes, then bake at 350°F
+    for about 1 hour. Use dry drinking sherry rather than salty cooking sherry.
+  fr: Peut être préparé à l’avance jusqu’au montage ; couvrir et réfrigérer jusqu’à 2 jours
+    ou congeler jusqu’à 1 mois. Décongeler au réfrigérateur, laisser 30 minutes à température
+    ambiante, puis cuire à 350°F environ 1 heure. Utilisez un xérès sec à boire plutôt qu’un
+    xérès de cuisine salé.
+photos: []

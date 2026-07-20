@@ -1,0 +1,110 @@
+id: carpaccio-de-saint-jacques
+type: food
+chapter_id: seafood
+chapter_order: 130
+title:
+  en: Carpaccio de Saint-Jacques
+  fr: Carpaccio de Saint-Jacques
+base_servings: 4
+times:
+  prep:
+    en: 30 minutes
+    fr: ''
+  cook:
+    en: 0 minutes
+    fr: ''
+  total:
+    en: 30 minutes
+    fr: ''
+ingredients:
+- quantity: 16
+  unit: each
+  item:
+    en: scallops
+    fr: noix de Saint-Jacques
+  scaling: linear
+- quantity: 3
+  unit: each
+  item:
+    en: passion fruit
+    fr: fruits de la passion
+  scaling: linear
+- quantity: 9
+  unit: cl
+  item:
+    en: olive oil
+    fr: huile d’olive
+  scaling: linear
+- quantity: 3
+  unit: pinch
+  item:
+    en: Espelette pepper
+    fr: piment d’Espelette
+  scaling: linear
+- quantity: 3
+  unit: pinch
+  item:
+    en: fleur de sel
+    fr: fleur de sel
+  scaling: linear
+- quantity: 140
+  unit: g
+  item:
+    en: arugula
+    fr: roquette
+  scaling: linear
+- quantity: 2
+  unit: cl
+  item:
+    en: white balsamic vinegar
+    fr: vinaigre balsamique blanc
+  scaling: linear
+steps:
+- en: 'Prepare the scallops and plates: remove the foot from the scallops. Place the scallops
+    in the freezer for 10 minutes to firm slightly, which makes them easier to slice. Chill the
+    serving plates at the same time.'
+  fr: ''
+- en: 'Passion fruit vinaigrette: cut each passion fruit in half and extract the pulp into a small
+    bowl. Mix in 5 cl olive oil and season with salt and Espelette pepper.'
+  fr: ''
+- en: 'Cut and arrange the scallops: slice the scallops very thinly and arrange them around the
+    perimeter of a cold plate. Drizzle with the passion fruit vinaigrette.'
+  fr: ''
+- en: 'Presentation: compress a handful of arugula in your hand and place it in the center of
+    the plate. Drizzle with olive oil and balsamic vinegar. Serve immediately.'
+  fr: ''
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: free
+seasonality:
+  availability: seasonal
+  best_seasons:
+  - summer
+  best_months:
+  - 6
+  - 7
+  - 8
+  - 9
+  peak_ingredients:
+  - seafood
+equipment: []
+photos:
+- role: hero
+  layout: full
+  path: images/recipes/carpaccioSaintJacque.jpg
+  caption:
+    en: Carpaccio de Saint-Jacques.
+    fr: Carpaccio de Saint-Jacques.
+  alt:
+    en: Thinly sliced scallops arranged as a carpaccio.
+    fr: Noix de Saint-Jacques finement tranchées en carpaccio.

@@ -1,0 +1,167 @@
+id: galette-des-rois
+type: food
+chapter_id: desserts
+chapter_order: 80
+title:
+  en: Galette des Rois
+  fr: Galette des rois
+base_servings: 10
+yield:
+  en: 8 to 12 servings
+  fr: 8 à 12 portions
+time:
+  total:
+    quantity: 2
+    unit: hours
+  prep:
+    quantity: 40
+    unit: minutes
+  cook:
+    quantity: 30
+    unit: minutes
+  inactive:
+    quantity: 50
+    unit: minutes
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: contains
+  peanuts:
+    status: free
+  tree_nuts:
+    status: contains
+  soy:
+    status: unknown
+  citrus:
+    status: contains
+seasonality:
+  availability: holiday
+  best_seasons:
+  - winter
+  best_months:
+  - 1
+  peak_ingredients:
+  - almond filling
+  - puff pastry
+  notes:
+    en: Traditional for Epiphany in January, but good throughout winter.
+    fr: Bon toute l’année ; cette recette ne dépend pas fortement des produits de saison.
+ingredients:
+- section:
+    en: Almond Filling
+    fr: Crème d’amande
+- quantity: 1
+  unit: cup
+  item:
+    en: almond flour, 100 g
+    fr: poudre d’amande, 100 g
+  scaling: linear
+- quantity: 0.5
+  unit: cup
+  item:
+    en: sugar, 100 g
+    fr: sucre, 100 g
+  scaling: linear
+- quantity: 1
+  unit: pinch
+  item:
+    en: salt
+    fr: sel
+  scaling: linear
+- quantity: 0.5
+  unit: each
+  item:
+    en: orange, zested
+    fr: orange, zestée
+  scaling: linear
+- quantity: 3.5
+  unit: oz
+  item:
+    en: unsalted butter, cubed, room temperature
+    fr: beurre non salé, en cubes, à température ambiante
+  scaling: linear
+- quantity: 2
+  unit: each
+  item:
+    en: large eggs, room temperature
+    fr: gros œufs, à température ambiante
+  scaling: linear
+- quantity: 2
+  unit: tsp
+  item:
+    en: rum
+    fr: rhum
+  scaling: linear
+- quantity: 0.125
+  unit: tsp
+  item:
+    en: almond extract
+    fr: extrait d’amande
+  scaling: linear
+- quantity: 1
+  unit: lb
+  item:
+    en: puff pastry, divided in two pieces and chilled
+    fr: pâte feuilletée, divisée en deux morceaux et froide
+  scaling: linear
+- quantity: 1
+  unit: each
+  item:
+    en: whole almond or candied fruit for the fève, optional
+    fr: amande entière ou fruit confit pour la fève, facultatif
+  scaling: linear
+- section:
+    en: Glaze
+    fr: Dorure
+- quantity: 1
+  unit: each
+  item:
+    en: egg yolk
+    fr: jaune d’œuf
+  scaling: linear
+- quantity: 1
+  unit: tsp
+  item:
+    en: milk
+    fr: lait
+  scaling: linear
+steps:
+- en: 'Make the almond filling: combine the almond flour, sugar, salt, and orange zest. Mash
+    in the butter until fully incorporated.'
+  fr: 'Make the almond filling: combine the almond flour, sugar, salt, and orange zest. Mash
+    in the butter until fully incorporated.'
+- en: Stir in the eggs one at a time, then the rum and almond extract. Cover and chill.
+  fr: Stir in the eggs one at a time, then the rum and almond extract. Cover and chill.
+- en: Line a baking sheet with parchment. Roll one piece of puff pastry into a 9 1/2-inch
+    circle, trim neatly, and place it on the baking sheet.
+  fr: Line a baking sheet with parchment. Roll one piece of puff pastry into a 9 1/2-inch
+    circle, trim neatly, and place it on the baking sheet.
+- en: Roll and trim the second piece of pastry. Stack it over the first with parchment or
+    plastic between them and chill for 30 minutes.
+  fr: Roll and trim the second piece of pastry. Stack it over the first with parchment or
+    plastic between them and chill for 30 minutes.
+- en: Remove the dough and filling from the refrigerator. Spread the almond filling over the
+    bottom circle, leaving a 1-inch border. Add the fève, if using.
+  fr: Remove the dough and filling from the refrigerator. Spread the almond filling over the
+    bottom circle, leaving a 1-inch border. Add the fève, if using.
+- en: Brush the exposed border with water. Top with the second pastry circle and press the
+    edges very well to seal.
+  fr: Brush the exposed border with water. Top with the second pastry circle and press the
+    edges very well to seal.
+- en: Heat the oven to 375°F. Flute the edge and score a decorative pattern on top. Whisk
+    the egg yolk with the milk and brush over the top, avoiding the sides. Poke 5 small steam
+    holes in the top.
+  fr: Heat the oven to 375°F. Flute the edge and score a decorative pattern on top. Whisk
+    the egg yolk with the milk and brush over the top, avoiding the sides. Poke 5 small steam
+    holes in the top.
+- en: Bake about 30 minutes, until browned on top and sides. Cool on a rack. Serve warm or
+    at room temperature.
+  fr: Bake about 30 minutes, until browned on top and sides. Cool on a rack. Serve warm or
+    at room temperature.
+chef_note:
+  en: Keep puff pastry cold and work quickly. If you do not want to use rum, omit it or use
+    a few drops of orange flower water.
+  fr: Gardez la pâte feuilletée bien froide et travaillez rapidement. Si vous ne voulez pas
+    utiliser de rhum, omettez-le ou utilisez quelques gouttes d’eau de fleur d’oranger.
+photos: []

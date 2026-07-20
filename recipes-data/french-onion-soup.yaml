@@ -1,0 +1,299 @@
+id: french-onion-soup
+
+type: food
+chapter_id: soups
+chapter_order: 50
+
+title:
+  en: French Onion Soup
+  fr: Soupe à l’oignon gratinée
+
+base_servings: 6
+yield:
+  en: 6 to 8 servings
+  fr: 6 à 8 portions
+
+time:
+  total:
+    quantity: 60
+    unit: minute
+  prep:
+    quantity: 15
+    unit: minute
+  cook:
+    quantity: 45
+    unit: minute
+
+seasonality:
+  availability: year_round
+  best_seasons:
+    - fall
+    - winter
+  best_months: [10, 11, 12, 1, 2, 3]
+  peak_ingredients:
+    - onions
+  notes:
+    en: >
+      Good year-round, but especially satisfying in cool weather.
+    fr: >
+      Bonne toute l’année, mais particulièrement agréable par temps frais.
+
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: contains
+    adaptation:
+      en: >
+        Use gluten-free flour and gluten-free bread if needed.
+      fr: >
+        Utilisez de la farine sans gluten et du pain sans gluten si nécessaire.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+    adaptation:
+      en: >
+        Check the stock and bread labels if avoiding soy-based additives.
+      fr: >
+        Vérifiez les étiquettes du bouillon et du pain si vous évitez les
+        additifs à base de soja.
+  citrus:
+    status: free
+
+story:
+  en: >
+    This version is built around deeply softened onions, red wine, beef stock,
+    and Gruyère-topped baguette. The notes reflect lessons learned from earlier
+    batches: use less butter if the onions are swimming in fat, and do not let
+    too much stock dilute the onion flavor.
+  fr: >
+    Cette version repose sur des oignons bien fondants, du vin rouge, du
+    bouillon de bœuf et une baguette gratinée au Gruyère. Les notes viennent
+    des essais précédents : utilisez moins de beurre si les oignons baignent
+    dans la matière grasse, et ne laissez pas trop de bouillon diluer le goût
+    des oignons.
+
+ingredients:
+  - section:
+      en: Soup
+      fr: Soupe
+
+  - quantity: 0.33
+    unit: cup
+    item:
+      en: unsalted butter, plus more if needed
+      fr: beurre doux, plus si nécessaire
+    scaling: linear
+
+  - quantity: 4
+    unit: medium
+    item:
+      en: onions, thinly sliced
+      fr: oignons, finement émincés
+    scaling: linear
+
+  - quantity: 2
+    unit: clove
+    item:
+      en: garlic, finely chopped
+      fr: ail, finement haché
+    scaling: linear
+
+  - quantity: 1
+    unit: each
+    item:
+      en: bay leaf
+      fr: feuille de laurier
+    scaling: linear
+
+  - quantity: 2
+    unit: sprig
+    item:
+      en: fresh thyme
+      fr: thym frais
+    scaling: linear
+
+  - quantity: 0.75
+    unit: cup
+    item:
+      en: red wine
+      fr: vin rouge
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: flour
+      fr: farine
+    scaling: linear
+
+  - quantity: 1.25
+    unit: quart
+    item:
+      en: beef stock, plus more as needed
+      fr: bouillon de bœuf, plus si nécessaire
+    scaling: linear
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: kosher salt
+      fr: sel kasher
+    scaling: to_taste
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: freshly ground black pepper
+      fr: poivre noir fraîchement moulu
+    scaling: to_taste
+
+  - section:
+      en: To Serve
+      fr: Pour servir
+
+  - quantity: 1
+    unit: each
+    item:
+      en: baguette
+      fr: baguette
+    scaling: linear
+
+  - quantity: 1
+    unit: cup
+    item:
+      en: grated Gruyère cheese
+      fr: Gruyère râpé
+    scaling: linear
+
+steps:
+  - en: >
+      Cook the vegetables: In a large pot over medium to medium-high heat, melt
+      the butter just until it bubbles. Add the onions, garlic, bay leaf, thyme,
+      salt, and pepper. Once the onions begin to reduce, lower the heat to low
+      or medium-low. Cook until the onions are very soft and lightly caramelized,
+      20 to 35 minutes. If a lot of excess butter pools in the pot, carefully
+      pour some off so the onions can dry and caramelize.
+    fr: >
+      Cuire les légumes : dans une grande casserole à feu moyen à moyen-vif,
+      faites fondre le beurre jusqu’à ce qu’il commence à mousser. Ajoutez les
+      oignons, l’ail, la feuille de laurier, le thym, le sel et le poivre.
+      Lorsque les oignons commencent à réduire, baissez le feu à doux ou
+      moyen-doux. Faites cuire jusqu’à ce que les oignons soient très tendres
+      et légèrement caramélisés, 20 à 35 minutes. S’il reste beaucoup de beurre
+      au fond de la casserole, versez-en prudemment une partie pour permettre
+      aux oignons de sécher et de caraméliser.
+
+  - en: >
+      Flavor with wine: Add the red wine and bring to a boil. Reduce the heat
+      and simmer until the wine has evaporated and the onions are fairly dry,
+      usually 10 to 15 minutes. Watch carefully near the end so the onions do
+      not burn.
+    fr: >
+      Parfumer au vin : ajoutez le vin rouge et portez à ébullition. Baissez
+      le feu et laissez mijoter jusqu’à ce que le vin soit évaporé et que les
+      oignons soient assez secs, généralement 10 à 15 minutes. Surveillez bien
+      la fin de cuisson pour éviter que les oignons brûlent.
+
+  - en: >
+      Thicken with flour: Remove the bay leaf and thyme sprigs. Dust the onions
+      evenly with flour and stir well. Reduce the heat to medium-low and cook
+      for 5 to 10 minutes to remove the raw flour taste.
+    fr: >
+      Épaissir avec la farine : retirez la feuille de laurier et les brins de
+      thym. Saupoudrez les oignons de farine et mélangez bien. Baissez le feu
+      à moyen-doux et faites cuire 5 à 10 minutes pour enlever le goût de farine
+      crue.
+
+  - en: >
+      Add stock and simmer: Add the beef stock and bring the soup back to a
+      simmer. Simmer for at least 10 to 20 minutes. If holding the soup longer,
+      cover the pot to avoid too much reduction; it can always be reheated
+      before serving.
+    fr: >
+      Ajouter le bouillon et mijoter : ajoutez le bouillon de bœuf et ramenez
+      la soupe à frémissement. Laissez mijoter au moins 10 à 20 minutes. Si
+      vous gardez la soupe plus longtemps, couvrez la casserole pour éviter
+      une réduction excessive ; elle pourra toujours être réchauffée avant le
+      service.
+
+  - en: >
+      Prepare the bread: Preheat the broiler. Just before serving, cut the
+      baguette into 1-inch slices, top with some of the grated Gruyère, and
+      broil until golden brown, 3 to 5 minutes.
+    fr: >
+      Préparer le pain : préchauffez le gril. Juste avant de servir, coupez la
+      baguette en tranches de 2,5 cm, garnissez-les d’une partie du Gruyère râpé
+      et faites gratiner jusqu’à coloration, 3 à 5 minutes.
+
+  - en: >
+      Serve: Ladle the soup into bowls and garnish with the remaining Gruyère.
+      You can use a slice of cheese over the top, but grated cheese is easier
+      to eat.
+    fr: >
+      Servir : versez la soupe dans les bols et garnissez avec le reste du
+      Gruyère. Vous pouvez utiliser une tranche de fromage sur le dessus, mais
+      le fromage râpé est plus facile à manger.
+
+chef_note:
+  en: >
+    The original version used 1/2 cup butter and 2 quarts of stock. Based on
+    later testing, start closer to 1/3 cup butter and 1.25 quarts stock. The
+    right amount depends on the size and weight of the onions.
+  fr: >
+    La version initiale utilisait 1/2 tasse de beurre et 2 quarts de bouillon.
+    D’après les essais suivants, commencez plutôt avec environ 1/3 tasse de
+    beurre et 1,25 quart de bouillon. La bonne quantité dépend de la taille et
+    du poids des oignons.
+
+notes:
+  en: >
+    Thyme sprigs can be hard to find once the onions soften. Add them early for
+    flavor, but remove them before the onions become very soft. As an alternative
+    serving style, cut the baguette into crouton-size pieces, cover with grated
+    cheese, broil, place the croutons in bowls, and pour the soup over them.
+    Parmesan can be substituted for Gruyère. Chicken stock can replace beef
+    stock for a lighter soup, while the red wine keeps the flavor rich.
+  fr: >
+    Les brins de thym peuvent être difficiles à retrouver lorsque les oignons
+    deviennent très tendres. Ajoutez-les tôt pour parfumer, mais retirez-les
+    avant que les oignons soient complètement fondants. Pour une autre
+    présentation, coupez la baguette en croûtons, couvrez-les de fromage râpé,
+    faites-les gratiner, mettez-les dans les bols et versez la soupe dessus.
+    Le parmesan peut remplacer le Gruyère. Le bouillon de volaille peut
+    remplacer le bouillon de bœuf pour une soupe plus légère, tandis que le vin
+    rouge garde une saveur riche.
+
+wine_pairings:
+  - wine:
+      en: Beaujolais
+      fr: Beaujolais
+    style: red
+    body: light
+    region: Beaujolais
+    notes:
+      en: >
+        Light, fresh Gamay works with the sweetness of the onions without
+        overwhelming the broth.
+      fr: >
+        Un Gamay léger et frais accompagne la douceur des oignons sans dominer
+        le bouillon.
+
+  - wine:
+      en: Côtes du Rhône
+      fr: Côtes du Rhône
+    style: red
+    body: medium
+    region: Rhône Valley
+    notes:
+      en: >
+        A medium-bodied Rhône red has enough savory depth for the onion, beef
+        stock, and Gruyère.
+      fr: >
+        Un rouge du Rhône de corps moyen a assez de profondeur pour les oignons,
+        le bouillon de bœuf et le Gruyère.
+
+photos: []

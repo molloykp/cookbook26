@@ -1,0 +1,182 @@
+id: fifi-steak-sauce
+
+type: sauce
+chapter_id: sauces_condiments_rubs
+chapter_order: 10
+
+title:
+  en: Fifi Steak Sauce
+  fr: Sauce pour steak de Fifi
+
+base_servings: null
+
+yield:
+  quantity: null
+  unit:
+    en: sauce for steak
+    fr: sauce pour steak
+
+times:
+  prep:
+    quantity: null
+    unit: minutes
+  cook:
+    quantity: null
+    unit: minutes
+  total:
+    quantity: null
+    unit: minutes
+
+ingredients:
+  - quantity: 100
+    unit: ml
+    item:
+      en: port wine
+      fr: porto
+    scaling: linear
+
+  - quantity: 100
+    unit: ml
+    item:
+      en: Madeira wine
+      fr: vin de Madère
+    scaling: linear
+
+  - quantity: 1
+    unit: each
+    item:
+      en: small shallot, diced small
+      fr: petite échalote, coupée en petits dés
+    scaling: linear
+
+  - quantity: 200
+    unit: ml
+    item:
+      en: beef stock
+      fr: bouillon de bœuf
+    scaling: linear
+
+  - quantity: 50
+    unit: g
+    item:
+      en: butter
+      fr: beurre
+    scaling: linear
+
+  - quantity: 50
+    unit: g
+    item:
+      en: cooked or canned foie gras
+      fr: foie gras cuit ou en conserve
+    scaling: linear
+
+steps:
+  - en: >
+      Sauté the shallot: Sauté the diced shallot with a little of the butter for
+      2 to 3 minutes, until it releases some moisture and becomes translucent.
+    fr: >
+      Faire revenir l’échalote : Faites revenir l’échalote coupée en dés avec un
+      peu de beurre pendant 2 à 3 minutes, jusqu’à ce qu’elle rende un peu d’eau
+      et devienne translucide.
+
+  - en: >
+      Reduce the wines: Add the port and Madeira and simmer gently until reduced
+      by half.
+    fr: >
+      Réduire les vins : Ajoutez le porto et le madère, puis laissez frémir
+      doucement jusqu’à réduction de moitié.
+
+  - en: >
+      Add the stock: Add the beef stock and simmer for 10 minutes.
+    fr: >
+      Ajouter le bouillon : Ajoutez le bouillon de bœuf et laissez mijoter
+      pendant 10 minutes.
+
+  - en: >
+      Finish with foie gras and butter: In a separate small pot, combine equal
+      parts cooked foie gras and butter, about 50 g each. Warm over low heat,
+      stirring until smooth, then pass through a chinois and add to the
+      wine-and-beef-stock mixture.
+    fr: >
+      Finir avec le foie gras et le beurre : Dans une petite casserole séparée,
+      mélangez à parts égales le foie gras cuit et le beurre, environ 50 g de
+      chaque. Chauffez doucement en remuant jusqu’à obtenir une texture lisse,
+      puis passez au chinois et ajoutez au mélange vin-bouillon.
+
+story:
+  en: >
+    This is a great and simple steak sauce from Fifi.
+  fr: >
+    Une excellente sauce pour steak, simple et savoureuse, inspirée par Fifi.
+
+chef_note:
+  en: >
+    Keep the foie gras and butter over low heat so the sauce stays smooth and
+    does not separate.
+  fr: >
+    Gardez le foie gras et le beurre à feu doux afin que la sauce reste lisse et
+    ne tranche pas.
+
+notes:
+  en: >
+    This is a rich sauce intended for steak or beef tenderloin.
+  fr: >
+    C’est une sauce riche, idéale pour un steak ou un filet de bœuf.
+
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: unknown
+    adaptation:
+      en: >
+        Use gluten-free beef stock and verify the labels on the port, Madeira,
+        and foie gras if cooking for someone who must avoid gluten.
+      fr: >
+        Utilisez un bouillon de bœuf sans gluten et vérifiez les étiquettes du
+        porto, du madère et du foie gras si vous cuisinez pour une personne qui
+        doit éviter le gluten.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+    adaptation:
+      en: >
+        Check the beef stock and foie gras labels; use soy-free versions if
+        needed.
+      fr: >
+        Vérifiez les étiquettes du bouillon de bœuf et du foie gras ; utilisez
+        des versions sans soja si nécessaire.
+  citrus:
+    status: free
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      Good year-round as a rich sauce for steak or roasted beef.
+    fr: >
+      Bon toute l’année comme sauce riche pour le steak ou le bœuf rôti.
+
+wine_pairings:
+  - wine:
+      en: Left Bank Bordeaux
+      fr: Bordeaux rive gauche
+    style: red
+    body: full
+    region: Bordeaux
+    notes:
+      en: >
+        Cabernet-driven Bordeaux has enough structure for steak and enough depth
+        for the port, Madeira, foie gras, and beef stock.
+      fr: >
+        Un Bordeaux dominé par le cabernet possède assez de structure pour le
+        steak et assez de profondeur pour le porto, le madère, le foie gras et
+        le bouillon de bœuf.
+
+photos: []

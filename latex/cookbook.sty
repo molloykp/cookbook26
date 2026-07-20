@@ -16,7 +16,7 @@
 \RequirePackage{caption}
 \RequirePackage{xparse}
 \RequirePackage{emptypage}
-
+\RequirePackage{needspace}
 
 % 7 x 10 inch Amazon KDP-style hardcover interior.
 % Confirm final margins and bleed against KDP before final upload.
@@ -68,7 +68,7 @@
   {\Huge}
 
 \titleformat{\section}
-  {\normalfont\Large\bfseries\color{CookbookAccent}}
+  {\normalfont\LARGE\bfseries\color{CookbookAccent}}
   {}{0pt}{}
 
 \newcommand{\cookbooktitle}[3]{%
@@ -291,10 +291,12 @@
 }
 
 \newcommand{\chefsnote}[1]{%
-  \begin{quote}
-  \textbf{Chef's Note}\par
-  #1
-  \end{quote}
+  \par\smallskip
+  \Needspace{4\baselineskip}%
+  \noindent{\large\sffamily\bfseries Chef Note}\par
+  \smallskip
+  #1\par
+  \smallskip
 }
 
 \newcommand{\chapterintro}[1]{%
@@ -338,13 +340,19 @@
 
 % Ingredient list
 \newenvironment{ingredientlist}{%
-  \par\medskip
+  \par\smallskip
   \noindent{\large\sffamily\bfseries Ingredients}\par
   \smallskip
-  \begin{itemize}[leftmargin=1.4em,itemsep=0.25em,topsep=0.25em]
+  \begin{itemize}[
+    leftmargin=1.35em,
+    itemsep=0.10em,
+    topsep=0.10em,
+    parsep=0pt,
+    partopsep=0pt
+  ]
 }{%
   \end{itemize}
-  \par\medskip
+  \par\smallskip
 }
 
 % Individual ingredient
@@ -355,7 +363,7 @@
 % Ingredient section heading, generated from YAML section entries
 % Usage: \ingredientsection{Beef and Marinade}
 \newcommand{\ingredientsection}[1]{%
-  \item[]\textbf{\sffamily #1}%
+  \item[]\vspace{0.15em}\textbf{\sffamily #1}\vspace{-0.10em}%
 }
 
 % Backward compatibility for older hand-written ingredient environments
@@ -371,10 +379,10 @@
 %   \item ...
 % \end{recipesteps}
 \newenvironment{recipesteps}{%
-  \par\medskip
+  \par\smallskip
   \noindent{\large\sffamily\bfseries Directions}\par
   \smallskip
-  \begin{enumerate}[leftmargin=1.8em,itemsep=0.55em,topsep=0.25em]
+  \begin{enumerate}[leftmargin=1.8em,itemsep=0.50em,topsep=0.0em]
 }{%
   \end{enumerate}
   \par\medskip
@@ -445,3 +453,62 @@
     {\small\sffamily\space --- #3}%
   \fi
 }
+
+\newcommand{\recipeseealso}[1]{%
+  \par\smallskip
+  \Needspace{2\baselineskip}%
+  \noindent{\small\sffamily\bfseries See also:}\space #1\par
+  \smallskip
+}
+
+% Side-by-side ingredient/photo layout
+% YAML usage:
+% photos:
+%   - role: hero
+%     layout: side_by_side_with_ingredients
+%     path: images/recipes/scallops-watercress.jpg
+
+\NewDocumentEnvironment{ingredientswithphoto}{m m m}{%
+  \par\medskip
+  \noindent
+  \begin{minipage}[t]{0.52\linewidth}%
+  \vspace{0pt}%
+}{%
+  \end{minipage}%
+  \hfill%
+  \begin{minipage}[t]{0.42\linewidth}%
+  \vspace{0pt}%
+  \begin{center}%
+    \includegraphics[width=\linewidth]{#1}%
+
+    \if\relax\detokenize{#2}\relax
+    \else
+      \vspace{0.35em}%
+      {\small #2}%
+    \fi
+  \end{center}%
+  \end{minipage}%
+  \par\medskip
+}
+
+\newcommand{\recipeintro}[1]{%
+  \par\medskip
+  \noindent\emph{#1}\par
+  \medskip
+}
+
+\newcommand{\recipestorage}[1]{%
+  \par\smallskip
+  \Needspace{5\baselineskip}%
+  \noindent{\large\sffamily\bfseries Storage}\par
+  \smallskip
+  #1\par
+  \smallskip
+}
+
+% Table of contents spacing
+% Make the section-number column wide enough for entries like 10.13.
+\makeatletter
+\renewcommand*\l@section{\@dottedtocline{1}{1.5em}{3.2em}}
+\makeatother
+

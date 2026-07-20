@@ -1,0 +1,227 @@
+id: fish-tacos-with-cod
+type: food
+chapter_id: seafood
+chapter_order: 30
+title:
+  en: Fish Tacos with Cod
+  fr: Tacos de morue
+base_servings: 4
+times:
+  prep:
+    en: 15 minutes
+    fr: ''
+  cook:
+    en: 10 minutes
+    fr: ''
+ingredients:
+- section:
+    en: Cod
+    fr: Morue
+- quantity: 1
+  unit: lb
+  item:
+    en: cod fillets
+    fr: filets de morue
+  scaling: linear
+- quantity: 1
+  unit: tsp
+  item:
+    en: smoked paprika
+    fr: paprika fumé
+  scaling: linear
+- quantity: 0.75
+  unit: tsp
+  item:
+    en: garlic powder
+    fr: poudre d’ail
+  scaling: linear
+- quantity: 0.75
+  unit: tsp
+  item:
+    en: ground oregano
+    fr: origan moulu
+  scaling: linear
+- quantity: 0.5
+  unit: tsp
+  item:
+    en: ground cumin
+    fr: cumin moulu
+  scaling: linear
+- quantity: 0.375
+  unit: tsp
+  item:
+    en: salt
+    fr: sel
+  scaling: linear
+- quantity: 0.5
+  unit: tsp
+  item:
+    en: black pepper
+    fr: poivre noir
+  scaling: linear
+- quantity: 0.25
+  unit: tsp
+  item:
+    en: cayenne pepper
+    fr: piment de Cayenne
+  scaling: linear
+- quantity: 1 to 2
+  unit: tbsp
+  item:
+    en: canola oil
+    fr: huile de canola
+  scaling: linear
+- section:
+    en: Slaw
+    fr: Salade de chou
+- quantity: 0.75
+  unit: cup
+  item:
+    en: shredded green cabbage
+    fr: chou vert émincé
+  scaling: linear
+- quantity: 1.25
+  unit: cup
+  item:
+    en: shredded red cabbage
+    fr: chou rouge émincé
+  scaling: linear
+- quantity: 0.5
+  unit: tsp
+  item:
+    en: salt
+    fr: sel
+  scaling: linear
+- quantity: 1.25
+  unit: tbsp
+  item:
+    en: olive oil
+    fr: huile d’olive
+  scaling: linear
+- quantity: 2
+  unit: tsp
+  item:
+    en: apple cider vinegar
+    fr: vinaigre de cidre
+  scaling: linear
+- section:
+    en: Assembly
+    fr: Assemblage
+- quantity: 2
+  unit: each
+  item:
+    en: avocados
+    fr: avocats
+  scaling: linear
+- quantity: 0.7
+  unit: cup
+  item:
+    en: diced grape tomatoes
+    fr: tomates raisins en dés
+  scaling: linear
+- quantity: 0.5
+  unit: tsp
+  item:
+    en: ground cumin
+    fr: cumin moulu
+  scaling: linear
+- quantity: 1
+  unit: cup
+  item:
+    en: red onion, finely diced
+    fr: oignon rouge finement coupé
+  scaling: linear
+- quantity: 1 to 2
+  unit: clove
+  item:
+    en: garlic, minced
+    fr: gousses d’ail hachées
+  scaling: linear
+- quantity: 0.5 to 1
+  unit: each
+  item:
+    en: jalapeño pepper, diced
+    fr: piment jalapeño en dés
+  scaling: linear
+- quantity: 2
+  unit: each
+  item:
+    en: lime wedges
+    fr: quartiers de citron vert
+  scaling: linear
+- quantity: null
+  unit: to_taste
+  item:
+    en: cilantro
+    fr: coriandre
+  scaling: to_taste
+- quantity: 1 to 2
+  unit: cup
+  item:
+    en: salsa
+    fr: salsa
+  scaling: linear
+- quantity: 8
+  unit: each
+  item:
+    en: flour tortillas
+    fr: tortillas de blé
+  scaling: linear
+steps:
+- en: 'Guacamole: combine the red onion, garlic, very finely diced jalapeño, seeded tomatoes,
+    and avocados. Add the juice of 1/2 lime. Mix and mash, then season with cumin, salt, and pepper.'
+  fr: ''
+- en: 'Prep the fish: cut the cod into 2 to 4 inch fillets. In a small bowl, combine the paprika,
+    garlic powder, oregano, cumin, salt, pepper, and cayenne. Sprinkle and rub the spice mixture
+    into the fish fillets.'
+  fr: ''
+- en: 'Slaw: in a large bowl, combine the salt, olive oil, and apple cider vinegar. Add the red
+    and green cabbage and toss evenly. Let sit at least 10 minutes; an hour is better.'
+  fr: ''
+- en: Preheat the oven so you can toast the tortillas.
+  fr: ''
+- en: 'Cook the fish: heat oil in a large pan and cook the fish, about 4 minutes per side.'
+  fr: ''
+- en: Toast the tortillas for about 2 minutes per side at roughly 400°F.
+  fr: ''
+- en: 'Assemble: break the cod into pieces and place in the tortillas. Add cabbage, avocado, tomatoes,
+    and salsa. Add cilantro and jalapeño to taste and serve with a lime wedge.'
+  fr: ''
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: contains
+    adaptation:
+      en: Use corn tortillas or certified gluten-free tortillas.
+      fr: ''
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: contains
+seasonality:
+  availability: seasonal
+  best_seasons:
+  - summer
+  best_months:
+  - 6
+  - 7
+  - 8
+  - 9
+  peak_ingredients:
+  - seafood
+equipment: []
+photos:
+- role: hero
+  layout: full
+  path: images/recipes/CodFishTacos.jpg
+  caption:
+    en: Cod fish tacos.
+    fr: Tacos de morue.
+  alt:
+    en: Cod fish tacos with cabbage slaw and avocado.
+    fr: Tacos de morue avec salade de chou et avocat.

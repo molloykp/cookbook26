@@ -1,0 +1,111 @@
+id: gimlet
+
+type: drink
+chapter_id: drinks
+
+title:
+  en: Gimlet
+  fr: Gimlet
+
+aliases:
+  - en: Elderflower Gimlet
+    fr: Gimlet à la fleur de sureau
+  - en: St-Germain Gimlet
+    fr: Gimlet au St-Germain
+
+base_servings: 1
+
+yield:
+  en: 1 cocktail
+  fr: 1 cocktail
+
+intro:
+  en: >
+    A gimlet is a sharp, clean gin cocktail built around lime and sweetness.
+    The classic version uses gin, fresh lime juice, and simple syrup. For a
+    softer floral variation, replace part of the syrup with elderflower liqueur.
+  fr: >
+    Le gimlet est un cocktail au gin, vif et net, construit autour du citron vert
+    et d’une touche de sucre. La version classique utilise du gin, du jus de
+    citron vert frais et du sirop simple. Pour une variation plus florale,
+    remplacez une partie du sirop par de la liqueur de fleur de sureau.
+
+ingredients:
+  - quantity: 2
+    unit: oz
+    item:
+      en: gin
+      fr: gin
+    scaling: linear
+
+  - quantity: 0.75
+    unit: oz
+    item:
+      en: fresh lime juice
+      fr: jus de citron vert frais
+    scaling: linear
+
+  - quantity: 0.5
+    unit: oz
+    item:
+      en: simple syrup
+      fr: sirop simple
+    scaling: linear
+    recipe_id: simple-syrup
+
+steps:
+  - en: >
+      Add the gin, lime juice, and simple syrup to a cocktail shaker filled
+      with ice.
+    fr: >
+      Ajoutez le gin, le jus de citron vert et le sirop simple dans un shaker
+      rempli de glace.
+
+  - en: >
+      Shake hard until well chilled, about 10 to 15 seconds.
+    fr: >
+      Secouez vigoureusement jusqu’à ce que le mélange soit bien froid,
+      environ 10 à 15 secondes.
+
+  - en: >
+      Strain into a chilled coupe or cocktail glass. Garnish with a lime wheel
+      or lime twist, if desired.
+    fr: >
+      Filtrez dans une coupe ou un verre à cocktail refroidi. Garnissez d’une
+      rondelle ou d’un zeste de citron vert, si désiré.
+
+variations:
+  - title:
+      en: Elderflower Gimlet
+      fr: Gimlet à la fleur de sureau
+    ingredients:
+      - quantity: 2
+        unit: oz
+        item:
+          en: gin
+          fr: gin
+      - quantity: 0.75
+        unit: oz
+        item:
+          en: fresh lime juice
+          fr: jus de citron vert frais
+      - quantity: 0.5
+        unit: oz
+        item:
+          en: elderflower liqueur, such as St-Germain
+          fr: liqueur de fleur de sureau, comme le St-Germain
+      - quantity: 0.25
+        unit: oz
+        item:
+          en: simple syrup
+          fr: sirop simple
+        recipe_id: simple-syrup
+    notes:
+      en: >
+        Shake and serve the same way as the classic gimlet. The elderflower
+        liqueur brings sweetness and floral aroma, so this version uses less
+        simple syrup.
+      fr: >
+        Secouez et servez de la même façon que le gimlet classique. La liqueur
+        de fleur de sureau apporte du sucre et un parfum floral ; cette version
+        utilise donc moins de sirop simple.

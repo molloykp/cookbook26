@@ -1,0 +1,134 @@
+id: lazy-day-gluten-free-baked-potato-soup
+type: food
+chapter_id: soups
+chapter_order: 100
+title:
+  en: Lazy Day Gluten-Free Crock Pot Baked Potato Soup
+  fr: Soupe de pomme de terre au four sans gluten à la mijoteuse
+base_servings: 8
+yield:
+  en: about 8 servings
+  fr: environ 8 portions
+time:
+  total:
+    quantity: 8.25
+    unit: hours
+  prep:
+    quantity: 15
+    unit: minutes
+  cook:
+    quantity: 8
+    unit: hours
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: unknown
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+  citrus:
+    status: free
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: Good year-round; this slow-cooker soup uses freezer staples.
+    fr: Bon toute l’année ; cette recette ne dépend pas fortement des produits de saison.
+ingredients:
+- section:
+    en: Soup
+    fr: Soupe
+- quantity: 2
+  unit: qt
+  item:
+    en: chicken broth
+    fr: bouillon de poulet
+  scaling: linear
+- quantity: 60
+  unit: oz
+  item:
+    en: frozen cubed hash browns
+    fr: pommes de terre en cubes surgelées
+  scaling: linear
+- quantity: 0.5
+  unit: cup
+  item:
+    en: finely diced onion
+    fr: oignon finement haché
+  scaling: linear
+- quantity: 2
+  unit: clove
+  item:
+    en: garlic, finely diced
+    fr: gousses d’ail, finement hachées
+  scaling: linear
+- quantity: 2
+  unit: each
+  item:
+    en: chicken bouillon cubes
+    fr: cubes de bouillon de poulet
+  scaling: linear
+- quantity: 0.25
+  unit: tsp
+  item:
+    en: black pepper
+    fr: poivre noir
+  scaling: linear
+- quantity: 0.333
+  unit: stick
+  item:
+    en: butter, optional
+    fr: beurre, facultatif
+  scaling: linear
+- quantity: 2.67
+  unit: oz
+  item:
+    en: cream cheese, or to taste
+    fr: fromage à la crème, ou au goût
+  scaling: linear
+- section:
+    en: Toppings
+    fr: Garnitures
+- quantity: null
+  unit: to_taste
+  item:
+    en: shredded extra-sharp Cheddar cheese
+    fr: cheddar extra-fort râpé
+  scaling: to_taste
+- quantity: null
+  unit: to_taste
+  item:
+    en: sour cream
+    fr: crème aigre
+  scaling: to_taste
+- quantity: null
+  unit: to_taste
+  item:
+    en: real bacon bits
+    fr: morceaux de bacon
+  scaling: to_taste
+steps:
+- en: Add all soup ingredients except the cream cheese to the crock pot in the morning.
+  fr: Add all soup ingredients except the cream cheese to the crock pot in the morning.
+- en: Cook on low for 8 hours, or on high for 4 hours, until the potatoes are soft and the
+    broth begins to look creamy.
+  fr: Cook on low for 8 hours, or on high for 4 hours, until the potatoes are soft and the
+    broth begins to look creamy.
+- en: Stir or use an immersion blender to reach the consistency you like, smooth or chunky.
+  fr: Stir or use an immersion blender to reach the consistency you like, smooth or chunky.
+- en: Add the cream cheese and stir or blend until dissolved and fully incorporated.
+  fr: Add the cream cheese and stir or blend until dissolved and fully incorporated.
+- en: Serve topped with extra-sharp Cheddar, bacon pieces, and sour cream.
+  fr: Serve topped with extra-sharp Cheddar, bacon pieces, and sour cream.
+notes:
+  en: The original note suggested skipping the butter and using much less than the full 8
+    oz package of cream cheese so the dairy does not overwhelm the potato flavor.
+  fr: La note originale suggérait d’omettre le beurre et d’utiliser bien moins que le paquet
+    entier de fromage à la crème afin de ne pas masquer le goût de pomme de terre.
+photos: []

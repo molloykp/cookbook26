@@ -1,0 +1,117 @@
+id: tuscan-tortellini-salad
+type: food
+chapter_id: sides
+chapter_order: 30
+title:
+  en: Tuscan Tortellini Salad
+  fr: Salade de tortellini à la toscane
+base_servings: 6
+yield:
+  en: 6 servings
+  fr: 6 portions
+time:
+  total:
+    quantity: 25
+    unit: minutes
+  prep:
+    quantity: 10
+    unit: minutes
+  cook:
+    quantity: 15
+    unit: minutes
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: contains
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+  citrus:
+    status: free
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: Good year-round; this pasta salad uses prepared tortellini and pantry ingredients.
+    fr: Bon toute l’année ; cette recette ne dépend pas fortement des produits de saison.
+ingredients:
+- section:
+    en: Salad
+    fr: Salade
+- quantity: 1
+  unit: lb
+  item:
+    en: fresh cheese tortellini
+    fr: tortellini frais au fromage
+  scaling: linear
+- quantity: 4
+  unit: slice
+  item:
+    en: prosciutto, chopped
+    fr: tranches de prosciutto, hachées
+  scaling: linear
+- quantity: 0.5
+  unit: cup
+  item:
+    en: baby spinach
+    fr: jeunes pousses d’épinards
+  scaling: linear
+- quantity: 0.5
+  unit: cup
+  item:
+    en: oil-packed sun-dried tomatoes, chopped
+    fr: tomates séchées à l’huile, hachées
+  scaling: linear
+- quantity: 0.25
+  unit: cup
+  item:
+    en: freshly grated Parmesan
+    fr: parmesan fraîchement râpé
+  scaling: linear
+- section:
+    en: Dressing
+    fr: Vinaigrette
+- quantity: 0.25
+  unit: cup
+  item:
+    en: extra-virgin olive oil
+    fr: huile d’olive extra-vierge
+  scaling: linear
+- quantity: 2
+  unit: tbsp
+  item:
+    en: balsamic vinegar
+    fr: vinaigre balsamique
+  scaling: linear
+- quantity: null
+  unit: to_taste
+  item:
+    en: kosher salt
+    fr: sel casher
+  scaling: to_taste
+- quantity: null
+  unit: to_taste
+  item:
+    en: freshly ground black pepper
+    fr: poivre noir fraîchement moulu
+  scaling: to_taste
+steps:
+- en: Cook the tortellini in a large pot of salted boiling water according to package directions.
+    Drain and transfer to a large serving bowl.
+  fr: Cook the tortellini in a large pot of salted boiling water according to package directions.
+    Drain and transfer to a large serving bowl.
+- en: Whisk together the olive oil and balsamic vinegar. Season with salt and pepper.
+  fr: Whisk together the olive oil and balsamic vinegar. Season with salt and pepper.
+- en: Add the prosciutto, spinach, sun-dried tomatoes, and dressing to the bowl. Toss until
+    well combined.
+  fr: Add the prosciutto, spinach, sun-dried tomatoes, and dressing to the bowl. Toss until
+    well combined.
+- en: Garnish with Parmesan and serve.
+  fr: Garnish with Parmesan and serve.
+photos: []

@@ -1,0 +1,145 @@
+id: homemade-salsa
+type: food
+chapter_id: appetizers
+chapter_order: 60
+title:
+  en: Homemade Salsa
+  fr: Salsa maison
+base_servings: 14
+yield:
+  en: about 14 appetizer servings
+  fr: environ 14 portions apéritives
+time:
+  total:
+    quantity: 5
+    unit: minutes
+  prep:
+    quantity: 5
+    unit: minutes
+  cook:
+    quantity: 0
+    unit: minutes
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: contains
+seasonality:
+  availability: year_round
+  best_seasons:
+  - summer
+  best_months:
+  - 6
+  - 7
+  - 8
+  - 9
+  peak_ingredients:
+  - tomatoes
+  - cilantro
+  notes:
+    en: Good year-round with canned tomatoes, but best in summer when fresh tomatoes are ripe.
+    fr: Bon toute l’année ; cette recette ne dépend pas fortement des produits de saison.
+ingredients:
+- section:
+    en: Salsa
+    fr: Salsa
+- quantity: 1.25
+  unit: lb
+  item:
+    en: ripe Roma tomatoes, about 5 to 6
+    fr: tomates Roma mûres, environ 5 à 6
+  scaling: linear
+- quantity: 14.5
+  unit: oz
+  item:
+    en: petite diced tomatoes, canned
+    fr: petites tomates en dés en conserve
+  scaling: linear
+- quantity: 2
+  unit: each
+  item:
+    en: green onions, trimmed and cut into thirds
+    fr: oignons verts, parés et coupés en tiers
+  scaling: linear
+- quantity: 0.333
+  unit: cup
+  item:
+    en: chopped red onion
+    fr: oignon rouge haché
+  scaling: linear
+- quantity: 1
+  unit: each
+  item:
+    en: jalapeño pepper, seeded and roughly chopped
+    fr: piment jalapeño, épépiné et grossièrement haché
+  scaling: linear
+- quantity: 0.333
+  unit: cup
+  item:
+    en: fresh cilantro
+    fr: coriandre fraîche
+  scaling: linear
+- quantity: 1
+  unit: clove
+  item:
+    en: garlic, roughly chopped
+    fr: gousse d’ail, grossièrement hachée
+  scaling: linear
+- quantity: 2
+  unit: tbsp
+  item:
+    en: fresh lime juice
+    fr: jus de citron vert frais
+  scaling: linear
+- quantity: 0.5
+  unit: tsp
+  item:
+    en: chili powder
+    fr: poudre de chili
+  scaling: linear
+- quantity: 0.25
+  unit: tsp
+  item:
+    en: ground cumin
+    fr: cumin moulu
+  scaling: linear
+- quantity: 0.5
+  unit: tsp
+  item:
+    en: granulated sugar
+    fr: sucre granulé
+  scaling: linear
+- quantity: null
+  unit: to_taste
+  item:
+    en: salt and freshly ground black pepper
+    fr: sel et poivre noir fraîchement moulu
+  scaling: to_taste
+steps:
+- en: Combine all ingredients in a food processor. Pulse in short 1-second bursts until finely
+    chopped but not puréed.
+  fr: Combine all ingredients in a food processor. Pulse in short 1-second bursts until finely
+    chopped but not puréed.
+- en: Taste and adjust salt, pepper, lime, or heat as needed. Serve with tortilla chips.
+  fr: Taste and adjust salt, pepper, lime, or heat as needed. Serve with tortilla chips.
+- en: Refrigerate leftovers in a covered container for up to 1 week.
+  fr: Refrigerate leftovers in a covered container for up to 1 week.
+story:
+  en: This salsa came from a printed Cooking Classy recipe and was saved as a go-to family
+    salsa.
+  fr: Cette salsa vient d’une recette imprimée de Cooking Classy et a été conservée comme
+    salsa familiale de référence.
+notes:
+  en: For a thinner salsa, add a little tomato juice or tomato sauce. Canned diced tomatoes
+    with mild green chiles or fire-roasted tomatoes also work well.
+  fr: Pour une salsa plus fluide, ajoutez un peu de jus de tomate ou de sauce tomate. Des
+    tomates en dés avec piments verts doux ou des tomates rôties au feu conviennent aussi.
+photos: []

@@ -1,0 +1,124 @@
+id: vieux-carre
+
+type: drink
+chapter_id: drinks
+
+title:
+  en: Vieux Carré
+  fr: Vieux Carré
+
+base_servings: 1
+
+yield:
+  en: 1 cocktail
+  fr: 1 cocktail
+
+intro:
+  en: >
+    Great alternative to a Manhattan, the Vieux Carre is a classic cocktail from New Orleans. It is a
+    complex mix of rye whiskey, cognac, sweet vermouth, and bitters. This was an Ethan Herman suggestion
+    and we are so glad he shared it with us.  Traditionally served with Peychaud’s bitters, 
+    this uses Angostura bitters as the anise flavor is too much for us.
+  fr: >
+    Excellente alternative au Manhattan, le Vieux Carre est un cocktail classique de la Nouvelle-Orléans. 
+    C’est un mélange complexe de whisky de seigle, de cognac, de vermouth doux et d’amers. 
+    Cette recette nous a été suggérée par Ethan Herman et nous sommes ravis qu’il l’ait partagée avec nous. 
+    Traditionnellement servi avec des amers Peychaud, cette version utilise des amers Angostura car la saveur
+    d’anis est trop prononcée pour nous.
+time:
+  total:
+    quantity: 5
+    unit: minutes
+  prep:
+    quantity: 5
+    unit: minutes
+  cook:
+    quantity: 0
+    unit: minutes
+
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: contains
+    adaptation:
+      en: Omit the orange garnish.
+      fr: Omettez la garniture à l’orange.
+
+seasonality:
+  best_months: []
+
+ingredients:
+  - quantity: 1
+    unit: oz
+    item:
+      en: Rye bourbon
+      fr: Bourbon de seigle
+    scaling: linear
+
+  - quantity: 1
+    unit: oz
+    item:
+      en: D'usse cognac
+      fr: Cognac D'usse
+    scaling: linear
+
+  - quantity: 0.75
+    unit: oz
+    item:
+      en: Cocchi sweet vermouth
+      fr: Vermouth doux Cocchi
+    scaling: linear
+
+  - quantity: 0.25
+    unit: oz
+    item:
+      en: Benedictine
+      fr: Bénédictine
+    scaling: linear
+
+  - quantity: 0.25
+    unit: oz
+    item:
+      en: B&B
+      fr: B&B
+    scaling: linear
+
+  - quantity: 3
+    unit: dashes
+    item:
+      en: Angostura bitters
+      fr: Amers Angostura
+    scaling: linear
+
+  - quantity: 1
+    unit: each
+    item:
+      en: orange slice, for garnish
+      fr: tranche d’orange, pour garnir
+    scaling: linear
+
+steps:
+  - en: >
+      Fill a large wine glass with ice.
+    fr: >
+      Remplissez un grand verre à vin de glaçons.
+
+  - en: >
+      Add the all the ingredients and stir gently.  
+    fr: >
+      Ajoutez tous les ingrédients et mélangez délicatement.
+
+  - en: >
+      Strain into a glace with a large ice cube.  Garnish the orange slice, and serve immediately.
+    fr: >
+      Filtrez dans un verre old fashioned sur un gros glaçon. Garnissez avec la tranche d’orange et
+      servez aussitôt.

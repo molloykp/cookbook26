@@ -1,0 +1,164 @@
+id: pork-shoulder-injection
+
+type: sauce
+chapter_id: sauces-condiments-rubs
+chapter_order: 50
+
+title:
+  en: Pork Shoulder Injection
+  fr: Injection pour épaule de porc
+
+base_servings: null
+
+yield:
+  quantity: null
+  unit:
+    en: injection for pork shoulder
+    fr: injection pour épaule de porc
+
+times:
+  prep:
+    quantity: 5
+    unit: minutes
+  cook:
+    quantity: 0
+    unit: minutes
+  total:
+    quantity: 5
+    unit: minutes
+
+ingredients:
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: apple cider vinegar
+      fr: vinaigre de cidre
+    scaling: linear
+
+  - quantity: 0.5
+    unit: cup
+    item:
+      en: water
+      fr: eau
+    scaling: linear
+
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: sugar
+      fr: sucre
+    scaling: linear
+
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: dark brown sugar
+      fr: cassonade foncée
+    scaling: linear
+
+  - quantity: 0.125
+    unit: cup
+    item:
+      en: kosher salt
+      fr: gros sel
+    scaling: linear
+
+  - quantity: 3
+    unit: tbsp
+    item:
+      en: Worcestershire sauce
+      fr: sauce Worcestershire
+    scaling: linear
+
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: apple juice
+      fr: jus de pomme
+    scaling: linear
+
+  - quantity: 4
+    unit: tbsp
+    item:
+      en: rub for meat
+      fr: rub pour viande
+    scaling: linear
+
+steps:
+  - en: >
+      Combine the injection: Combine all the ingredients. If the rub clogs the
+      syringe, blend the mixture until smooth.
+    fr: >
+      Préparer l’injection : Mélangez tous les ingrédients. Si le rub bouche la
+      seringue, mixez le mélange jusqu’à ce qu’il soit lisse.
+
+  - en: >
+      Inject the meat: Inject the mixture into the meat about every inch. Pat the
+      meat dry, apply rub to the outside, and proceed with smoking.
+    fr: >
+      Injecter la viande : Injectez le mélange dans la viande environ tous les
+      2 à 3 cm. Épongez la viande, appliquez le rub à l’extérieur, puis poursuivez
+      la cuisson au fumoir.
+
+story:
+  en: >
+    When smoking meat, injecting it seems to impart good flavor on the inside of
+    the meat, where the rub cannot go. This injection formula worked great for me.
+  fr: >
+    Lorsqu’on fume de la viande, l’injection apporte de la saveur à l’intérieur,
+    là où le rub ne peut pas aller. Cette formule d’injection a très bien
+    fonctionné pour moi.
+
+chef_note:
+  en: >
+    Blend the injection if any spice particles are large enough to clog the
+    syringe.
+  fr: >
+    Mixez l’injection si des particules d’épices risquent de boucher la seringue.
+
+notes:
+  en: >
+    Designed for smoked pork shoulder, but the same approach can be adapted to
+    other large barbecue cuts.
+  fr: >
+    Conçue pour l’épaule de porc fumée, mais la méthode peut être adaptée à
+    d’autres grosses pièces de barbecue.
+
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: unknown
+    adaptation:
+      en: >
+        Use gluten-free Worcestershire sauce and verify the meat rub.
+      fr: >
+        Utilisez une sauce Worcestershire sans gluten et vérifiez le rub.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+    adaptation:
+      en: >
+        Check the Worcestershire sauce and rub labels; use soy-free versions if
+        needed.
+      fr: >
+        Vérifiez les étiquettes de la sauce Worcestershire et du rub ; utilisez
+        des versions sans soja si nécessaire.
+  citrus:
+    status: free
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      Good year-round, especially for smoking and barbecue season.
+    fr: >
+      Bon toute l’année, surtout pour les cuissons au fumoir et les barbecues.
+
+photos: []

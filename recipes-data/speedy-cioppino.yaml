@@ -1,0 +1,151 @@
+id: speedy-cioppino
+type: food
+chapter_id: seafood
+chapter_order: 200
+title:
+  en: Speedy Cioppino
+  fr: Cioppino rapide
+base_servings: 4
+yield:
+  en: 4 servings, about 1 3/4 cups stew and 10 mussels each
+  fr: 4 portions, environ 1 3/4 tasse de ragoût et 10 moules chacune
+time:
+  total:
+    quantity: 30
+    unit: minutes
+  prep:
+    quantity: 10
+    unit: minutes
+  cook:
+    quantity: 20
+    unit: minutes
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: free
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: Good year-round when good seafood is available.
+    fr: Bon toute l’année ; cette recette ne dépend pas fortement des produits de saison.
+ingredients:
+- section:
+    en: Stew
+    fr: Ragoût
+- quantity: 1
+  unit: tbsp
+  item:
+    en: olive oil
+    fr: huile d’olive
+  scaling: linear
+- quantity: 1.5
+  unit: cup
+  item:
+    en: 1-inch cubed red potatoes, about 8 oz
+    fr: pommes de terre rouges en cubes de 1 po, environ 8 oz
+  scaling: linear
+- quantity: 1
+  unit: cup
+  item:
+    en: prechopped onion
+    fr: oignon haché
+  scaling: linear
+- quantity: 0.5
+  unit: cup
+  item:
+    en: finely chopped fennel bulb
+    fr: bulbe de fenouil finement haché
+  scaling: linear
+- quantity: 1
+  unit: tbsp
+  item:
+    en: minced garlic
+    fr: ail haché
+  scaling: linear
+- quantity: 0.5
+  unit: tsp
+  item:
+    en: dried oregano
+    fr: origan séché
+  scaling: linear
+- quantity: 0.125
+  unit: tsp
+  item:
+    en: saffron threads, crushed
+    fr: filaments de safran, écrasés
+  scaling: linear
+- quantity: 1
+  unit: cup
+  item:
+    en: dry white wine
+    fr: vin blanc sec
+  scaling: linear
+- quantity: 14.5
+  unit: oz
+  item:
+    en: petite-cut diced tomatoes, undrained
+    fr: tomates en petits dés, non égouttées
+  scaling: linear
+- quantity: 8
+  unit: oz
+  item:
+    en: clam juice
+    fr: jus de palourdes
+  scaling: linear
+- quantity: 1.5
+  unit: lb
+  item:
+    en: mussels, scrubbed and debearded
+    fr: moules, brossées et ébarbées
+  scaling: linear
+- quantity: 0.5
+  unit: lb
+  item:
+    en: peeled and deveined large shrimp
+    fr: grosses crevettes décortiquées et déveinées
+  scaling: linear
+- quantity: 8
+  unit: oz
+  item:
+    en: cod fillet
+    fr: filet de cabillaud
+  scaling: linear
+- quantity: 2
+  unit: tbsp
+  item:
+    en: chopped fresh basil
+    fr: basilic frais haché
+  scaling: linear
+steps:
+- en: Heat the oil in a Dutch oven over medium-high heat. Add the potatoes, onion, fennel,
+    garlic, oregano, and saffron. Sauté about 5 minutes, until the vegetables begin to soften.
+  fr: Heat the oil in a Dutch oven over medium-high heat. Add the potatoes, onion, fennel,
+    garlic, oregano, and saffron. Sauté about 5 minutes, until the vegetables begin to soften.
+- en: Stir in the wine, tomatoes, and clam juice. Bring to a boil, cover, and cook for 15
+    minutes.
+  fr: Stir in the wine, tomatoes, and clam juice. Bring to a boil, cover, and cook for 15
+    minutes.
+- en: Add the mussels, shrimp, and cod. Cover and cook about 6 minutes, until the cod is cooked
+    and the mussels have opened.
+  fr: Add the mussels, shrimp, and cod. Cover and cook about 6 minutes, until the cod is cooked
+    and the mussels have opened.
+- en: Discard any unopened mussels. Stir gently to break the cod into chunks, then sprinkle
+    with basil and serve.
+  fr: Discard any unopened mussels. Stir gently to break the cod into chunks, then sprinkle
+    with basil and serve.
+notes:
+  en: The original serving suggestion was a bright lemon-dressed salad.
+  fr: La suggestion originale était de servir avec une salade vive au citron.
+photos: []

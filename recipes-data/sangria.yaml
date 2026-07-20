@@ -1,0 +1,142 @@
+id: sangria
+type: drink
+chapter_id: drinks
+
+title:
+  en: Sangria
+  fr: Sangria
+base_servings: 6
+yield:
+  en: 6 cups
+  fr: 6 tasses
+time:
+  total:
+    quantity: 30
+    unit: minutes
+  prep:
+    quantity: 10
+    unit: minutes
+  cook:
+    quantity: 0
+    unit: minutes
+  inactive:
+    quantity: 8
+    unit: hours
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: contains
+seasonality:
+  availability: year_round
+  best_seasons:
+  - summer
+  best_months:
+  - 6
+  - 7
+  - 8
+  - 9
+  peak_ingredients:
+  - citrus fruit
+  notes:
+    en: Good year-round, but especially nice in warm weather.
+    fr: Bon toute l’année ; cette recette ne dépend pas fortement des produits de saison.
+ingredients:
+- section:
+    en: Sangria
+    fr: Sangria
+- quantity: 0.5
+  unit: cup
+  item:
+    en: brandy
+    fr: brandy
+  scaling: linear
+- quantity: 0.25
+  unit: cup
+  item:
+    en: lemon juice
+    fr: jus de citron
+  scaling: linear
+- quantity: 0.333
+  unit: cup
+  item:
+    en: frozen lemonade concentrate
+    fr: concentré de limonade surgelé
+  scaling: linear
+- quantity: 0.333
+  unit: cup
+  item:
+    en: orange juice
+    fr: jus d’orange
+  scaling: linear
+- quantity: 750
+  unit: ml
+  item:
+    en: bottle dry red wine
+    fr: bouteille de vin rouge sec
+  scaling: linear
+- quantity: 0.5
+  unit: cup
+  item:
+    en: triple sec
+    fr: triple sec
+  scaling: linear
+- quantity: 1
+  unit: each
+  item:
+    en: lemon, sliced into rounds
+    fr: citron jaune, coupé en rondelles
+  scaling: linear
+- quantity: 1
+  unit: each
+  item:
+    en: orange, sliced into rounds
+    fr: orange, coupée en rondelles
+  scaling: linear
+- quantity: 1
+  unit: each
+  item:
+    en: lime, sliced into rounds
+    fr: citron vert, coupé en rondelles
+  scaling: linear
+- quantity: 0.25
+  unit: cup
+  item:
+    en: white sugar, optional
+    fr: sucre blanc, facultatif
+  scaling: linear
+- quantity: 8
+  unit: each
+  item:
+    en: maraschino cherries
+    fr: cerises au marasquin
+  scaling: linear
+- quantity: 2
+  unit: cup
+  item:
+    en: carbonated water, optional
+    fr: eau gazeuse, facultative
+  scaling: linear
+steps:
+- en: In a large pitcher or bowl, combine the brandy, lemon juice, lemonade concentrate, orange
+    juice, red wine, triple sec, and sugar, if using.
+  fr: In a large pitcher or bowl, combine the brandy, lemon juice, lemonade concentrate, orange
+    juice, red wine, triple sec, and sugar, if using.
+- en: Add the lemon, orange, and lime slices and the maraschino cherries.
+  fr: Add the lemon, orange, and lime slices and the maraschino cherries.
+- en: Refrigerate overnight for the best flavor.
+  fr: Refrigerate overnight for the best flavor.
+- en: For a fizzy sangria, stir in the carbonated water just before serving.
+  fr: For a fizzy sangria, stir in the carbonated water just before serving.
+notes:
+  en: For a sweeter sangria, use ginger ale instead of club soda.
+  fr: Pour une sangria plus sucrée, utilisez du ginger ale à la place de l’eau gazeuse.
+photos: []

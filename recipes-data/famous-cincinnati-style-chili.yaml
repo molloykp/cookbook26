@@ -1,0 +1,260 @@
+id: famous-cincinnati-style-chili
+type: food
+chapter_id: beef
+chapter_order: 50
+
+title:
+  en: Famous Cincinnati-Style Chili
+  fr: Chili façon Cincinnati
+
+base_servings: 4
+
+yield:
+  en: 4 servings
+  fr: 4 portions
+
+time:
+  total:
+    quantity: 4.5
+    unit: hours
+  prep:
+    quantity: 15
+    unit: minutes
+  cook:
+    quantity: 4.25
+    unit: hours
+
+dietary:
+  dairy:
+    status: adaptable
+    adaptation:
+      en: Omit the cheddar cheese garnish for a dairy-free version.
+      fr: Omettre la garniture de cheddar pour une version sans produits laitiers.
+  gluten:
+    status: unknown
+    adaptation:
+      en: Check the labels on the tomato sauce, spices, and any toppings.
+      fr: Vérifier les étiquettes de la sauce tomate, des épices et des garnitures.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+    adaptation:
+      en: Check the labels on the tomato sauce and any packaged toppings.
+      fr: Vérifier les étiquettes de la sauce tomate et des garnitures emballées.
+  citrus:
+    status: free
+
+seasonality:
+  availability: year_round
+  best_seasons:
+    - fall
+    - winter
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      Good year-round, especially in cooler weather when a long-simmered chili
+      sounds appealing.
+    fr: >
+      Bon toute l’année, surtout par temps frais lorsqu’un chili mijoté longtemps
+      est particulièrement réconfortant.
+
+ingredients:
+  - section:
+      en: Chili
+      fr: Chili
+
+  - quantity: 1
+    unit: lb
+    item:
+      en: ground beef
+      fr: bœuf haché
+    scaling: linear
+
+  - quantity: 1
+    unit: each
+    item:
+      en: small yellow onion, chopped
+      fr: petit oignon jaune, haché
+    scaling: linear
+
+  - quantity: 20
+    unit: oz
+    item:
+      en: tomato sauce
+      fr: sauce tomate
+    scaling: linear
+
+  - quantity: 10
+    unit: oz
+    item:
+      en: peeled tomatoes, crushed or chopped
+      fr: tomates pelées, concassées ou hachées
+    scaling: linear
+
+  - quantity: 0.33
+    unit: tsp
+    item:
+      en: ground cinnamon
+      fr: cannelle moulue
+    scaling: linear
+
+  - quantity: 0.33
+    unit: tsp
+    item:
+      en: ground allspice
+      fr: quatre-épices moulu
+    scaling: linear
+
+  - quantity: 0.67
+    unit: tsp
+    item:
+      en: kosher salt
+      fr: sel casher
+    scaling: linear
+
+  - quantity: 0.33
+    unit: tsp
+    item:
+      en: freshly ground black pepper
+      fr: poivre noir fraîchement moulu
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: chili powder
+      fr: poudre de chili
+    scaling: linear
+
+  - quantity: 2
+    unit: tsp
+    item:
+      en: white vinegar
+      fr: vinaigre blanc
+    scaling: linear
+
+  - quantity: 1
+    unit: each
+    item:
+      en: garlic clove, peeled and left whole
+      fr: gousse d’ail, pelée et laissée entière
+    scaling: to_taste
+
+  - quantity: 2
+    unit: each
+    item:
+      en: bay leaves
+      fr: feuilles de laurier
+    scaling: linear
+
+  - section:
+      en: For Serving
+      fr: Pour servir
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: shredded cheddar cheese
+      fr: cheddar râpé
+    scaling: to_taste
+
+steps:
+  - en: >
+      Brown the ground beef with the chopped onion in a heavy pot over medium
+      heat, breaking the meat up as it cooks. Drain off the excess grease.
+    fr: >
+      Faites revenir le bœuf haché avec l’oignon haché dans une cocotte à feu
+      moyen, en émiettant la viande pendant la cuisson. Égouttez l’excès de gras.
+
+  - en: >
+      Add the tomato sauce, peeled tomatoes, cinnamon, allspice, salt, pepper,
+      chili powder, vinegar, whole garlic clove, and bay leaves. Stir well.
+    fr: >
+      Ajoutez la sauce tomate, les tomates pelées, la cannelle, le quatre-épices,
+      le sel, le poivre, la poudre de chili, le vinaigre, la gousse d’ail entière
+      et les feuilles de laurier. Mélangez bien.
+
+  - en: >
+      Cover and cook gently for 4 to 5 hours, stirring occasionally and keeping
+      the heat low enough that the chili simmers rather than boils hard.
+    fr: >
+      Couvrez et laissez mijoter doucement pendant 4 à 5 heures, en remuant de
+      temps en temps et en gardant un feu assez doux pour éviter une forte
+      ébullition.
+
+  - en: >
+      Remove and discard the garlic clove and bay leaves. Taste and adjust the
+      seasoning.
+    fr: >
+      Retirez et jetez la gousse d’ail et les feuilles de laurier. Goûtez et
+      rectifiez l’assaisonnement.
+
+  - en: >
+      Serve hot with shredded cheddar cheese.
+    fr: >
+      Servez chaud avec du cheddar râpé.
+
+story:
+  en: >
+    This is a family-style Cincinnati chili: warmly spiced with cinnamon and
+    allspice, simmered for several hours, and finished with cheddar cheese.
+  fr: >
+    Ce chili façon Cincinnati est une recette familiale : parfumé de cannelle et
+    de quatre-épices, mijoté pendant plusieurs heures et servi avec du cheddar.
+
+chef_note:
+  en: >
+    Cincinnati-style chili is more aromatic than a typical bowl of chili. The
+    cinnamon and allspice should be present but not overwhelming, so keep the
+    simmer gentle and taste before serving.
+  fr: >
+    Le chili façon Cincinnati est plus aromatique qu’un chili classique. La
+    cannelle et le quatre-épices doivent être perceptibles sans dominer ; gardez
+    donc un mijotage doux et goûtez avant de servir.
+
+notes:
+  en: >
+    This version is scaled to 4 servings from the original family note, which
+    used 1.5 lb ground beef, 29 oz tomato sauce, and 14.5 oz peeled tomatoes.
+    For a more traditional Cincinnati presentation, serve over spaghetti with
+    cheddar cheese.
+  fr: >
+    Cette version est ajustée pour 4 portions à partir de la note familiale
+    originale, qui utilisait 1,5 lb de bœuf haché, 29 oz de sauce tomate et
+    14,5 oz de tomates pelées. Pour une présentation plus traditionnelle de
+    Cincinnati, servez sur des spaghetti avec du cheddar.
+
+wine_pairings:
+  - wine:
+      en: Zinfandel
+      fr: Zinfandel
+    style: red
+    body: medium_full
+    region: California
+    notes:
+      en: >
+        A fruit-forward Zinfandel works well with the sweet spices, tomato, and
+        beef in this chili.
+      fr: >
+        Un zinfandel fruité accompagne bien les épices douces, la tomate et le
+        bœuf de ce chili.
+
+  - wine:
+      en: Dry Riesling
+      fr: Riesling sec
+    style: white
+    body: medium
+    region: Alsace or Finger Lakes
+    notes:
+      en: >
+        A dry Riesling gives freshness and enough aromatic lift for the cinnamon
+        and allspice.
+      fr: >
+        Un riesling sec apporte de la fraîcheur et assez d’aromatique pour
+        accompagner la cannelle et le quatre-épices.
+
+photos: []

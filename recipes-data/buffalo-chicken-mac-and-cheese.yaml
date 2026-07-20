@@ -1,0 +1,256 @@
+id: buffalo-chicken-mac-and-cheese
+type: food
+chapter_id: chicken
+chapter_order: 30
+
+title:
+  en: Buffalo Chicken Mac and Cheese
+  fr: Macaroni au fromage et poulet buffalo
+
+base_servings: 8
+
+yield:
+  en: 8 servings
+  fr: 8 portions
+
+time:
+  total:
+    quantity: 40
+    unit: minutes
+  prep:
+    quantity: 10
+    unit: minutes
+  cook:
+    quantity: 30
+    unit: minutes
+
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: contains
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+    adaptation:
+      en: >
+        Check the labels on the hot sauce, cheese, cooked chicken, and any cooking
+        spray if soy is a concern.
+      fr: >
+        Vérifier les étiquettes de la sauce piquante, du fromage, du poulet cuit
+        et de l’enduit de cuisson si le soja est une préoccupation.
+  citrus:
+    status: free
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      Good year-round; this is especially useful for game day or casual gatherings.
+    fr: >
+      Bon toute l’année ; ce plat convient particulièrement aux jours de match ou
+      aux repas décontractés.
+
+ingredients:
+  - section:
+      en: Mac and Cheese
+      fr: Macaroni au fromage
+
+  - quantity: 1
+    unit: lb
+    item:
+      en: elbow macaroni
+      fr: macaronis courts
+    notes:
+      en: 16 ounces
+      fr: 16 oz
+    scaling: linear
+
+  - quantity: 0.5
+    unit: cup
+    item:
+      en: unsalted butter
+      fr: beurre non salé
+    scaling: linear
+
+  - quantity: 0.5
+    unit: cup
+    item:
+      en: all-purpose flour
+      fr: farine tout usage
+    scaling: linear
+
+  - quantity: 4
+    unit: cup
+    item:
+      en: milk
+      fr: lait
+    scaling: linear
+
+  - quantity: 4
+    unit: cup
+    item:
+      en: shredded Cheddar cheese
+      fr: cheddar râpé
+    scaling: linear
+
+  - quantity: 0.5
+    unit: cup
+    item:
+      en: Frank's RedHot Original Cayenne Pepper Hot Sauce
+      fr: sauce piquante Frank's RedHot Original Cayenne Pepper
+    notes:
+      en: for the cheese sauce
+      fr: pour la sauce au fromage
+    scaling: linear
+
+  - quantity: 2
+    unit: cup
+    item:
+      en: chopped cooked chicken
+      fr: poulet cuit haché
+    scaling: linear
+
+  - quantity: 3
+    unit: stalk
+    item:
+      en: celery, chopped
+      fr: branches de céleri, hachées
+    scaling: linear
+
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: thinly sliced green onion
+      fr: oignons verts finement émincés
+    notes:
+      en: optional
+      fr: facultatif
+    scaling: linear
+
+  - quantity: 0.5
+    unit: cup
+    item:
+      en: crumbled blue cheese
+      fr: fromage bleu émietté
+    notes:
+      en: optional
+      fr: facultatif
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: Frank's RedHot Original Cayenne Pepper Hot Sauce
+      fr: sauce piquante Frank's RedHot Original Cayenne Pepper
+    notes:
+      en: for drizzling over the top
+      fr: pour arroser le dessus
+    scaling: linear
+
+  - quantity: null
+    unit: as_needed
+    item:
+      en: nonstick cooking spray
+      fr: enduit de cuisson antiadhésif
+    scaling: fixed
+
+steps:
+  - en: >
+      Preheat the oven to 350°F. Spray a 13-by-9-inch baking dish with nonstick
+      cooking spray.
+    fr: >
+      Préchauffer le four à 350°F. Vaporiser un plat de cuisson de 13 x 9 po
+      avec un enduit de cuisson antiadhésif.
+
+  - en: >
+      Cook the macaroni according to the package directions, using the minimum
+      cook time so the pasta stays firm. Drain well.
+    fr: >
+      Cuire les macaronis selon les indications du paquet, en utilisant le temps
+      de cuisson minimal afin que les pâtes restent fermes. Bien égoutter.
+
+  - en: >
+      Meanwhile, melt the butter in a saucepan over low heat. Whisk in the flour
+      and cook, stirring, until smooth.
+    fr: >
+      Pendant ce temps, faire fondre le beurre dans une casserole à feu doux.
+      Incorporer la farine au fouet et cuire, en remuant, jusqu’à ce que le
+      mélange soit lisse.
+
+  - en: >
+      Gradually whisk in the milk. Bring to a boil, stirring constantly, and boil
+      for about 1 minute, until hot and bubbly.
+    fr: >
+      Incorporer progressivement le lait au fouet. Porter à ébullition en remuant
+      constamment, puis faire bouillir environ 1 minute, jusqu’à ce que la sauce
+      soit chaude et bouillonnante.
+
+  - en: >
+      Add the Cheddar and 1/2 cup of the hot sauce. Stir until the cheese is
+      melted and the sauce is smooth.
+    fr: >
+      Ajouter le cheddar et 1/2 tasse de sauce piquante. Remuer jusqu’à ce que le
+      fromage soit fondu et que la sauce soit lisse.
+
+  - en: >
+      Add the cooked macaroni, chicken, and celery to the cheese sauce. Stir
+      gently to coat everything evenly.
+    fr: >
+      Ajouter les macaronis cuits, le poulet et le céleri à la sauce au fromage.
+      Mélanger délicatement pour bien enrober le tout.
+
+  - en: >
+      Transfer the mixture to the prepared baking dish. Sprinkle with green
+      onions and blue cheese, if using. Drizzle the remaining 2 tablespoons hot
+      sauce over the top.
+    fr: >
+      Transférer le mélange dans le plat préparé. Parsemer d’oignons verts et de
+      fromage bleu, si désiré. Arroser avec les 2 cuillères à soupe restantes de
+      sauce piquante.
+
+  - en: >
+      Bake, uncovered, for 15 to 20 minutes, until bubbly and lightly browned on
+      top. Let stand 5 minutes before serving.
+    fr: >
+      Cuire au four, à découvert, de 15 à 20 minutes, jusqu’à ce que le dessus
+      soit bouillonnant et légèrement doré. Laisser reposer 5 minutes avant de
+      servir.
+
+story:
+  en: >
+    A creamy buffalo chicken mac and cheese with the familiar combination of hot
+    sauce, chicken, celery, Cheddar, and optional blue cheese. It is a casual,
+    crowd-friendly dish for game day or an easy dinner.
+  fr: >
+    Un macaroni au fromage crémeux au poulet buffalo, avec l’association classique
+    de sauce piquante, poulet, céleri, cheddar et fromage bleu facultatif. C’est
+    un plat convivial pour les jours de match ou pour un dîner facile.
+
+chef_note:
+  en: >
+    Cook the pasta only to the minimum package time because it will continue to
+    soften in the oven. The celery gives the dish a little crunch and reinforces
+    the buffalo-wing flavor profile.
+  fr: >
+    Cuire les pâtes seulement jusqu’au temps minimal indiqué sur le paquet, car
+    elles continueront à s’attendrir au four. Le céleri apporte un peu de croquant
+    et rappelle les saveurs des ailes buffalo.
+
+notes:
+  en: >
+    The green onion and blue cheese are optional but add a nice finish. For a
+    milder dish, reduce the hot sauce slightly or serve extra hot sauce at the
+    table instead of drizzling all of it on top.
+  fr: >
+    Les oignons verts et le fromage bleu sont facultatifs, mais ajoutent une belle
+    finition. Pour un plat plus doux, réduire légèrement la sauce piquante ou
+    servir un supplément à table au lieu de tout verser sur le dessus.
+
+photos: []

@@ -1,4 +1,18 @@
 chapters:
+  - id: drinks
+    sort_order: 10
+    title:
+      en: Drinks and Aperitifs 
+      fr: Boissons et apéritifs
+    quote:
+      text:
+        en: "Drinks and aperitifs are the perfect way to start any meal."
+        fr: "Les boissons et les apéritifs sont le parfait moyen de commencer un repas."
+    image:
+      path: images/chapters/corks.jpg
+      alt:
+        en: A collection of wine corks.
+        fr: Une collection de bouchons de vin.
   - id: soups
     sort_order: 20
     title:
@@ -25,8 +39,19 @@ chapters:
     #   alt:
     #     en: A table with bowls of soup.
     #     fr: Une table avec des bols de soupe.
+  - id: breakfast
+    order: 40
+    title:
+      en: Breakfast
+      fr: Petit-déjeuner
+    intro:
+      en: >
+        Make-ahead breakfasts, brunch dishes, and morning recipes for feeding a crowd.
+      fr: >
+        Petits-déjeuners à préparer à l’avance, plats de brunch et recettes du matin
+        pour nourrir une tablée.
   - id: appetizers
-    sort_order: 30
+    sort_order: 45
     title:
       en: Appetizers
       fr: Entrées

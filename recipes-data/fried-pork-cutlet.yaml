@@ -1,0 +1,225 @@
+id: fried-pork-cutlet
+
+type: food
+chapter_id: pork
+chapter_order: 50
+
+title:
+  en: Fried Pork Cutlet
+  fr: Escalope de porc panée
+
+base_servings: 4
+
+time:
+  total:
+    quantity: 6.75
+    unit: hour
+  prep:
+    quantity: 20
+    unit: minute
+  cook:
+    quantity: 25
+    unit: minute
+  inactive:
+    quantity: 6
+    unit: hour
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      A year-round comfort dish, especially good with rice or cabbage.
+    fr: >
+      Un plat réconfortant pour toute l’année, particulièrement bon avec du riz
+      ou du chou.
+
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: contains
+    adaptation:
+      en: >
+        Use gluten-free flour, gluten-free panko, and gluten-free tamari if needed.
+      fr: >
+        Utilisez de la farine sans gluten, de la chapelure sans gluten et du
+        tamari sans gluten si nécessaire.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: contains
+  citrus:
+    status: free
+
+story:
+  en: >
+    This is another recipe from Dan Veltri, who calls it tonkatsu.
+  fr: >
+    Une autre recette de Dan Veltri, qu’il appelle tonkatsu.
+
+ingredients:
+  - section:
+      en: Sauce
+      fr: Sauce
+
+  - quantity: 0.75
+    unit: cup
+    item:
+      en: ketchup
+      fr: ketchup
+    scaling: linear
+
+  - quantity: 4.5
+    unit: tbsp
+    item:
+      en: soy sauce
+      fr: sauce soja
+    scaling: linear
+
+  - quantity: 3
+    unit: tbsp
+    item:
+      en: Worcestershire sauce
+      fr: sauce Worcestershire
+    scaling: linear
+
+  - quantity: 2.25
+    unit: tbsp
+    item:
+      en: red wine
+      fr: vin rouge
+    scaling: linear
+
+  - quantity: 2.25
+    unit: tbsp
+    item:
+      en: sugar
+      fr: sucre
+    scaling: linear
+
+  - quantity: 1.5
+    unit: tsp
+    item:
+      en: garlic, minced
+      fr: ail, haché
+    scaling: linear
+
+  - quantity: 1.25
+    unit: tsp
+    item:
+      en: ginger, minced
+      fr: gingembre, haché
+    scaling: linear
+
+  - section:
+      en: Pork and Breading
+      fr: Porc et panure
+
+  - quantity: 1.1
+    unit: lb
+    item:
+      en: thin pork tenderloin or pork cutlets
+      fr: filet mignon de porc finement tranché ou escalopes de porc
+    scaling: linear
+
+  - quantity: 3
+    unit: each
+    item:
+      en: eggs
+      fr: œufs
+    scaling: linear
+
+  - quantity: 2
+    unit: cup
+    item:
+      en: sifted flour
+      fr: farine tamisée
+    scaling: linear
+
+  - quantity: 3-4
+    unit: cup
+    item:
+      en: panko breadcrumbs
+      fr: chapelure panko
+    scaling: linear
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: vegetable oil, enough to fry
+      fr: huile végétale, assez pour frire
+    scaling: to_taste
+
+steps:
+  - en: >
+      Make the sauce: Mince the garlic and ginger. In a saucepan over
+      low-medium heat, combine the ketchup, soy sauce, Worcestershire sauce,
+      red wine, sugar, garlic, and ginger. Whisk together and bring slowly to
+      a simmer, 5 to 10 minutes. Let cool and refrigerate, ideally overnight.
+    fr: >
+      Préparer la sauce : hachez l’ail et le gingembre. Dans une casserole à
+      feu doux-moyen, mélangez le ketchup, la sauce soja, la sauce
+      Worcestershire, le vin rouge, le sucre, l’ail et le gingembre. Fouettez
+      et portez lentement à frémissement, 5 à 10 minutes. Laissez refroidir et
+      réfrigérez, idéalement toute la nuit.
+
+  - en: >
+      Trim and flatten the pork: If using tenderloin, cut it into 1/4-inch
+      pieces and trim excess fat. Cover each piece with plastic wrap and pound
+      until thin. This can be done 6 to 8 hours ahead.
+    fr: >
+      Parer et aplatir le porc : si vous utilisez du filet mignon, coupez-le en
+      tranches de 0,6 cm et retirez l’excès de gras. Couvrez chaque morceau de
+      film plastique et aplatissez-le. Cette étape peut être faite 6 à 8 heures
+      à l’avance.
+
+  - en: >
+      Reheat the sauce gently in a small pan over low heat.
+    fr: >
+      Réchauffez doucement la sauce dans une petite casserole à feu doux.
+
+  - en: >
+      Prepare the breading stations: Arrange three bowls with flour, beaten
+      eggs, and panko. Avoid breading the pork too early so it does not become
+      soggy.
+    fr: >
+      Préparer les postes de panure : disposez trois bols avec la farine, les
+      œufs battus et la chapelure panko. Évitez de paner le porc trop tôt pour
+      qu’il ne ramollisse pas.
+
+  - en: >
+      Dredge and fry: Heat about 1/4 inch of oil in a pan over medium-high heat,
+      hot but not smoking. Dredge each pork piece in flour, then egg, then
+      breadcrumbs. Fry until golden brown, usually 5 minutes on the first side
+      and 3 minutes on the second. Cover and let rest for 3 minutes.
+    fr: >
+      Paner et frire : chauffez environ 0,6 cm d’huile dans une poêle à feu
+      moyen-vif, chaude mais non fumante. Passez chaque morceau de porc dans la
+      farine, puis l’œuf, puis la chapelure. Faites frire jusqu’à coloration,
+      environ 5 minutes sur la première face et 3 minutes sur la seconde.
+      Couvrez et laissez reposer 3 minutes.
+
+  - en: >
+      Slice each cutlet and serve on a bed of rice with sauce. Good accompaniments
+      include sliced tomatoes, grilled sliced mushrooms, or cabbage with rice on
+      the side.
+    fr: >
+      Coupez chaque escalope en tranches et servez sur un lit de riz avec la
+      sauce. De bonnes garnitures sont des tomates tranchées, des champignons
+      grillés ou du chou avec du riz à côté.
+
+photos:
+  - role: hero
+    layout: full
+    path: images/recipes/FriedPorkCutlet
+    caption:
+      en: Fried pork cutlet served with sauce.
+      fr: Escalope de porc panée servie avec sauce.
+    alt:
+      en: A fried pork cutlet plated with sauce.
+      fr: Une escalope de porc panée dressée avec sauce.

@@ -1,0 +1,148 @@
+id: avocado-shrimp-salad
+type: food
+chapter_id: seafood
+chapter_order: 100
+title:
+  en: Avocado and Shrimp Salad
+  fr: Salade d’avocat et de crevettes
+base_servings: 4
+times:
+  prep:
+    en: 15 minutes
+    fr: ''
+  cook:
+    en: 10 minutes
+    fr: ''
+ingredients:
+- section:
+    en: Salad
+    fr: Salade
+- quantity: 4 to 5
+  unit: each
+  item:
+    en: avocados
+    fr: avocats
+  scaling: linear
+- quantity: 225
+  unit: g
+  item:
+    en: precooked shelled shrimp
+    fr: crevettes cuites décortiquées
+  scaling: linear
+- quantity: 2 to 3
+  unit: tbsp
+  item:
+    en: chives
+    fr: ciboulette
+  scaling: linear
+- section:
+    en: Sauce
+    fr: Sauce
+- quantity: 1
+  unit: each
+  item:
+    en: egg yolk
+    fr: jaune d’œuf
+  scaling: linear
+- quantity: 20
+  unit: g
+  item:
+    en: strong Dijon mustard
+    fr: moutarde forte
+  scaling: linear
+- quantity: 20
+  unit: cl
+  item:
+    en: peanut oil
+    fr: huile d’arachide
+  scaling: linear
+- quantity: 20
+  unit: g
+  item:
+    en: ketchup
+    fr: ketchup
+  scaling: linear
+- quantity: 0.5
+  unit: tsp
+  item:
+    en: sriracha
+    fr: sauce sriracha
+  scaling: linear
+- quantity: 0.125
+  unit: tsp
+  item:
+    en: pepper
+    fr: poivre
+  scaling: linear
+- quantity: 5
+  unit: pinch
+  item:
+    en: coarse salt
+    fr: fleur de sel
+  scaling: linear
+steps:
+- en: 'Make the sauce: in a small bowl, whisk together the egg yolk, pepper, salt, and mustard.
+    While stirring constantly, add the oil drop by drop at first, then in a very slow steady pour.
+    Once it reaches a mayonnaise consistency, add the ketchup and sriracha or Tabasco. Reserve
+    in the refrigerator; it can be made in advance.'
+  fr: ''
+- en: 'Slice and mold the avocados: thinly slice 2 to 3 avocados and use them to line the sides
+    of the molds. Reserve 4 large slices for garnish. Dice the remaining avocados. Overlap the
+    avocado pieces on the perimeter to add strength, and fill the bottom of each ring with avocado
+    pieces.'
+  fr: ''
+- en: 'Make the salad: chop the shrimp into 1/2 inch pieces. Chop the chives. Dice the remaining
+    avocados into 1/2 inch cubes. Combine shrimp, diced avocado, and chives in a large mixing
+    bowl. Add 1/3 to 1/2 of the sauce and mix.'
+  fr: ''
+- en: 'Add salad to molds: on small plates, spoon the salad into the hollow center of each mold.
+    Smooth the top and carefully remove the mold, using a knife around the edge if needed. Garnish
+    with a little sauce and a reserved avocado slice. Add a small dollop of sauce on the plate
+    and sprinkle each salad with a little salt.'
+  fr: ''
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: unknown
+    adaptation:
+      en: Verify ketchup, mustard, sriracha, and shrimp labels if gluten-free is required.
+      fr: ''
+  peanuts:
+    status: contains
+    adaptation:
+      en: Substitute sunflower oil or another neutral oil.
+      fr: ''
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+  citrus:
+    status: free
+seasonality:
+  availability: seasonal
+  best_seasons:
+  - summer
+  best_months:
+  - 6
+  - 7
+  - 8
+  - 9
+  peak_ingredients:
+  - seafood
+equipment: []
+notes:
+  en: You can substitute sunflower oil or another neutral oil for the peanut oil. Tabasco can
+    replace sriracha, or the hot sauce can be omitted. Cut the avocados within 30 minutes of serving
+    to reduce browning. Best served on a cold plate.
+  fr: ''
+photos:
+- role: hero
+  layout: full
+  path: images/recipes/avocado_shrimp2.jpg
+  caption:
+    en: Avocado and shrimp salad.
+    fr: Salade d’avocat et de crevettes.
+  alt:
+    en: Molded avocado and shrimp salad on a plate.
+    fr: Salade moulée d’avocat et de crevettes sur une assiette.

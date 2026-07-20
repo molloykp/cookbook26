@@ -1,0 +1,242 @@
+id: chocolate-surprise-mango-mousse-passion-fruit
+
+type: food
+chapter_id: desserts
+chapter_order: 30
+
+title:
+  en: Chocolate Surprise with Mango Mousse and Passion Fruit
+  fr: Surprise au chocolat, mousse de mangue et fruit de la passion
+
+base_servings: 6
+
+time:
+  total:
+    quantity: 2
+    unit: hour
+  prep:
+    quantity: 25
+    unit: minute
+  cook:
+    quantity: 10
+    unit: minute
+  inactive:
+    quantity: 30
+    unit: minute
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients:
+    - mango
+    - passion fruit
+  notes:
+    en: >
+      Good year-round when ripe mangoes and passion fruit are available.
+    fr: >
+      Bon toute l’année lorsque l’on trouve des mangues mûres et des fruits
+      de la passion.
+
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+    adaptation:
+      en: >
+        Check the chocolate label if avoiding soy lecithin.
+      fr: >
+        Vérifiez l’étiquette du chocolat si vous évitez la lécithine de soja.
+  citrus:
+    status: contains
+
+ingredients:
+  - section:
+      en: Mango Mousse
+      fr: Mousse de mangue
+
+  - quantity: 30
+    unit: g
+    item:
+      en: sugar
+      fr: sucre en poudre
+    scaling: linear
+
+  - quantity: 30
+    unit: cl
+    item:
+      en: heavy cream
+      fr: crème liquide entière
+    scaling: linear
+
+  - quantity: 1
+    unit: each
+    item:
+      en: mango
+      fr: mangue
+    scaling: linear
+
+  - quantity: 4
+    unit: g
+    item:
+      en: gelatin
+      fr: gélatine
+    scaling: linear
+
+  - section:
+      en: Passion Fruit Sauce
+      fr: Sauce au fruit de la passion
+
+  - quantity: 1
+    unit: each
+    item:
+      en: passion fruit
+      fr: fruit de la passion
+    scaling: linear
+
+  - quantity: 10
+    unit: g
+    item:
+      en: cornstarch
+      fr: fécule de maïs
+    scaling: linear
+
+  - quantity: 30
+    unit: cl
+    item:
+      en: orange juice
+      fr: jus d’orange
+    scaling: linear
+
+  - section:
+      en: Chocolate Shells
+      fr: Coques en chocolat
+
+  - quantity: 250
+    unit: g
+    item:
+      en: dark chocolate
+      fr: chocolat noir
+    scaling: linear
+
+steps:
+  - en: >
+      Put the serving plates in the freezer so the finished dessert stays cool.
+    fr: >
+      Placez les assiettes de service au congélateur pour que le dessert reste
+      bien frais.
+
+  - en: >
+      Make the chocolate shells: Melt two-thirds of the chocolate in a double
+      boiler or microwave until pourable. Pour it over the remaining chocolate
+      and mix, reheating if necessary. Fill the cavities of the mold and let
+      stand for 90 seconds. Drain out the excess chocolate, leaving a thin
+      layer in the mold. Clean the mold edges with a spatula or the flat edge
+      of a knife. Refrigerate for 30 minutes.
+    fr: >
+      Préparer les coques en chocolat : faites fondre les deux tiers du chocolat
+      au bain-marie ou au micro-ondes jusqu’à ce qu’il soit fluide. Versez-le
+      sur le reste du chocolat et mélangez, en réchauffant si nécessaire.
+      Remplissez les cavités du moule et laissez reposer 90 secondes. Égouttez
+      l’excédent pour ne laisser qu’une fine couche. Nettoyez les bords du
+      moule avec une spatule ou le dos d’un couteau. Réfrigérez 30 minutes.
+
+  - en: >
+      Make the passion fruit sauce: Combine about 23 cl of the orange juice
+      with the passion fruit pulp in a small pot. In a small bowl, mix the
+      remaining orange juice with the cornstarch until dissolved. Combine both
+      mixtures in the pot and bring to a boil until thickened, 5 to 7 minutes.
+      Let cool for 5 minutes, then refrigerate.
+    fr: >
+      Préparer la sauce passion : mélangez environ 23 cl de jus d’orange avec
+      la pulpe du fruit de la passion dans une petite casserole. Dans un petit
+      bol, délayez la fécule de maïs avec le reste de jus d’orange. Réunissez
+      les deux mélanges dans la casserole et portez à ébullition jusqu’à
+      épaississement, 5 à 7 minutes. Laissez refroidir 5 minutes, puis
+      réfrigérez.
+
+  - en: >
+      Soften the gelatin: Place the gelatin in a small bowl of cold water and
+      let stand for 3 to 4 minutes.
+    fr: >
+      Ramollir la gélatine : mettez la gélatine dans un petit bol d’eau froide
+      et laissez reposer 3 à 4 minutes.
+
+  - en: >
+      Make the mango base: Peel the mango and blend the pulp with the sugar
+      in a food processor until smooth.
+    fr: >
+      Préparer la base mangue : pelez la mangue et mixez la chair avec le sucre
+      au robot jusqu’à obtenir une purée lisse.
+
+  - en: >
+      Whip the cream for about 4 minutes until it holds a whipped consistency.
+    fr: >
+      Fouettez la crème environ 4 minutes, jusqu’à obtenir une texture de
+      crème fouettée.
+
+  - en: >
+      Combine the mango and whipped cream: Drain the gelatin and melt it in a
+      small container set in a warm water bath. Stir 1 tablespoon of mango
+      mixture into the melted gelatin, then add that back to the remaining
+      mango mixture and blend quickly. Fold in a little whipped cream, then
+      fold in the rest gently so the cream keeps its airiness. Refrigerate
+      for 30 minutes.
+    fr: >
+      Mélanger la mangue et la crème fouettée : égouttez la gélatine et faites-la
+      fondre dans un petit récipient au bain-marie tiède. Incorporez 1 cuillère
+      à soupe de purée de mangue à la gélatine fondue, puis reversez ce mélange
+      dans le reste de purée et mixez rapidement. Incorporez un peu de crème
+      fouettée, puis ajoutez le reste délicatement pour conserver l’air. Réfrigérez
+      30 minutes.
+
+  - en: >
+      Presentation option 1: Remove the chocolate shells from the refrigerator.
+      Before joining two halves, break the top front corner of one half so the
+      mango mousse can be added. Use a little melted chocolate as glue to join
+      the halves. Chill briefly in the freezer to firm. Fill with mango mousse,
+      then garnish the plate with passion fruit sauce and thin chocolate shavings.
+    fr: >
+      Présentation 1 : sortez les coques du réfrigérateur. Avant de réunir deux
+      moitiés, cassez un coin supérieur de l’une d’elles pour pouvoir ajouter
+      la mousse de mangue. Utilisez un peu de chocolat fondu comme colle pour
+      assembler les deux moitiés. Faites raffermir brièvement au congélateur.
+      Garnissez de mousse de mangue, puis décorez l’assiette avec la sauce
+      passion et de fins copeaux de chocolat.
+
+  - en: >
+      Presentation option 2: Place a little mango mousse on the plate to hold
+      the chocolate shell in place. Set one half shell on the mousse. Fill with
+      mango mousse and a little passion fruit sauce so the passion fruit appears
+      like the yolk. Garnish with more passion fruit sauce and thin chocolate
+      shavings.
+    fr: >
+      Présentation 2 : déposez un peu de mousse de mangue sur l’assiette pour
+      maintenir la coque. Posez une demi-coque dessus. Garnissez de mousse de
+      mangue et d’un peu de sauce passion pour évoquer le jaune d’œuf. Décorez
+      avec de la sauce passion et de fins copeaux de chocolat.
+
+chef_note:
+  en: >
+    The chocolate shells need time in the refrigerator so they release cleanly
+    and hold their shape for filling.
+  fr: >
+    Les coques en chocolat ont besoin de refroidir au réfrigérateur pour se
+    démouler proprement et garder leur forme au garnissage.
+
+notes:
+  en: >
+    The source method gives two presentation options. Choose the one that fits
+    the mold and plate you are using.
+  fr: >
+    La méthode propose deux présentations. Choisissez celle qui correspond le
+    mieux à votre moule et à vos assiettes.
+
+photos: []

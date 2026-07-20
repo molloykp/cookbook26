@@ -1,0 +1,187 @@
+id: bbq-coleslaw
+
+type: food
+chapter_id: pork
+chapter_order: 90
+
+title:
+  en: BBQ Cole Slaw
+  fr: Coleslaw barbecue
+
+base_servings: 6
+
+time:
+  total:
+    quantity: 2
+    unit: hour
+  prep:
+    quantity: 10
+    unit: minute
+  inactive:
+    quantity: 2
+    unit: hour
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      A year-round side for pulled pork, pulled chicken, and barbecue.
+    fr: >
+      Un accompagnement pour toute l’année, idéal avec porc effiloché, poulet
+      effiloché et barbecue.
+
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: unknown
+    adaptation:
+      en: >
+        Check mayonnaise, horseradish, and dry mustard labels.
+      fr: >
+        Vérifiez les étiquettes de la mayonnaise, du raifort et de la moutarde
+        sèche.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+    adaptation:
+      en: >
+        Check the mayonnaise label if avoiding soy.
+      fr: >
+        Vérifiez l’étiquette de la mayonnaise si vous évitez le soja.
+  citrus:
+    status: contains
+
+story:
+  en: >
+    Goes great with pulled pork and pulled chicken.
+  fr: >
+    Accompagne très bien le porc effiloché et le poulet effiloché.
+
+ingredients:
+  - quantity: 1
+    unit: cup
+    item:
+      en: mayonnaise
+      fr: mayonnaise
+    scaling: linear
+
+  - quantity: 0.125
+    unit: cup
+    item:
+      en: sugar
+      fr: sucre
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: rice wine vinegar
+      fr: vinaigre de riz
+    scaling: linear
+
+  - quantity: 1.5
+    unit: tbsp
+    item:
+      en: lemon juice
+      fr: jus de citron
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: horseradish
+      fr: raifort
+    scaling: linear
+
+  - quantity: 0.5
+    unit: tsp
+    item:
+      en: onion powder
+      fr: oignon en poudre
+    scaling: linear
+
+  - quantity: 0.5
+    unit: tsp
+    item:
+      en: dry mustard
+      fr: moutarde sèche
+    scaling: linear
+
+  - quantity: 0.5
+    unit: tsp
+    item:
+      en: celery salt
+      fr: sel de céleri
+    scaling: linear
+
+  - quantity: 0.5
+    unit: tsp
+    item:
+      en: black pepper
+      fr: poivre noir
+    scaling: linear
+
+  - quantity: 28
+    unit: oz
+    item:
+      en: coleslaw mix
+      fr: mélange pour coleslaw
+    scaling: linear
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: salt
+      fr: sel
+    scaling: to_taste
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: cayenne pepper, optional
+      fr: piment de Cayenne, optionnel
+    scaling: to_taste
+
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: apple cider vinegar, optional
+      fr: vinaigre de cidre, optionnel
+    scaling: linear
+
+steps:
+  - en: >
+      In a large mixing bowl, mix all ingredients except the coleslaw mix,
+      stirring to dissolve the sugar. Add salt to taste.
+    fr: >
+      Dans un grand bol, mélangez tous les ingrédients sauf le mélange pour
+      coleslaw, en remuant pour dissoudre le sucre. Salez au goût.
+
+  - en: >
+      Fold in the coleslaw mix.
+    fr: >
+      Incorporez le mélange pour coleslaw.
+
+  - en: >
+      Refrigerate for at least 2 hours before serving.
+    fr: >
+      Réfrigérez au moins 2 heures avant de servir.
+
+notes:
+  en: >
+    Adding a pinch of cayenne pepper and 1/4 cup apple cider vinegar improved
+    the original version. The original recipe used 1/4 cup sugar, which was too
+    much.
+  fr: >
+    Une pincée de piment de Cayenne et 1/4 tasse de vinaigre de cidre améliorent
+    beaucoup la version originale. La recette originale utilisait 1/4 tasse de
+    sucre, ce qui était trop.
+
+photos: []

@@ -1,0 +1,187 @@
+id: breakfast-casserole
+type: food
+chapter_id: breakfast
+chapter_order: 10
+
+title:
+  en: Breakfast Casserole
+  fr: Casserole de petit-déjeuner
+
+base_servings: 8
+
+yield:
+  en: 1 9x11-inch casserole, about 6 to 8 servings
+  fr: 1 plat de 9 x 11 po, environ 6 à 8 portions
+
+time:
+  total:
+    quantity: 65
+    unit: minutes
+  prep:
+    quantity: 15
+    unit: minutes
+  cook:
+    quantity: 50
+    unit: minutes
+  inactive:
+    quantity: 8
+    unit: hours
+
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: contains
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+    adaptation:
+      en: Check the sausage, bread, and shredded cheese labels if avoiding soy.
+      fr: Vérifiez les étiquettes de la saucisse, du pain et du fromage râpé si vous évitez le soja.
+  citrus:
+    status: free
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      Good year-round; this is a make-ahead breakfast or brunch casserole made
+      from staple ingredients.
+    fr: >
+      Bon toute l’année ; c’est une casserole de petit-déjeuner ou de brunch à
+      préparer à l’avance avec des ingrédients de base.
+
+ingredients:
+  - section:
+      en: Casserole
+      fr: Casserole
+
+  - quantity: 1
+    unit: lb
+    item:
+      en: Bob Evans original flavor sausage, or similar breakfast sausage
+      fr: saucisse de petit-déjeuner Bob Evans original, ou une saucisse semblable
+    scaling: linear
+
+  - quantity: 8
+    unit: each
+    item:
+      en: eggs
+      fr: œufs
+    scaling: linear
+
+  - quantity: 2
+    unit: cups
+    item:
+      en: milk
+      fr: lait
+    scaling: linear
+
+  - quantity: 2
+    unit: cups
+    item:
+      en: shredded cheddar cheese, divided
+      fr: cheddar râpé, divisé
+    scaling: linear
+
+  - quantity: 8
+    unit: slices
+    item:
+      en: bread, cut into cubes
+      fr: pain, coupé en cubes
+    scaling: linear
+
+  - quantity: null
+    unit: as_needed
+    item:
+      en: butter or cooking spray, for greasing the baking dish
+      fr: beurre ou aérosol de cuisson, pour graisser le plat
+    scaling: fixed
+
+steps:
+  - en: >
+      Crumble the sausage into a skillet and cook over medium heat until browned
+      and cooked through. Drain off the grease.
+    fr: >
+      Émiettez la saucisse dans une poêle et faites-la cuire à feu moyen jusqu’à
+      ce qu’elle soit dorée et bien cuite. Égouttez la graisse.
+
+  - en: >
+      In a large bowl, beat the eggs with the milk.
+    fr: >
+      Dans un grand bol, battez les œufs avec le lait.
+
+  - en: >
+      Add the cooked sausage and 1 1/2 cups of the cheddar cheese to the egg
+      mixture and stir to combine.
+    fr: >
+      Ajoutez la saucisse cuite et 1 1/2 tasse de cheddar au mélange d’œufs et
+      mélangez.
+
+  - en: >
+      Gently fold in the bread cubes. Do not overmix; the bread will start to
+      break down and become mushy if handled too much.
+    fr: >
+      Incorporez délicatement les cubes de pain. Ne mélangez pas trop ; le pain
+      commencera à se défaire et à devenir pâteux s’il est trop travaillé.
+
+  - en: >
+      Pour the mixture into a greased 9x11-inch baking dish and spread it out so
+      the sausage is evenly distributed. Top with the remaining 1/2 cup cheddar.
+    fr: >
+      Versez le mélange dans un plat de cuisson graissé de 9 x 11 po et étalez-le
+      pour bien répartir la saucisse. Parsemez du 1/2 tasse de cheddar restante.
+
+  - en: >
+      Cover and refrigerate overnight.
+    fr: >
+      Couvrez et réfrigérez toute la nuit.
+
+  - en: >
+      Before baking, let the dish sit on the counter while the oven heats, or put
+      it into the oven while the oven is still heating. Bake uncovered at 350°F
+      until puffed and set, 40 to 50 minutes. If starting the dish in a cold oven,
+      check about 10 minutes earlier.
+    fr: >
+      Avant la cuisson, laissez le plat reposer sur le comptoir pendant que le
+      four chauffe, ou placez-le dans le four pendant que celui-ci chauffe encore.
+      Faites cuire à découvert à 350 °F jusqu’à ce que la casserole soit gonflée
+      et prise, 40 à 50 minutes. Si le plat commence dans un four froid, vérifiez
+      environ 10 minutes plus tôt.
+
+  - en: >
+      Let cool briefly before serving. The casserole will look puffy when it comes
+      out of the oven, then settle as it cools.
+    fr: >
+      Laissez tiédir brièvement avant de servir. La casserole sera gonflée à la
+      sortie du four, puis retombera légèrement en refroidissant.
+
+chef_note:
+  en: >
+    Fold the bread in gently and only until coated. Too much stirring can make the
+    bread break down before the casserole rests overnight.
+  fr: >
+    Incorporez le pain délicatement, seulement jusqu’à ce qu’il soit enrobé. Trop
+    mélanger peut le faire se défaire avant le repos au réfrigérateur.
+
+notes:
+  en: >
+    Make this the night before and bake it in the morning. Warning: placing a cold
+    glass baking dish directly into a hot oven may crack the glass. Let the dish
+    warm slightly on the counter while the oven heats, or place it in the oven
+    while the oven is still heating and begin checking for doneness about 10
+    minutes earlier.
+  fr: >
+    Préparez cette casserole la veille et faites-la cuire le matin. Attention :
+    placer un plat en verre froid directement dans un four chaud peut le fissurer.
+    Laissez le plat se tempérer légèrement sur le comptoir pendant que le four
+    chauffe, ou placez-le dans le four pendant que celui-ci chauffe encore et
+    commencez à vérifier la cuisson environ 10 minutes plus tôt.
+
+photos: []

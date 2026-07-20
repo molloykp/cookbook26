@@ -1,0 +1,207 @@
+id: crab-cakes
+type: food
+chapter_id: seafood
+chapter_order: 140
+title:
+  en: Crab Cakes
+  fr: Croquettes de crabe
+base_servings: 4
+times:
+  prep:
+    en: 20 minutes
+    fr: ''
+  cook:
+    en: 5 minutes
+    fr: ''
+  total:
+    en: 40 minutes
+    fr: ''
+story:
+  en: Inspired by Gordon Ramsay, these crab cakes are a summer-time hit.
+  fr: ''
+ingredients:
+- section:
+    en: Crab Cakes
+    fr: Croquettes de crabe
+- quantity: 375
+  unit: g
+  item:
+    en: crab meat
+    fr: chair de crabe
+  scaling: linear
+- quantity: 2
+  unit: each
+  item:
+    en: eggs
+    fr: œufs
+  scaling: linear
+- quantity: 2
+  unit: each
+  item:
+    en: red peppers
+    fr: poivrons rouges
+  scaling: linear
+- quantity: 2
+  unit: each
+  item:
+    en: yellow peppers
+    fr: poivrons jaunes
+  scaling: linear
+- quantity: 2
+  unit: each
+  item:
+    en: lemons
+    fr: citrons
+  scaling: linear
+- quantity: null
+  unit: to_taste
+  item:
+    en: bread crumbs, to cover
+    fr: chapelure, pour couvrir
+  scaling: to_taste
+- quantity: 2
+  unit: pinch
+  item:
+    en: cayenne pepper or Espelette pepper
+    fr: piment d’Espelette
+  scaling: linear
+- quantity: 1
+  unit: cup
+  item:
+    en: mayonnaise
+    fr: mayonnaise
+  scaling: linear
+- quantity: 1
+  unit: tbsp
+  item:
+    en: capers
+    fr: câpres
+  scaling: linear
+- quantity: 2
+  unit: tsp
+  item:
+    en: mustard
+    fr: moutarde
+  scaling: linear
+- quantity: 2
+  unit: tbsp
+  item:
+    en: red onion, finely diced
+    fr: oignon rouge finement coupé
+  scaling: linear
+- quantity: 0.5
+  unit: each
+  item:
+    en: lemon juice
+    fr: jus de citron
+  scaling: linear
+- quantity: 1
+  unit: tbsp
+  item:
+    en: Worcestershire sauce
+    fr: sauce Worcestershire
+  scaling: linear
+- quantity: 2
+  unit: tsp
+  item:
+    en: tarragon, chopped
+    fr: estragon haché
+  scaling: linear
+- section:
+    en: Optional White Wine Butter Sauce
+    fr: Sauce beurre blanc optionnelle
+- quantity: 350
+  unit: ml
+  item:
+    en: white wine
+    fr: vin blanc
+  scaling: linear
+- quantity: 2
+  unit: sprig
+  item:
+    en: thyme
+    fr: thym
+  scaling: linear
+- quantity: 3
+  unit: each
+  item:
+    en: shallots, finely diced
+    fr: échalotes finement coupées
+  scaling: linear
+- quantity: 1
+  unit: each
+  item:
+    en: bay leaf
+    fr: feuille de laurier
+  scaling: linear
+- quantity: 1
+  unit: each
+  item:
+    en: lemon
+    fr: citron
+  scaling: linear
+- quantity: 3
+  unit: tbsp
+  item:
+    en: whipping cream
+    fr: crème liquide
+  scaling: linear
+- quantity: 300
+  unit: g
+  item:
+    en: butter
+    fr: beurre
+  scaling: linear
+steps:
+- en: 'Prepare the crab cake ingredients: wash and finely dice the peppers, using only the sides.
+    Reserve lemon zest, then quarter and deseed the lemons. Finely dice the red onion.'
+  fr: ''
+- en: 'Beat the eggs: in a small bowl, combine the eggs, season with salt and pepper, and whisk.'
+  fr: ''
+- en: 'Crab cake mix: in a mixing bowl, combine the peppers, lightly flaked crab meat, egg mixture,
+    cayenne or Espelette, Worcestershire, a dash of mustard, and the juice of 1 lemon. Season
+    with salt and pepper. Cover the mixture with a light coating of breadcrumbs and fold.'
+  fr: ''
+- en: 'Form patties: using a small 3 inch ring mold, fill to about 1.5 inches high. Press the
+    mixture together so it is more likely to hold during cooking. Let sit in the mold for 2 to
+    3 minutes before cooking.'
+  fr: ''
+- en: 'Cook cakes: in a nonstick pan, heat a little olive oil over medium-high heat. Cook the
+    cakes for 3 to 4 minutes per side, just to add color; the crab is already cooked.'
+  fr: ''
+- en: 'Remoulade-style sauce: combine the mayonnaise, capers, diced red onion, lemon juice to
+    taste, mustard, and tarragon.'
+  fr: ''
+- en: 'Optional white wine butter sauce: boil the wine, shallots, thyme, and bay leaf until reduced
+    to about 3 tablespoons. Add cream, return to a boil, then remove from heat. Slowly whisk in
+    the butter, whisking constantly. Season with lemon juice, salt, and pepper to taste.'
+  fr: ''
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: contains
+    adaptation:
+      en: Use gluten-free breadcrumbs and verify Worcestershire and condiments.
+      fr: ''
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+  citrus:
+    status: contains
+seasonality:
+  availability: seasonal
+  best_seasons:
+  - summer
+  best_months:
+  - 6
+  - 7
+  - 8
+  - 9
+  peak_ingredients:
+  - seafood
+equipment: []
+photos: []

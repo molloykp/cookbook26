@@ -2,17 +2,22 @@ id: simple-syrup
 
 type: drink
 chapter_id: drinks
-chapter_order: 5
 
 title:
   en: Simple Syrup
   fr: Sirop simple
 
 base_servings: 16
+storage:
+  en: >
+    Refrigerate in a clean, tightly covered jar or bottle for up to 1 month.
+  fr: >
+    Conserver au réfrigérateur dans un bocal ou une bouteille propre et bien fermé,
+    jusqu’à 1 mois.
 
 yield:
-  en: about 1 cup
-  fr: environ 250 ml
+  en: About 1 cup, enough for sixteen 1/2-ounce cocktail portions
+  fr: Environ 1 tasse, soit seize portions de cocktail de 1/2 oz
 
 time:
   total:
@@ -29,8 +34,8 @@ ingredients:
   - quantity: 1
     unit: cup
     item:
-      en: granulated sugar
-      fr: sucre en poudre
+      en: brown sugar
+      fr: cassonade
     scaling: linear
 
   - quantity: 1
@@ -56,8 +61,10 @@ steps:
 
 notes:
   en: >
-    For richer syrup, use two parts sugar to one part water and label it as rich
-    simple syrup.
+    You can use granulated sugar instead of brown sugar, 
+    but the syrup will be less rich in flavor. 
+    For a richer syrup, use up to two parts sugar to one part water. 
   fr: >
-    Pour un sirop plus riche, utilisez deux parts de sucre pour une part d’eau
-    et indiquez qu’il s’agit d’un sirop simple riche.
+    Vous pouvez utiliser du sucre granulé à la place de la cassonade, mais le
+    sirop sera moins riche en goût. Pour un sirop plus riche, utilisez jusqu’à
+    deux parts de sucre pour une part d’eau.

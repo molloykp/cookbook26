@@ -1,0 +1,141 @@
+id: coffee-bbq-rub
+
+type: seasoning
+chapter_id: sauces_condiments_rubs
+chapter_order: 40
+
+title:
+  en: Coffee BBQ Rub
+  fr: Rub barbecue au café
+
+base_servings: null
+
+yield:
+  quantity: null
+  unit:
+    en: enough rub for 2 chickens
+    fr: assez de rub pour 2 poulets
+
+times:
+  prep:
+    quantity: 5
+    unit: minutes
+  cook:
+    quantity: 0
+    unit: minutes
+  total:
+    quantity: 5
+    unit: minutes
+
+ingredients:
+  - quantity: 0.5
+    unit: cup
+    item:
+      en: dark coffee
+      fr: café fort
+    scaling: linear
+
+  - quantity: 0.75
+    unit: cup
+    item:
+      en: dark brown sugar
+      fr: cassonade foncée
+    scaling: linear
+
+  - quantity: 0.5
+    unit: cup
+    item:
+      en: kosher salt
+      fr: gros sel
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: black pepper
+      fr: poivre noir
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: garlic powder
+      fr: ail en poudre
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: ground cinnamon
+      fr: cannelle moulue
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: ground cumin
+      fr: cumin moulu
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: cayenne pepper
+      fr: piment de Cayenne
+    scaling: linear
+
+steps:
+  - en: >
+      Combine the rub: Combine all the ingredients and mix well.
+    fr: >
+      Mélanger le rub : Mélangez tous les ingrédients soigneusement.
+
+story:
+  en: >
+    This rub works really well on chicken. The quantity is enough for about two
+    chickens, and it stores well for reuse.
+  fr: >
+    Ce rub fonctionne très bien sur le poulet. La quantité suffit pour environ
+    deux poulets et se conserve bien pour être réutilisée.
+
+chef_note:
+  en: >
+    Mix thoroughly so the salt, sugar, coffee, and spices are evenly distributed.
+  fr: >
+    Mélangez soigneusement pour répartir uniformément le sel, le sucre, le café
+    et les épices.
+
+notes:
+  en: >
+    Store in an airtight container. The source chapter contained this recipe
+    twice; this YAML intentionally includes it only once.
+  fr: >
+    Conservez dans un contenant hermétique. Le chapitre source contenait cette
+    recette deux fois ; ce YAML ne l’inclut volontairement qu’une seule fois.
+
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: free
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      Good year-round, especially for barbecue or smoking season.
+    fr: >
+      Bon toute l’année, surtout pour les grillades et les cuissons au fumoir.
+
+photos: []

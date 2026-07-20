@@ -1,0 +1,220 @@
+id: rhubarb-tart
+
+type: food
+chapter_id: desserts
+chapter_order: 10
+
+title:
+  en: Rhubarb Tart
+  fr: Tarte à la rhubarbe
+
+base_servings: 8
+yield:
+  en: one large tart
+  fr: une grande tarte
+
+time:
+  total:
+    quantity: 18
+    unit: hour
+  prep:
+    quantity: 20
+    unit: minute
+  cook:
+    quantity: 45
+    unit: minute
+  inactive:
+    quantity: 17
+    unit: hour
+
+seasonality:
+  availability: seasonal
+  best_seasons:
+    - spring
+    - summer
+  best_months: [4, 5, 6]
+  peak_ingredients:
+    - rhubarb
+  notes:
+    en: >
+      Best when rhubarb is in season, especially late spring into early summer.
+    fr: >
+      Meilleure quand la rhubarbe est de saison, surtout de la fin du printemps
+      au début de l’été.
+
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: contains
+    adaptation:
+      en: >
+        Use a gluten-free tart crust if needed.
+      fr: >
+        Utilisez une pâte à tarte sans gluten si nécessaire.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+    adaptation:
+      en: >
+        Check the tart crust ingredients if using prepared pastry.
+      fr: >
+        Vérifiez les ingrédients de la pâte si vous utilisez une pâte du commerce.
+  citrus:
+    status: free
+
+ingredients:
+  - section:
+      en: Tart
+      fr: Tarte
+
+  - quantity: 6-8
+    unit: each
+    item:
+      en: rhubarb stalks
+      fr: tiges de rhubarbe
+    scaling: linear
+
+  - quantity: 6
+    unit: each
+    item:
+      en: eggs
+      fr: œufs
+    scaling: linear
+
+  - quantity: 3
+    unit: each
+    item:
+      en: egg yolks
+      fr: jaunes d’œufs
+    scaling: linear
+
+  - quantity: 150
+    unit: g
+    item:
+      en: granulated sugar
+      fr: sucre en poudre
+    scaling: linear
+
+  - quantity: 300
+    unit: g
+    item:
+      en: heavy cream
+      fr: crème liquide entière
+    scaling: linear
+
+  - quantity: 3
+    unit: sachet
+    item:
+      en: vanilla sugar
+      fr: sucre vanillé
+    scaling: linear
+
+  - quantity: 1
+    unit: each
+    item:
+      en: pâte brisée tart crust
+      fr: pâte brisée
+    scaling: linear
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: ground cinnamon, for serving
+      fr: cannelle moulue, pour servir
+    scaling: to_taste
+
+steps:
+  - en: >
+      Prep the rhubarb: Cut off the root ends. If the stalks look stringy,
+      peel off the tough outer skin with a peeler. Slice the stalks in half
+      lengthwise, then cut into 1 to 1.5 cm pieces. Place in a bowl and
+      toss lightly with vanilla sugar. Cover and refrigerate overnight.
+    fr: >
+      Préparer la rhubarbe : coupez les extrémités. Si les tiges semblent
+      filandreuses, retirez la peau extérieure avec un économe. Coupez-les
+      en deux dans la longueur, puis en morceaux de 1 à 1,5 cm. Mettez-les
+      dans un bol et mélangez avec le sucre vanillé. Couvrez et réfrigérez
+      toute la nuit.
+
+  - en: >
+      Make the pâte brisée and refrigerate it overnight.
+    fr: >
+      Préparez la pâte brisée et réfrigérez-la toute la nuit.
+
+  - en: >
+      Preheat the oven to 180°C / 350°F.
+    fr: >
+      Préchauffez le four à 180°C / 350°F.
+
+  - en: >
+      Roll out the pâte brisée, fit it into the tart pan, press it into the
+      corners, and trim the edges. This can also be made as individual tarts.
+    fr: >
+      Abaissez la pâte brisée, foncez le moule, appuyez bien dans les coins
+      et coupez l’excédent. Cette recette peut aussi être préparée en tartelettes.
+
+  - en: >
+      Drain the rhubarb and place it in the tart shell. The rhubarb should
+      sit slightly higher than the edge of the crust because it will shrink
+      as it cooks and you want a few pieces to show through the custard.
+    fr: >
+      Égouttez la rhubarbe et disposez-la dans le fond de tarte. Elle doit
+      dépasser légèrement le bord de la pâte, car elle va réduire à la cuisson
+      et quelques morceaux doivent rester visibles dans la crème.
+
+  - en: >
+      Bake the rhubarb tart shell for 25 to 35 minutes.
+    fr: >
+      Faites cuire le fond garni de rhubarbe pendant 25 à 35 minutes.
+
+  - en: >
+      While the tart bakes, whisk together the eggs, egg yolks, sugar, and
+      heavy cream to make the custard.
+    fr: >
+      Pendant la cuisson, fouettez les œufs, les jaunes d’œufs, le sucre et
+      la crème liquide pour préparer l’appareil.
+
+  - en: >
+      Pour the custard into the tart and bake again at 180°C / 350°F until
+      set. The custard is ready when it no longer moves like liquid when
+      the pan is gently wiggled. Depending on the size of the tart and how
+      long the rhubarb cooked, this may take 6 to 14 minutes.
+    fr: >
+      Versez l’appareil dans la tarte et remettez au four à 180°C / 350°F
+      jusqu’à ce qu’il soit pris. Il est cuit lorsqu’il ne tremble plus comme
+      un liquide quand on bouge doucement le moule. Selon la taille de la
+      tarte et la première cuisson de la rhubarbe, cela peut prendre 6 à
+      14 minutes.
+
+  - en: >
+      If not serving within about 1.5 hours, store the tart in the refrigerator.
+    fr: >
+      Si vous ne servez pas la tarte dans l’heure et demie, conservez-la au
+      réfrigérateur.
+
+  - en: >
+      Serve warm, but not hot, sprinkled with cinnamon and, if the rhubarb
+      seems very tart, a little extra vanilla sugar.
+    fr: >
+      Servez tiède, mais pas chaude, saupoudrée de cannelle et, si la rhubarbe
+      semble très acidulée, d’un peu de sucre vanillé supplémentaire.
+
+chef_note:
+  en: >
+    Letting the rhubarb sit overnight with vanilla sugar seasons it and draws
+    out some moisture before baking.
+  fr: >
+    Laisser reposer la rhubarbe toute la nuit avec le sucre vanillé l’assaisonne
+    et lui fait rendre une partie de son eau avant la cuisson.
+
+notes:
+  en: >
+    The tart can be made as one large tart or as individual tartlets.
+  fr: >
+    La recette peut être préparée en grande tarte ou en tartelettes individuelles.
+
+photos: []

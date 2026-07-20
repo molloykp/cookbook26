@@ -1,0 +1,205 @@
+id: creamed-corn-like-no-other
+
+type: food
+chapter_id: sides
+chapter_order: 20
+
+title:
+  en: Creamed Corn Like No Other
+  fr: Maïs à la crème incomparable
+
+base_servings: 8
+
+time:
+  total:
+    quantity: 15
+    unit: minute
+  prep:
+    quantity: 5
+    unit: minute
+  cook:
+    quantity: 10
+    unit: minute
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients:
+    - corn
+  notes:
+    en: >
+      Good year-round with frozen corn. In summer, fresh sweet corn can make it
+      even better.
+    fr: >
+      Bon toute l’année avec du maïs surgelé. En été, le maïs doux frais peut
+      le rendre encore meilleur.
+
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: contains
+    adaptation:
+      en: >
+        Replace the all-purpose flour with a gluten-free thickener or a
+        gluten-free flour blend.
+      fr: >
+        Remplacez la farine de blé par un épaississant sans gluten ou un mélange
+        de farine sans gluten.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+    adaptation:
+      en: >
+        Check the Parmesan and butter labels if avoiding soy-based additives.
+      fr: >
+        Vérifiez les étiquettes du parmesan et du beurre si vous évitez les
+        additifs à base de soja.
+  citrus:
+    status: free
+
+credits:
+  public:
+    - type: inspired_by
+      name: DIANA YOCKEY
+      work: Cream Corn Like No Other
+      source: Allrecipes
+      note:
+        en: >
+          Inspired by the Allrecipes side dish. Instructions have been rewritten
+          and adapted for this cookbook format.
+        fr: >
+          Inspiré de cette garniture publiée sur Allrecipes. Les instructions
+          ont été réécrites et adaptées au format de ce livre.
+
+story:
+  en: >
+    This is a Jason Tapp discovery.  He loves made this at his wedding
+    in 2025, and its been a hit ever since.
+  fr: >
+    C’est une trouvaille de Jason Tapp. Il a adoré la préparer pour son mariage
+    en 2025, et elle a été un succès depuis.
+ingredients:
+  - quantity: 20
+    unit: oz
+    item:
+      en: frozen corn kernels, thawed
+      fr: grains de maïs surgelés, décongelés
+    scaling: linear
+
+  - quantity: 1
+    unit: cup
+    item:
+      en: heavy cream
+      fr: crème liquide entière
+    scaling: linear
+
+  - quantity: 1
+    unit: tsp
+    item:
+      en: salt, or to taste
+      fr: sel, au goût
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: granulated sugar
+      fr: sucre en poudre
+    scaling: linear
+
+  - quantity: 0.25
+    unit: tsp
+    item:
+      en: freshly ground black pepper, or to taste
+      fr: poivre noir fraîchement moulu, au goût
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: butter
+      fr: beurre
+    scaling: linear
+
+  - quantity: 0.5
+    unit: cup
+    item:
+      en: whole milk
+      fr: lait entier
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: all-purpose flour
+      fr: farine de blé
+    scaling: linear
+
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: freshly grated Parmesan cheese, plus more to taste
+      fr: parmesan fraîchement râpé, plus au goût
+    scaling: linear
+
+steps:
+  - en: >
+      Start the corn: In a large skillet over medium heat, combine the thawed
+      corn, heavy cream, sugar, butter, salt, and black pepper. Cook, stirring
+      occasionally, until the butter has melted and the mixture is hot, about
+      3 to 5 minutes.
+    fr: >
+      Commencer le maïs : dans une grande poêle à feu moyen, mélangez le maïs
+      décongelé, la crème, le sucre, le beurre, le sel et le poivre. Faites
+      cuire en remuant de temps en temps, jusqu’à ce que le beurre soit fondu
+      et que le mélange soit chaud, environ 3 à 5 minutes.
+
+  - en: >
+      Make the thickener: While the corn heats, whisk the milk and flour
+      together in a small bowl until smooth.
+    fr: >
+      Préparer l’épaississant : pendant que le maïs chauffe, fouettez le lait
+      et la farine dans un petit bol jusqu’à obtenir un mélange lisse.
+
+  - en: >
+      Thicken the creamed corn: Stir the milk-flour mixture into the skillet.
+      Cook, stirring constantly, until the sauce thickens and the corn is heated
+      through, about 4 minutes.
+    fr: >
+      Épaissir le maïs à la crème : incorporez le mélange lait-farine dans la
+      poêle. Faites cuire en remuant constamment jusqu’à ce que la sauce
+      épaississe et que le maïs soit bien chaud, environ 4 minutes.
+
+  - en: >
+      Finish: Remove the skillet from the heat and stir in the Parmesan until
+      melted. Taste and adjust with more salt, pepper, or Parmesan. Serve hot.
+    fr: >
+      Finir : retirez la poêle du feu et incorporez le parmesan jusqu’à ce qu’il
+      fonde. Goûtez et ajustez avec plus de sel, de poivre ou de parmesan.
+      Servez chaud.
+
+chef_note:
+  en: >
+    For extra corn flavor and a more natural texture, replace part or all of the
+    frozen corn with fresh summer corn and scrape the cobs to capture the corn
+    milk.
+  fr: >
+    Pour plus de goût de maïs et une texture plus naturelle, remplacez une partie
+    ou la totalité du maïs surgelé par du maïs frais d’été et grattez les épis
+    pour récupérer le lait de maïs.
+
+notes:
+  en: >
+    For a little heat, add a small pinch of cayenne. Leftovers can be cooled,
+    refrigerated in an airtight container, and reheated gently.
+  fr: >
+    Pour un peu de piquant, ajoutez une petite pincée de piment de Cayenne.
+    Les restes peuvent être refroidis, conservés au réfrigérateur dans un
+    contenant hermétique et réchauffés doucement.
+
+photos: []

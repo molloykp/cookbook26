@@ -1,0 +1,194 @@
+id: wing-sauce
+
+type: food
+chapter_id: chicken
+chapter_order: 10
+
+title:
+  en: Wing Sauce
+  fr: Sauce pour ailes de poulet
+
+base_servings: 6
+yield:
+  en: about 1 cup sauce
+  fr: environ 1 tasse de sauce
+
+time:
+  total:
+    quantity: 20
+    unit: minutes
+  prep:
+    quantity: 5
+    unit: minutes
+  cook:
+    quantity: 15
+    unit: minutes
+
+story:
+  en: >
+    This is a simple Buffalo-style wing sauce adapted from a version found on
+    Allrecipes. I prefer a little less butter than the original and a little
+    more cayenne pepper.
+  fr: >
+    C'est une sauce simple pour ailes de poulet, dans le style Buffalo, adaptée
+    d'une version trouvée sur Allrecipes. Je préfère un peu moins de beurre que
+    dans la recette originale et un peu plus de piment de Cayenne.
+
+ingredients:
+  - quantity: 0.6667
+    unit: cup
+    item:
+      en: Frank's hot sauce
+      fr: sauce piquante Frank's
+    scaling: linear
+
+  - quantity: 0.3333
+    unit: cup
+    item:
+      en: unsalted butter
+      fr: beurre doux
+    notes:
+      en: about 75 g
+      fr: environ 75 g
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: white vinegar
+      fr: vinaigre blanc
+    notes:
+      en: adjust to taste
+      fr: ajustez au goût
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: Worcestershire sauce
+      fr: sauce Worcestershire
+    notes:
+      en: use 2 to 3 tablespoons
+      fr: utilisez 2 à 3 cuillères à soupe
+    scaling: linear
+
+  - quantity: 0.5
+    unit: tsp
+    item:
+      en: cayenne pepper
+      fr: piment de Cayenne
+    scaling: linear
+
+  - quantity: 0.125
+    unit: tsp
+    item:
+      en: garlic powder
+      fr: ail en poudre
+    scaling: linear
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: salt
+      fr: sel
+    scaling: to_taste
+
+steps:
+  - en: >
+      Combine all ingredients in a pot and place over medium heat. Bring to a
+      simmer while stirring with a whisk.
+    fr: >
+      Mélangez tous les ingrédients dans une casserole et faites chauffer à feu
+      moyen. Portez à frémissement en remuant au fouet.
+
+  - en: >
+      As soon as the liquid starts to bubble around the sides, remove from the
+      heat and whisk for 30 seconds. Set aside to cool.
+    fr: >
+      Dès que le liquide commence à faire des bulles sur les bords, retirez du
+      feu et fouettez pendant 30 secondes. Réservez et laissez refroidir.
+
+chef_note:
+  en: >
+    Removing the sauce from the heat as soon as it starts to bubble keeps the
+    butter emulsified and prevents the sauce from breaking.
+  fr: >
+    Retirer la sauce du feu dès qu'elle commence à frémir aide à garder le
+    beurre émulsionné et évite que la sauce ne tranche.
+
+notes:
+  en: >
+    The original version used more butter and less cayenne. This version is a
+    little sharper and hotter.
+  fr: >
+    La version originale utilisait plus de beurre et moins de piment de Cayenne.
+    Cette version est un peu plus vive et plus relevée.
+
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: unknown
+    adaptation:
+      en: >
+        Use certified gluten-free Worcestershire sauce and hot sauce if cooking
+        for someone who must avoid gluten.
+      fr: >
+        Utilisez une sauce Worcestershire et une sauce piquante certifiées sans
+        gluten si vous cuisinez pour une personne qui doit éviter le gluten.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+    adaptation:
+      en: >
+        Check the Worcestershire and hot sauce labels; use soy-free versions if
+        needed.
+      fr: >
+        Vérifiez les étiquettes de la sauce Worcestershire et de la sauce
+        piquante ; utilisez des versions sans soja si nécessaire.
+  citrus:
+    status: free
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      Good year-round, especially for game days, cookouts, and casual parties.
+    fr: >
+      Bon toute l'année, surtout pour les jours de match, les grillades et les
+      repas décontractés.
+
+wine_pairings:
+  - wine:
+      en: Off-dry Riesling
+      fr: Riesling demi-sec
+    style: white
+    body: light
+    region: Germany or Alsace
+    notes:
+      en: >
+        A little sweetness and strong acidity help balance heat, vinegar, and
+        butter.
+      fr: >
+        Une légère douceur et une vive acidité équilibrent le piquant, le
+        vinaigre et le beurre.
+
+  - wine:
+      en: Sparkling wine
+      fr: Vin effervescent
+    style: sparkling
+    body: light
+    region: Any dry traditional-method or pét-nat style
+    notes:
+      en: >
+        Bubbles and acidity keep the sauce from feeling heavy.
+      fr: >
+        Les bulles et l'acidité empêchent la sauce de paraître trop lourde.
+
+photos: []

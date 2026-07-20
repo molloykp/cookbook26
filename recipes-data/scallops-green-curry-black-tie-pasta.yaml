@@ -1,0 +1,173 @@
+id: scallops-green-curry-black-tie-pasta
+type: food
+chapter_id: seafood
+chapter_order: 10
+title:
+  en: Scallops with Green Curry Sauce and Black-Tie Pasta
+  fr: Saint-Jacques à la sauce curry vert et pâtes papillon noires
+base_servings: 4
+times:
+  prep:
+    en: 45 minutes
+    fr: ''
+ingredients:
+- section:
+    en: Curry Sauce
+    fr: Sauce curry
+- quantity: 1.75
+  unit: packed_cup
+  item:
+    en: cilantro
+    fr: coriandre
+  scaling: linear
+- quantity: 0.5
+  unit: packed_cup
+  item:
+    en: basil
+    fr: basilic
+  scaling: linear
+- quantity: 3 to 4
+  unit: tbsp
+  item:
+    en: ginger
+    fr: gingembre
+  scaling: linear
+- quantity: 2
+  unit: stalk
+  item:
+    en: lemongrass, inner core thinly sliced
+    fr: citronnelle, cœur finement émincé
+  scaling: linear
+- quantity: 1
+  unit: clove
+  item:
+    en: garlic, smashed
+    fr: gousse d’ail écrasée
+  scaling: linear
+- quantity: 1
+  unit: tsp
+  item:
+    en: ground coriander
+    fr: coriandre moulue
+  scaling: linear
+- quantity: 0.5
+  unit: tsp
+  item:
+    en: cumin
+    fr: cumin
+  scaling: linear
+- quantity: 0.375
+  unit: cup
+  item:
+    en: water
+    fr: eau
+  scaling: linear
+- quantity: 6
+  unit: oz
+  item:
+    en: unsweetened coconut milk
+    fr: lait de coco non sucré
+  scaling: linear
+- quantity: 4
+  unit: oz
+  item:
+    en: heavy cream
+    fr: crème liquide entière
+  scaling: linear
+- quantity: 0.5
+  unit: cup
+  item:
+    en: chicken stock
+    fr: bouillon de volaille
+  scaling: linear
+- section:
+    en: Black-Tie Pasta
+    fr: Pâtes noires
+- quantity: 2
+  unit: cup
+  item:
+    en: flour
+    fr: farine
+  scaling: linear
+- quantity: 2
+  unit: each
+  item:
+    en: eggs
+    fr: œufs
+  scaling: linear
+- quantity: 0.5
+  unit: tsp
+  item:
+    en: salt
+    fr: sel
+  scaling: linear
+- quantity: null
+  unit: to_taste
+  item:
+    en: squid ink
+    fr: encre de seiche
+  scaling: to_taste
+- quantity: 1
+  unit: tsp
+  item:
+    en: olive oil
+    fr: huile d’olive
+  scaling: linear
+- section:
+    en: Main
+    fr: Plat
+- quantity: 8
+  unit: large
+  item:
+    en: scallops
+    fr: noix de Saint-Jacques
+  scaling: linear
+- quantity: 0.5
+  unit: bunch
+  item:
+    en: chives, very finely diced
+    fr: ciboulette très finement ciselée
+  scaling: linear
+steps:
+- en: 'Curry sauce: combine the cilantro, basil, ginger, lemongrass, garlic, coriander, cumin,
+    chicken stock, and water in a food processor and blend to a fine paste.'
+  fr: ''
+- en: 'Curry sauce: combine the coconut milk, cream, and spice paste. Bring to a boil, then simmer
+    for 15 to 20 minutes, until the sauce coats the back of a spoon. Season with salt. Once cooled,
+    reblend if you want a smoother sauce.'
+  fr: ''
+- en: 'Pasta: combine the flour, eggs, salt, squid ink, and olive oil. Mix until the dough can
+    form a ball, then knead until smooth. Wrap in plastic and rest at room temperature for at
+    least 1 hour.'
+  fr: ''
+- en: 'Pasta: bring heavily salted water to a rolling boil. With plenty of flour, roll the pasta
+    through a pasta machine to the third-lowest setting. Cut into 1 by 2 inch pieces and pinch
+    the center to form bow ties. Boil for 4 to 6 minutes, drain thoroughly, and place on a warm
+    surface so they dry slightly.'
+  fr: ''
+- en: 'Scallops: dry the scallops and remove the foot. Salt both sides. Sear in a medium-high
+    pan with a little olive oil for 1.5 to 2 minutes per side. Drain and dress with chives.'
+  fr: ''
+- en: 'Plate: pour about 1/4 cup warm curry sauce into a small bowl, then add one scallop and
+    two bow ties.'
+  fr: ''
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: contains
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: free
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+equipment: []
+photos: []

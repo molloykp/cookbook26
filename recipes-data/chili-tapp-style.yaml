@@ -1,0 +1,206 @@
+id: chili-tapp-style
+
+type: food
+chapter_id: beef
+chapter_order: 60
+
+title:
+  en: Chili — Tapp Style
+  fr: Chili façon Tapp
+
+base_servings: 16
+yield:
+  en: about 6 quarts
+  fr: environ 6 quarts
+
+timing:
+  prep:
+    quantity: 1
+    unit: hour
+  cook:
+    quantity: 24
+    unit: hours
+  total:
+    quantity: 25
+    unit: hours
+
+ingredients:
+  - quantity: null
+    unit: unknown
+    item:
+      en: lean ground beef
+      fr: bœuf haché maigre
+    scaling: linear
+    needs_review: true
+
+  - quantity: null
+    unit: unknown
+    item:
+      en: canned whole tomatoes
+      fr: tomates entières en conserve
+    scaling: linear
+    needs_review: true
+
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: tomato paste
+      fr: concentré de tomate
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: Bush's Chili Magic beans
+      fr: haricots Chili Magic de Bush's
+    scaling: linear
+    needs_review: true
+
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: diced green chiles, canned
+      fr: piments verts en dés, en conserve
+    scaling: linear
+    needs_review: true
+
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: Vidalia or yellow onions
+      fr: oignons Vidalia ou jaunes
+    scaling: linear
+    needs_review: true
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: hot peppers, such as jalapeño, habanero, or serrano
+      fr: piments forts, comme jalapeño, habanero ou serrano
+    scaling: linear
+    needs_review: true
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: chili powder
+      fr: poudre de chili
+    scaling: to_taste
+    needs_review: true
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: cumin
+      fr: cumin
+    scaling: to_taste
+    needs_review: true
+
+  - quantity: 1.5
+    unit: tbsp
+    item:
+      en: garlic
+      fr: ail
+    scaling: linear
+
+steps:
+  - en: >
+      Onions and ground beef: Chop the onions. Brown the onions and ground beef in a pan.
+    fr: >
+      Oignons et bœuf haché : Hachez les oignons. Faites revenir les oignons et le
+      bœuf haché dans une poêle.
+
+  - en: >
+      Dice the peppers: Chop the peppers. For the hot peppers, control the heat by
+      choosing which peppers to add and how many seeds to keep.
+    fr: >
+      Couper les piments : Hachez les piments. Pour les piments forts, contrôlez le
+      niveau de chaleur en choisissant lesquels ajouter et combien de graines garder.
+
+  - en: >
+      Cook in the slow cooker: Add all ingredients to a large slow cooker and cook
+      on low for 24 hours.
+    fr: >
+      Cuire à la mijoteuse : Ajoutez tous les ingrédients dans une grande mijoteuse
+      et faites cuire à feu doux pendant 24 heures.
+
+  - en: >
+      Serve: Serve with bread, sour cream, and shredded cheese.
+    fr: >
+      Servir : Servez avec du pain, de la crème aigre et du fromage râpé.
+
+notes:
+  en: >
+    Several ingredient quantities and French labels in the source notes appear to be
+    copied from another recipe or otherwise misaligned. This file preserves the
+    visible source material but should be reviewed carefully before final use.
+  fr: >
+    Plusieurs quantités et traductions françaises dans les notes source semblent
+    provenir d’une autre recette ou être décalées. Ce fichier conserve le contenu
+    visible, mais il doit être relu soigneusement avant utilisation finale.
+
+needs_review:
+  status: true
+  reason:
+    en: >
+      Ingredient quantities and translations are incomplete or misaligned in the source notes.
+    fr: >
+      Les quantités et traductions d’ingrédients sont incomplètes ou décalées dans
+      les notes source.
+
+dietary:
+  dairy:
+    status: adaptable
+    adaptation:
+      en: >
+        The chili itself can be dairy-free if served without sour cream and cheese.
+      fr: >
+        Le chili lui-même peut être sans produits laitiers s’il est servi sans crème
+        aigre ni fromage.
+  gluten:
+    status: unknown
+    adaptation:
+      en: >
+        Check canned chili beans, seasonings, and bread served alongside.
+      fr: >
+        Vérifiez les haricots au chili en conserve, les assaisonnements et le pain servi avec.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+    adaptation:
+      en: >
+        Check canned beans, chiles, seasonings, and optional toppings.
+      fr: >
+        Vérifiez les haricots, les piments, les assaisonnements et les garnitures facultatives.
+  citrus:
+    status: free
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      Good year-round, especially for a slow-cooker meal or casual gathering.
+    fr: >
+      Bon toute l’année, surtout pour un repas à la mijoteuse ou une réunion décontractée.
+
+wine_pairings:
+  - wine:
+      en: Grenache-based red blend
+      fr: Assemblage rouge à base de Grenache
+    style: red
+    body: medium
+    region: Rhône Valley or similar regions
+    notes:
+      en: >
+        Grenache-based wines handle tomato, mild heat, and slow-cooked ground beef well.
+      fr: >
+        Les vins à base de Grenache accompagnent bien la tomate, la chaleur modérée
+        et le bœuf haché mijoté.
+
+photos: []

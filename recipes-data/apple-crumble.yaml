@@ -1,0 +1,152 @@
+id: apple-crumble
+
+type: food
+chapter_id: desserts
+chapter_order: 40
+
+title:
+  en: Apple Crumble
+  fr: Crumble aux pommes
+
+base_servings: 8
+
+time:
+  total:
+    quantity: 1
+    unit: hour
+  prep:
+    quantity: 40
+    unit: minute
+  cook:
+    quantity: 30
+    unit: minute
+
+seasonality:
+  availability: seasonal
+  best_seasons:
+    - fall
+    - winter
+  best_months: [9, 10, 11, 12, 1, 2]
+  peak_ingredients:
+    - apples
+  notes:
+    en: >
+      Best during apple season, but easy to make year-round with good baking apples.
+    fr: >
+      Meilleur pendant la saison des pommes, mais facile à préparer toute l’année
+      avec de bonnes pommes à cuire.
+
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: contains
+    adaptation:
+      en: >
+        Use a gluten-free flour blend for the crumble topping if needed.
+      fr: >
+        Utilisez un mélange de farine sans gluten pour le crumble si nécessaire.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: free
+
+credits:
+  public:
+    - type: inspired_by
+      name: De l’autre côté du tablier
+      work: Le traditionnel crumble aux pommes
+      note:
+        en: >
+          The source notes included a link to this apple crumble inspiration.
+        fr: >
+          Les notes de la recette mentionnaient ce crumble aux pommes comme
+          inspiration.
+
+ingredients:
+  - quantity: 6
+    unit: each
+    item:
+      en: apples
+      fr: pommes
+    scaling: linear
+
+  - quantity: 1
+    unit: sachet
+    item:
+      en: vanilla sugar
+      fr: sucre vanillé
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: ground cinnamon
+      fr: cannelle en poudre
+    scaling: linear
+
+  - quantity: 125
+    unit: g
+    item:
+      en: unsalted butter
+      fr: beurre doux
+    scaling: linear
+
+  - quantity: 150
+    unit: g
+    item:
+      en: brown sugar
+      fr: sucre roux
+    scaling: linear
+
+  - quantity: 200
+    unit: g
+    item:
+      en: flour
+      fr: farine
+    scaling: linear
+
+steps:
+  - en: >
+      Preheat the oven to 210°C / 400°F.
+    fr: >
+      Préchauffez le four à 210°C / 400°F.
+
+  - en: >
+      Prep the apples: Peel and cut the apples into small pieces. Place them
+      in the bottom of the baking dish. Add the cinnamon and vanilla sugar and
+      mix thoroughly.
+    fr: >
+      Préparer les pommes : pelez les pommes et coupez-les en petits morceaux.
+      Disposez-les au fond du plat. Ajoutez la cannelle et le sucre vanillé,
+      puis mélangez soigneusement.
+
+  - en: >
+      Make the crumble: In a bowl, mix the flour and brown sugar. Soften the
+      butter, then work it into the flour-sugar mixture with your hands until
+      thoroughly combined. Spread the crumble over the apples.
+    fr: >
+      Préparer le crumble : dans un bol, mélangez la farine et le sucre roux.
+      Faites ramollir le beurre, puis incorporez-le avec les mains jusqu’à
+      obtenir un mélange homogène. Répartissez le crumble sur les pommes.
+
+  - en: >
+      Bake for about 30 minutes, removing the crumble when the topping just
+      begins to turn golden.
+    fr: >
+      Faites cuire environ 30 minutes, jusqu’à ce que le dessus commence tout
+      juste à dorer.
+
+chef_note:
+  en: >
+    Remove the crumble when it just begins to color; it will continue to firm
+    slightly as it cools.
+  fr: >
+    Sortez le crumble lorsqu’il commence seulement à colorer ; il continuera
+    à se raffermir légèrement en refroidissant.
+
+photos: []

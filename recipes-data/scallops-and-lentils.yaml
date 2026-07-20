@@ -1,0 +1,156 @@
+id: scallops-and-lentils
+type: food
+chapter_id: seafood
+chapter_order: 60
+title:
+  en: Scallops and Lentils
+  fr: Saint-Jacques aux lentilles
+base_servings: 4
+times:
+  prep:
+    en: 15 minutes
+    fr: ''
+  cook:
+    en: 25 minutes
+    fr: ''
+ingredients:
+- section:
+    en: Scallops
+    fr: Saint-Jacques
+- quantity: 12
+  unit: each
+  item:
+    en: medium scallops
+    fr: noix de Saint-Jacques moyennes
+  scaling: linear
+- quantity: 4
+  unit: pinch
+  item:
+    en: salt
+    fr: sel fin
+  scaling: linear
+- quantity: 2
+  unit: cl
+  item:
+    en: olive oil
+    fr: huile d’olive
+  scaling: linear
+- quantity: 0.5
+  unit: each
+  item:
+    en: lemon
+    fr: citron jaune
+  scaling: linear
+- quantity: 17
+  unit: g
+  item:
+    en: butter
+    fr: beurre doux
+  scaling: linear
+- section:
+    en: Lentils
+    fr: Lentilles
+- quantity: 150
+  unit: g
+  item:
+    en: green or black lentils
+    fr: lentilles vertes ou noires
+  scaling: linear
+- quantity: 2
+  unit: clove
+  item:
+    en: garlic
+    fr: ail
+  scaling: linear
+- quantity: 4
+  unit: sprig
+  item:
+    en: thyme
+    fr: thym
+  scaling: linear
+- section:
+    en: Dressing and Garnish
+    fr: Sauce et garniture
+- quantity: 6.5
+  unit: cl
+  item:
+    en: balsamic vinegar
+    fr: vinaigre balsamique
+  scaling: linear
+- quantity: null
+  unit: to_taste
+  item:
+    en: olive oil
+    fr: huile d’olive
+  scaling: to_taste
+- quantity: 67
+  unit: g
+  item:
+    en: crème fraîche
+    fr: crème fraîche épaisse
+  scaling: linear
+- quantity: 1.5
+  unit: cl
+  item:
+    en: lemon juice
+    fr: jus de citron
+  scaling: linear
+- quantity: 0.5
+  unit: bunch
+  item:
+    en: chives
+    fr: ciboulette
+  scaling: linear
+- quantity: 2
+  unit: branch
+  item:
+    en: basil
+    fr: basilic
+  scaling: linear
+steps:
+- en: 'Lentils: rinse the lentils until the water runs clear and drain. In a pot, add the lentils,
+    crushed garlic, thyme, and bay leaf. Add water to cover plus 1 additional cup. Bring to a
+    boil and simmer gently for about 20 minutes, until the lentils are soft. Drain and season
+    with salt, balsamic vinegar, and olive oil.'
+  fr: ''
+- en: 'Dressing: combine the crème fraîche, lemon juice, salt, and pepper.'
+  fr: ''
+- en: 'Scallops: lightly salt the scallops. In a hot skillet, drizzle a little olive oil and cook
+    the scallops for 1.5 to 2 minutes per side. On the second side, add butter and spoon it over
+    the scallops while they cook.'
+  fr: ''
+- en: 'Optional balsamic reduction: bring 1/4 cup balsamic vinegar to a boil in a small pot. Reduce
+    to a simmer and cook until reduced by half, stirring frequently. Add about 1/2 teaspoon sugar
+    if you want more of a glaze.'
+  fr: ''
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: contains
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+equipment: []
+photos:
+- role: hero
+  layout: full
+  path: images/recipes/ScallopsLentils.jpg
+  caption:
+    en: Scallops and lentils.
+    fr: Saint-Jacques aux lentilles.
+  alt:
+    en: Seared scallops served with lentils.
+    fr: Saint-Jacques poêlées servies avec des lentilles.
+needs_review:
+- The source table has a broken/missing olive oil quantity in the dressing section.

@@ -1,0 +1,223 @@
+id: pork-chops-mustard-sauce
+
+type: food
+chapter_id: pork
+chapter_order: 40
+
+title:
+  en: Pork Chops with Mustard Sauce
+  fr: Côtes de porc à la sauce moutarde
+
+base_servings: 4
+
+time:
+  total:
+    quantity: 6.75
+    unit: hour
+  prep:
+    quantity: 30
+    unit: minute
+  cook:
+    quantity: 15
+    unit: minute
+  inactive:
+    quantity: 6
+    unit: hour
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      A year-round pork chop recipe, especially good with a frisée salad.
+    fr: >
+      Une recette de côtes de porc pour toute l’année, particulièrement bonne
+      avec une salade frisée.
+
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: adaptable
+    adaptation:
+      en: >
+        Use a gluten-free brine/flavoring and verify the mustard.
+      fr: >
+        Utilisez une saumure et des aromates sans gluten et vérifiez la moutarde.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: adaptable
+    adaptation:
+      en: >
+        Do not use soy sauce in the optional brine.
+      fr: >
+        N’utilisez pas de sauce soja dans la saumure optionnelle.
+  citrus:
+    status: adaptable
+    adaptation:
+      en: >
+        If brining, use vinegar rather than lemon juice as the acid.
+      fr: >
+        Si vous saumurez, utilisez du vinaigre plutôt que du jus de citron.
+
+story:
+  en: >
+    A favorite pork chop recipe inspired by several online sources and improved
+    by the brining technique.
+  fr: >
+    Une recette favorite de côtes de porc, inspirée de plusieurs sources en
+    ligne et améliorée par la technique de saumure.
+
+recipe_links:
+  - id: pork-brine-formula
+    label:
+      en: Pork Brine Formula
+      fr: Formule de saumure pour le porc
+    relation:
+      en: optional preparation
+      fr: préparation optionnelle
+
+ingredients:
+  - section:
+      en: Sauce
+      fr: Sauce
+
+  - quantity: 2
+    unit: each
+    item:
+      en: shallots, finely chopped
+      fr: échalotes, finement hachées
+    scaling: linear
+
+  - quantity: 0.75
+    unit: cup
+    item:
+      en: dry white wine
+      fr: vin blanc sec
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: crème fraîche
+      fr: crème fraîche
+    scaling: linear
+
+  - quantity: 1.5
+    unit: tbsp
+    item:
+      en: Dijon mustard
+      fr: moutarde de Dijon
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: tarragon
+      fr: estragon
+    scaling: linear
+
+  - section:
+      en: Pork
+      fr: Porc
+
+  - quantity: 4
+    unit: each
+    item:
+      en: pork chops, about 1 inch thick
+      fr: côtes de porc d’environ 2,5 cm d’épaisseur
+    scaling: linear
+
+  - quantity: 2-3
+    unit: tbsp
+    item:
+      en: olive oil
+      fr: huile d’olive
+    scaling: linear
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: coarse salt
+      fr: gros sel
+    scaling: to_taste
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: black pepper
+      fr: poivre noir
+    scaling: to_taste
+
+steps:
+  - en: >
+      Brine the meat if desired. If the pork is top quality, you can probably
+      skip this step, but brining helps tougher chops stay juicy.
+    fr: >
+      Faites saumurer la viande si vous le souhaitez. Si le porc est de très
+      bonne qualité, vous pouvez probablement sauter cette étape, mais la
+      saumure aide les côtes plus fermes à rester juteuses.
+
+  - en: >
+      Preheat the oven to 200°C / 395°F. Heat olive oil in a large skillet.
+      Avoid cast iron because wine will be added later.
+    fr: >
+      Préchauffez le four à 200°C / 395°F. Chauffez l’huile d’olive dans une
+      grande poêle. Évitez la fonte, car du vin sera ajouté ensuite.
+
+  - en: >
+      Season the pork chops liberally with coarse salt and pepper on both sides.
+      Brown the chops in the pan, 2 to 3 minutes per side, including the edges.
+      Transfer to a foil-lined baking sheet and roast until cooked to 150°F /
+      63°C, usually about 6 minutes.
+    fr: >
+      Assaisonnez généreusement les côtes avec du gros sel et du poivre des deux
+      côtés. Faites-les dorer à la poêle, 2 à 3 minutes par face, sans oublier
+      les bords. Transférez sur une plaque couverte de papier aluminium et
+      rôtissez jusqu’à 63°C / 150°F, généralement environ 6 minutes.
+
+  - en: >
+      Make the sauce: Once the skillet has cooled slightly, add a little olive
+      oil and sauté the shallots until soft, 3 to 5 minutes. Add the wine and
+      reduce by half. Add the crème fraîche and simmer just until the sauce
+      thickens. Whisk in the Dijon mustard.
+    fr: >
+      Préparer la sauce : lorsque la poêle a légèrement refroidi, ajoutez un
+      peu d’huile d’olive et faites revenir les échalotes jusqu’à ce qu’elles
+      soient tendres, 3 à 5 minutes. Ajoutez le vin et réduisez de moitié.
+      Ajoutez la crème fraîche et laissez mijoter jusqu’à ce que la sauce
+      épaississe. Incorporez la moutarde de Dijon.
+
+  - en: >
+      Plate the pork chops with the sauce and tarragon.
+    fr: >
+      Servez les côtes de porc avec la sauce et l’estragon.
+
+notes:
+  en: >
+    This pork goes well with a frisée salad and Fifi olive oil dressing.
+  fr: >
+    Ce porc accompagne très bien une salade frisée avec la vinaigrette à l’huile
+    d’olive de Fifi.
+
+wine_pairings:
+  - wine:
+      en: Chardonnay
+      fr: Chardonnay
+    style: white
+    body: medium
+    region: Burgundy or cool-climate regions
+    notes:
+      en: >
+        Chardonnay has enough body for the mustard-cream sauce and enough
+        freshness for pork.
+      fr: >
+        Le Chardonnay a assez de corps pour la sauce moutarde-crème et assez de
+        fraîcheur pour le porc.
+
+photos: []

@@ -14,7 +14,7 @@ Each recipe should include:
   id: gazpacho
   type: food
   chapter_id: soups
-  chapter_order: 10
+  # Optional: chapter_order: 10
   title:
     en: Gazpacho
     fr: Gaspacho
@@ -86,6 +86,56 @@ def localized(value: Any, lang: str = LANG, fallback: str = "en") -> str:
         return str(selected)
     return str(value)
 
+
+
+
+def _coerce_sort_value(value: Any) -> tuple[int, float, str] | None:
+    """Coerce optional sort fields into a stable comparable value.
+
+    Missing/blank/None means "not explicitly ordered".
+    Numeric orders sort numerically. Non-numeric values are supported as a
+    fallback so a typo does not crash generation.
+    """
+    if value is None:
+        return None
+    if isinstance(value, str) and not value.strip():
+        return None
+    try:
+        return (0, float(value), "")
+    except (TypeError, ValueError):
+        return (1, 0.0, str(value).casefold())
+
+
+def recipe_sort_key(recipe: dict[str, Any]) -> tuple[Any, ...]:
+    """Sort recipes within a chapter.
+
+    Rule:
+      - recipes with chapter_order come first, sorted by chapter_order;
+      - recipes without chapter_order come after, sorted alphabetically.
+
+    Therefore a chapter with no chapter_order fields is simply alphabetical.
+    """
+    title = localized(recipe.get("title")).casefold()
+    rid = str(recipe.get("id", "")).casefold()
+    order = _coerce_sort_value(recipe.get("chapter_order"))
+    if order is None:
+        return (1, 0, 0.0, "", title, rid)
+    kind, number, text = order
+    return (0, kind, number, text, title, rid)
+
+
+def chapter_sort_key(chapter: dict[str, Any]) -> tuple[Any, ...]:
+    """Sort chapters using sort_order, or order as a friendly alias.
+
+    Missing/blank order values fall back to alphabetical title sorting.
+    """
+    title = localized(chapter.get("title")).casefold()
+    cid = str(chapter.get("id", "")).casefold()
+    order = _coerce_sort_value(chapter.get("sort_order", chapter.get("order")))
+    if order is None:
+        return (1, 0, 0.0, "", title, cid)
+    kind, number, text = order
+    return (0, kind, number, text, title, cid)
 
 def tex_escape(text: Any) -> str:
     """Escape common LaTeX special characters while preserving paragraph breaks."""
@@ -232,9 +282,34 @@ def format_quantity(q: Any) -> str:
 
 
 def ingredient_line(item: dict[str, Any]) -> str:
+    """Return the rendered LaTeX text for one ingredient row.
+
+    If the ingredient has `recipe_id`, the ingredient name is turned into an
+    inline recipe hyperlink. This is intended for components such as simple
+    syrup, strawberry shrub, stock, pastry dough, sauces, etc.
+
+    YAML example:
+
+      - quantity: 0.25
+        unit: oz
+        item:
+          en: strawberry shrub
+          fr: shrub de fraise
+        recipe_id: strawberry-shrub
+
+    This renders inside the existing \ingredient{...} command, so no new
+    ingredient macro is required in cookbook.sty as long as \recipelink is
+    already defined.
+    """
     qty = format_quantity(item.get("quantity"))
     unit = item.get("unit", "") or ""
-    name = tex_escape(localized(item.get("item")))
+    raw_name = localized(item.get("item"))
+
+    recipe_id = item.get("recipe_id") or item.get("recipe_link")
+    if recipe_id:
+        name = rf"\recipelink{{{tex_escape(str(recipe_id))}}}{{{tex_escape(raw_name)}}}"
+    else:
+        name = tex_escape(raw_name)
 
     if qty and unit and unit != "each":
         return f"{tex_escape(qty)} {tex_escape(unit)} {name}"
@@ -280,8 +355,13 @@ def emit_photos(recipe: dict[str, Any]) -> list[str]:
         if not isinstance(p, dict):
             continue
         layout = p.get("layout") or p.get("role") or "full"
+        normalized_layout = str(layout).strip().lower().replace("-", "_")
         path = p.get("path")
         if not path:
+            continue
+        # This layout is emitted together with the ingredient list by emit_recipe().
+        # Skipping it here prevents the photo from appearing twice.
+        if normalized_layout in SIDE_BY_SIDE_INGREDIENT_LAYOUTS:
             continue
         caption = tex_escape(localized(p.get("caption")))
         alt = tex_escape(localized(p.get("alt")))
@@ -313,50 +393,131 @@ def emit_photos(recipe: dict[str, Any]) -> list[str]:
     return lines
 
 
-def emit_time(recipe: dict[str, Any]) -> list[str]:
+def metadata_time_parts(recipe: dict[str, Any]) -> list[str]:
+    """Return compact time metadata pieces for the recipe header line."""
     time = recipe.get("time") or {}
     if not isinstance(time, dict) or not time:
         return []
+
+    # Keep the labels short so the whole practical metadata area is more likely
+    # to stay on one line in the PDF.
     labels = [("Total", "total"), ("Prep", "prep"), ("Cook", "cook"), ("Inactive", "inactive")]
-    parts = []
+    parts: list[str] = []
     for label, key in labels:
         amt = time.get(key)
         if isinstance(amt, dict) and amt.get("quantity") is not None and amt.get("unit"):
-            parts.append(f"{label}: {format_quantity(amt['quantity'])} {amt['unit']}")
-    if not parts:
-        return []
-    return [rf"\recipemetadata{{{' · '.join(tex_escape(p) for p in parts)}}}"]
+            parts.append(f"{label} {format_quantity(amt['quantity'])} {amt['unit']}")
+    return parts
 
 
-def dietary_badges(recipe: dict[str, Any]) -> list[str]:
+def dietary_warning_parts(recipe: dict[str, Any]) -> list[str]:
+    """Return only dietary items that are warnings or useful caveats.
+
+    The PDF should not list every '-free' attribute. That creates visual noise and
+    dulls the reader's attention. Instead, preserve all dietary data in the YAML
+    and app JSON, but in the PDF top metadata line show only non-free statuses:
+      contains  -> Contains gluten
+      adaptable -> Gluten adaptable
+      unknown   -> Check gluten
+    """
     dietary = recipe.get("dietary") or {}
-    badges: list[str] = []
-    if isinstance(dietary, dict):
-        for key in sorted(dietary.keys()):
-            info = dietary.get(key) or {}
-            if not isinstance(info, dict):
-                continue
-            status = info.get("status")
-            label = key.replace("_", " ")
-            if status == "free":
-                badges.append(f"{label}-free")
-            elif status == "adaptable":
-                badges.append(f"{label} adaptable")
-    return badges
+    if not isinstance(dietary, dict):
+        return []
+
+    label_en = {
+        "dairy": "dairy",
+        "gluten": "gluten",
+        "peanuts": "peanuts",
+        "tree_nuts": "tree nuts",
+        "soy": "soy",
+        "citrus": "citrus",
+    }
+    label_fr = {
+        "dairy": "produits laitiers",
+        "gluten": "gluten",
+        "peanuts": "arachides",
+        "tree_nuts": "fruits à coque",
+        "soy": "soja",
+        "citrus": "agrumes",
+    }
+    labels = label_fr if LANG == "fr" else label_en
+
+    # Put the most common allergy/sensitivity warnings first. Any custom keys
+    # still appear after these in alphabetical order.
+    preferred = ["gluten", "dairy", "peanuts", "tree_nuts", "soy", "citrus"]
+    keys = [k for k in preferred if k in dietary] + sorted(k for k in dietary.keys() if k not in preferred)
+
+    parts: list[str] = []
+    for key in keys:
+        info = dietary.get(key) or {}
+        if not isinstance(info, dict):
+            continue
+        status = str(info.get("status", "")).strip().lower()
+        label = labels.get(key, key.replace("_", " "))
+        if status == "contains":
+            parts.append(("Contient " if LANG == "fr" else "Contains ") + label)
+        elif status == "adaptable":
+            parts.append((label.capitalize() + " adaptable") if LANG == "en" else (label.capitalize() + " adaptable"))
+        elif status == "unknown":
+            parts.append(("Vérifier " if LANG == "fr" else "Check ") + label)
+        # Explicitly suppress status == free in the PDF header.
+    return parts
 
 
-def seasonality_badges(recipe: dict[str, Any]) -> list[str]:
-    """Return concise seasonality badges for the recipe.
+def month_range_label(best_months: Any) -> str:
+    """Return a compact label for best_months, such as Apr-Jun.
 
-    New convention:
-      seasonality:
-        availability: year_round   # displays Year-round / Toute l’année
+    Accepts a YAML list like [4, 5, 6]. Non-consecutive lists are compressed
+    into comma-separated ranges, for example [5, 7, 8] -> May, Jul-Aug.
+    """
+    if not isinstance(best_months, list):
+        return ""
 
-    Supported availability values:
-      seasonal, year_round, holiday, pantry
+    month_names_en = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+    month_names_fr = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
+    month_names = month_names_fr if LANG == "fr" else month_names_en
 
-    For seasonal recipes, we keep the earlier behavior and display the first
-    best season, such as Summer.
+    months: list[int] = []
+    for m in best_months:
+        try:
+            n = int(m)
+        except (TypeError, ValueError):
+            continue
+        if 1 <= n <= 12 and n not in months:
+            months.append(n)
+
+    if not months:
+        return ""
+
+    months.sort()
+    ranges: list[tuple[int, int]] = []
+    start = prev = months[0]
+    for n in months[1:]:
+        if n == prev + 1:
+            prev = n
+        else:
+            ranges.append((start, prev))
+            start = prev = n
+    ranges.append((start, prev))
+
+    parts: list[str] = []
+    for start, end in ranges:
+        if start == end:
+            parts.append(month_names[start - 1])
+        else:
+            parts.append(f"{month_names[start - 1]}-{month_names[end - 1]}")
+    return ", ".join(parts)
+
+
+def seasonality_parts(recipe: dict[str, Any]) -> list[str]:
+    """Return concise seasonality pieces for the compact metadata line.
+
+    Example:
+      availability: year_round
+      best_months: [4, 5, 6]
+
+    displays:
+      Year-round · Best Apr-Jun
     """
     seasonality = recipe.get("seasonality") or {}
     if not isinstance(seasonality, dict):
@@ -365,34 +526,86 @@ def seasonality_badges(recipe: dict[str, Any]) -> list[str]:
     availability = str(seasonality.get("availability", "")).strip().lower().replace("-", "_")
 
     labels_en = {
+        "seasonal": "Seasonal",
         "year_round": "Year-round",
         "holiday": "Holiday",
         "pantry": "Pantry",
     }
     labels_fr = {
+        "seasonal": "Saisonnier",
         "year_round": "Toute l’année",
         "holiday": "Fête",
         "pantry": "Placard",
     }
+    best_prefix = "Meilleur" if LANG == "fr" else "Best"
     labels = labels_fr if LANG == "fr" else labels_en
 
-    if availability in labels:
-        return [labels[availability]]
+    parts: list[str] = []
 
-    # Default / backward-compatible behavior for seasonal recipes.
+    if availability in labels:
+        parts.append(labels[availability])
+
+    months = month_range_label(seasonality.get("best_months"))
+    if months:
+        parts.append(f"{best_prefix} {months}")
+
+    if parts:
+        return parts
+
+    # Backward-compatible behavior for older recipes that only had best_seasons.
     for s in seasonality.get("best_seasons") or []:
         return [str(s).capitalize()]
 
     return []
 
 
-def emit_badges(recipe: dict[str, Any]) -> list[str]:
-    badges = dietary_badges(recipe)
-    for badge in reversed(seasonality_badges(recipe)):
-        badges.insert(0, badge)
-    if not badges:
+def emit_compact_metadata(recipe: dict[str, Any]) -> list[str]:
+    """Emit one compact practical metadata line.
+
+    This replaces the older pattern of separate lines for yield, time, seasonality,
+    and dietary badges. The compact line saves vertical space and makes warnings
+    stand out because '-free' dietary badges are suppressed.
+    """
+    parts: list[str] = []
+
+    yld = localized(recipe.get("yield"))
+    base_servings = recipe.get("base_servings")
+    if yld:
+        parts.append(yld)
+    elif base_servings is not None:
+        parts.append(f"Serves {format_quantity(base_servings)}")
+
+    parts.extend(metadata_time_parts(recipe))
+    parts.extend(seasonality_parts(recipe))
+    parts.extend(dietary_warning_parts(recipe))
+
+    if not parts:
         return []
-    return [rf"\recipebadges{{{' · '.join(tex_escape(b) for b in badges)}}}"]
+    return [rf"\recipemetadata{{{' · '.join(tex_escape(p) for p in parts)}}}"]
+
+
+# Backward-compatible names for any local scripts/imports that may call these.
+def emit_time(recipe: dict[str, Any]) -> list[str]:
+    parts = metadata_time_parts(recipe)
+    if not parts:
+        return []
+    return [rf"\recipemetadata{{{' · '.join(tex_escape(p) for p in parts)}}}"]
+
+
+def dietary_badges(recipe: dict[str, Any]) -> list[str]:
+    return dietary_warning_parts(recipe)
+
+
+def seasonality_badges(recipe: dict[str, Any]) -> list[str]:
+    return seasonality_parts(recipe)
+
+
+def emit_badges(recipe: dict[str, Any]) -> list[str]:
+    # Retained for compatibility, but no longer used by emit_recipe().
+    parts = seasonality_parts(recipe) + dietary_warning_parts(recipe)
+    if not parts:
+        return []
+    return [rf"\recipebadges{{{' · '.join(tex_escape(b) for b in parts)}}}"]
 
 
 def emit_wine_pairings(recipe: dict[str, Any]) -> list[str]:
@@ -422,36 +635,95 @@ def link_label(link: dict[str, Any]) -> str:
     return localized(link.get("label") or link.get("title") or link.get("id") or link.get("recipe_id"))
 
 
+def ingredient_recipe_ids(recipe: dict[str, Any]) -> set[str]:
+    """Return recipe ids that are already linked directly from ingredient rows."""
+    ids: set[str] = set()
+    for ing in recipe.get("ingredients") or []:
+        if not isinstance(ing, dict):
+            continue
+        rid = ing.get("recipe_id") or ing.get("recipe_link")
+        if rid:
+            ids.add(str(rid))
+    return ids
+
+
 def emit_recipe_links(recipe: dict[str, Any]) -> list[str]:
-    """Emit a compact Related/Preparation Recipes box from YAML link metadata."""
+    """Emit recipe_links as a compact one-line See also list.
+
+    Component recipes that are already linked directly from ingredient rows are
+    intentionally skipped here. That keeps drinks/components from gaining a
+    separate related-recipes block just to point at an ingredient that is already
+    clickable in the ingredient list.
+
+    The app generator still preserves the full recipe_links metadata, including
+    notes. The PDF keeps only a compact linked list.
+    """
     raw_links = []
     for key in ("recipe_links", "related_recipes", "component_recipes"):
         value = recipe.get(key) or []
         if isinstance(value, list):
             raw_links.extend(value)
 
+    linked_ingredient_ids = ingredient_recipe_ids(recipe)
+    seen: set[str] = set()
     links: list[str] = []
     for entry in raw_links:
         if isinstance(entry, str):
             rid = entry
             label = entry.replace("-", " ").title()
-            relation = ""
         elif isinstance(entry, dict):
             rid = entry.get("id") or entry.get("recipe_id") or entry.get("target")
             if not rid:
                 continue
             label = link_label(entry) or str(rid).replace("-", " ").title()
-            relation = localized(entry.get("relation") or entry.get("type"))
         else:
             continue
-        if relation:
-            links.append(rf"\recipelinkitem{{{tex_escape(str(rid))}}}{{{tex_escape(label)}}}{{{tex_escape(relation)}}}")
-        else:
-            links.append(rf"\recipelinkitem{{{tex_escape(str(rid))}}}{{{tex_escape(label)}}}{{}}")
+
+        rid_s = str(rid)
+        if rid_s in linked_ingredient_ids or rid_s in seen:
+            continue
+        seen.add(rid_s)
+        links.append(rf"\recipelink{{{tex_escape(rid_s)}}}{{{tex_escape(label)}}}")
 
     if not links:
         return []
-    return [r"\begin{recipecrossrefs}", *["  " + x for x in links], r"\end{recipecrossrefs}"]
+    return [rf"\recipeseealso{{{' · '.join(links)}}}"]
+
+
+
+
+SIDE_BY_SIDE_INGREDIENT_LAYOUTS = {
+    "side_by_side_with_ingredients",
+    "ingredients_side_by_side",
+    "ingredients_left_photo_right",
+}
+
+
+def ingredients_side_photo(recipe: dict[str, Any]) -> dict[str, Any] | None:
+    """Return the first photo requested next to the ingredient list."""
+    for p in recipe.get("photos") or []:
+        if not isinstance(p, dict):
+            continue
+        layout = str(p.get("layout") or "").strip().lower().replace("-", "_")
+        if layout in SIDE_BY_SIDE_INGREDIENT_LAYOUTS and p.get("path"):
+            return p
+    return None
+
+
+def emit_ingredients_with_photo(recipe: dict[str, Any], photo: dict[str, Any]) -> list[str]:
+    """Emit ingredients on the left and a smaller photo on the right."""
+    ingredient_lines = emit_ingredients(recipe)
+    if not ingredient_lines:
+        return []
+
+    path = tex_escape(photo.get("path", ""))
+    caption = tex_escape(localized(photo.get("caption")))
+    alt = tex_escape(localized(photo.get("alt")))
+
+    lines: list[str] = [rf"\begin{{ingredientswithphoto}}{{{path}}}{{{caption}}}{{{alt}}}"]
+    lines.extend(ingredient_lines)
+    lines.append(r"\end{ingredientswithphoto}")
+    return lines
 
 
 def emit_recipe(recipe: dict[str, Any]) -> str:
@@ -462,29 +734,41 @@ def emit_recipe(recipe: dict[str, Any]) -> str:
     lines.append(rf"\recipe[{tex_escape(recipe_id)}]{{{title}}}")
     lines.append(rf"\index{{{title}}}")
 
-    yld = localized(recipe.get("yield"))
-    base_servings = recipe.get("base_servings")
-    metadata = []
-    if base_servings is not None:
-        metadata.append(f"Serves {format_quantity(base_servings)}")
-    if yld:
-        metadata.append(yld)
-    if metadata:
-        lines.append(rf"\recipemetadata{{{' · '.join(tex_escape(m) for m in metadata)}}}")
+    # One compact practical metadata line: yield/servings, time, seasonality,
+    # and dietary warnings/caveats. Dietary "free" statuses are intentionally
+    # omitted from the PDF to keep true warnings more visible.
+    lines.extend(emit_compact_metadata(recipe))
 
-    lines.extend(emit_time(recipe))
-    lines.extend(emit_badges(recipe))
+    # The intro should orient the reader after the quick practical metadata
+    # (yield, time, badges), but before storage and ingredients.
+    intro = localized(recipe.get("intro"))
+    if intro:
+        lines.append(rf"\recipeintro{{{tex_escape_with_links(intro)}}}")
 
+    # Keep the personal story near the top, but after the concise intro.
     story = localized(recipe.get("story"))
     if story:
         lines.append(rf"\recipestory{{{tex_escape_with_links(story)}}}")
 
-    lines.extend(emit_recipe_links(recipe))
+    side_photo = ingredients_side_photo(recipe)
 
-    # Place hero photos after title/story but before ingredients.
+    # Place ordinary hero photos after title/story but before ingredients. Photos
+    # marked layout: side_by_side_with_ingredients are intentionally skipped here
+    # and emitted with the ingredient list below.
     lines.extend(emit_photos(recipe))
 
-    lines.extend(emit_ingredients(recipe))
+    # Storage is practical recipe metadata, not an afterthought note. Emit it once
+    # near the top of the recipe, before the ingredient list. This expects
+    # cookbook.sty to define \recipestorage{...}.
+    storage = localized(recipe.get("storage"))
+    if storage:
+        lines.append(rf"\recipestorage{{{tex_escape_with_links(storage)}}}")
+
+    if side_photo:
+        lines.extend(emit_ingredients_with_photo(recipe, side_photo))
+    else:
+        lines.extend(emit_ingredients(recipe))
+
     lines.extend(emit_steps(recipe))
 
     chef_note = localized(recipe.get("chef_note"))
@@ -496,6 +780,7 @@ def emit_recipe(recipe: dict[str, Any]) -> str:
         lines.append(rf"\recipenote{{{tex_escape_with_links(notes)}}}")
 
     lines.extend(emit_wine_pairings(recipe))
+    lines.extend(emit_recipe_links(recipe))
     lines.append("")
     return "\n\n".join(lines)
 
@@ -570,11 +855,11 @@ def main() -> int:
         grouped[cid].append(recipe)
 
     for cid in grouped:
-        grouped[cid].sort(key=lambda r: (r.get("chapter_order", 9999), localized(r.get("title")).lower()))
+        grouped[cid].sort(key=recipe_sort_key)
 
     ordered_chapters = sorted(
         [chapters[cid] for cid in grouped.keys()],
-        key=lambda ch: (ch.get("sort_order", 999), localized(ch.get("title")).lower()),
+        key=chapter_sort_key,
     )
 
     all_lines: list[str] = ["% Auto-generated by scripts/generate_latex.py", ""]

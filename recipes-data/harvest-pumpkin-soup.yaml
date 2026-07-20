@@ -1,0 +1,124 @@
+id: harvest-pumpkin-soup
+type: food
+chapter_id: soups
+chapter_order: 110
+title:
+  en: Harvest Pumpkin Soup
+  fr: Soupe de potiron d’automne
+base_servings: 8
+yield:
+  en: 8 servings
+  fr: 8 portions
+time:
+  total:
+    quantity: 45
+    unit: minutes
+  prep:
+    quantity: 15
+    unit: minutes
+  cook:
+    quantity: 30
+    unit: minutes
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+  citrus:
+    status: free
+seasonality:
+  availability: seasonal
+  best_seasons:
+  - fall
+  best_months:
+  - 9
+  - 10
+  - 11
+  peak_ingredients:
+  - pumpkin
+  notes:
+    en: Best in fall, especially around Thanksgiving, though canned pumpkin makes it possible
+      year-round.
+    fr: Bon toute l’année ; cette recette ne dépend pas fortement des produits de saison.
+ingredients:
+- section:
+    en: Soup
+    fr: Soupe
+- quantity: 2
+  unit: tbsp
+  item:
+    en: unsalted butter
+    fr: beurre non salé
+  scaling: linear
+- quantity: 1
+  unit: each
+  item:
+    en: large potato, peeled and chopped
+    fr: grosse pomme de terre, pelée et coupée
+  scaling: linear
+- quantity: 1
+  unit: each
+  item:
+    en: large onion, chopped
+    fr: gros oignon, haché
+  scaling: linear
+- quantity: 4.5
+  unit: cup
+  item:
+    en: chicken broth
+    fr: bouillon de poulet
+  scaling: linear
+- quantity: 1
+  unit: can
+  item:
+    en: pure pumpkin
+    fr: purée de potiron nature
+  scaling: linear
+- quantity: 0.25
+  unit: tsp
+  item:
+    en: ground nutmeg
+    fr: muscade moulue
+  scaling: linear
+- quantity: 1
+  unit: cup
+  item:
+    en: heavy cream
+    fr: crème épaisse
+  scaling: linear
+- quantity: null
+  unit: to_taste
+  item:
+    en: salt and freshly ground pepper
+    fr: sel et poivre fraîchement moulu
+  scaling: to_taste
+steps:
+- en: Melt the butter in a large pot over medium heat. Add the potato and onion and cook,
+    stirring occasionally, until the onion is translucent, about 8 minutes.
+  fr: Melt the butter in a large pot over medium heat. Add the potato and onion and cook,
+    stirring occasionally, until the onion is translucent, about 8 minutes.
+- en: Add the chicken broth and bring to a boil. Cover, reduce the heat to low, and cook until
+    the potato is tender, 10 to 12 minutes.
+  fr: Add the chicken broth and bring to a boil. Cover, reduce the heat to low, and cook until
+    the potato is tender, 10 to 12 minutes.
+- en: Stir in the pumpkin. Purée with an immersion blender until smooth, or blend in batches
+    and return to the pot.
+  fr: Stir in the pumpkin. Purée with an immersion blender until smooth, or blend in batches
+    and return to the pot.
+- en: Stir in 1/2 teaspoon salt, 1/8 teaspoon pepper, and the nutmeg. Bring to a boil, then
+    cover, reduce the heat to low, and cook for 10 minutes.
+  fr: Stir in 1/2 teaspoon salt, 1/8 teaspoon pepper, and the nutmeg. Bring to a boil, then
+    cover, reduce the heat to low, and cook for 10 minutes.
+- en: Stir in the cream and heat through. Adjust salt and pepper and serve hot.
+  fr: Stir in the cream and heat through. Adjust salt and pepper and serve hot.
+notes:
+  en: To lighten the soup, use low-sodium chicken broth and reduce the cream.
+  fr: Pour alléger la soupe, utilisez un bouillon de poulet réduit en sodium et diminuez la
+    crème.
+photos: []

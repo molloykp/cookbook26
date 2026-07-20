@@ -1,0 +1,352 @@
+id: pulled-chicken-in-an-oven
+
+type: food
+chapter_id: chicken
+chapter_order: 20
+
+title:
+  en: Pulled Chicken in an Oven
+  fr: Poulet effiloché au four
+
+base_servings: 6
+yield:
+  en: enough pulled chicken for sandwiches
+  fr: assez de poulet effiloché pour des sandwichs
+
+time:
+  total:
+    quantity: 12
+    unit: hours
+  prep:
+    quantity: 1
+    unit: hour
+  cook:
+    quantity: 3
+    unit: hours
+  inactive:
+    quantity: 6
+    unit: hours
+
+ingredients:
+  - section:
+      en: Rub
+      fr: Mélange d'épices
+
+  - quantity: 4
+    unit: tsp
+    item:
+      en: kosher salt
+      fr: sel casher
+    scaling: linear
+
+  - quantity: 1.5
+    unit: tsp
+    item:
+      en: paprika
+      fr: paprika
+    scaling: linear
+
+  - quantity: 0.5
+    unit: tsp
+    item:
+      en: garlic powder
+      fr: ail en poudre
+    scaling: linear
+
+  - quantity: 0.5
+    unit: tsp
+    item:
+      en: onion powder
+      fr: oignon en poudre
+    scaling: linear
+
+  - quantity: 0.25
+    unit: tsp
+    item:
+      en: cayenne pepper
+      fr: piment de Cayenne
+    scaling: linear
+
+  - quantity: 1
+    unit: each
+    item:
+      en: chicken
+      fr: poulet
+    notes:
+      en: halved or butterflied if desired
+      fr: coupé en deux ou en crapaudine si souhaité
+    scaling: linear
+
+  - section:
+      en: Sauce
+      fr: Sauce
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: vegetable or canola oil
+      fr: huile végétale ou huile de canola
+    scaling: linear
+
+  - quantity: 1
+    unit: cup
+    item:
+      en: yellow onion, finely chopped
+      fr: oignon jaune, finement haché
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: garlic, minced
+      fr: ail, haché
+    scaling: linear
+
+  - quantity: 1.5
+    unit: cup
+    item:
+      en: ketchup
+      fr: ketchup
+    scaling: linear
+
+  - quantity: 1
+    unit: cup
+    item:
+      en: apple juice
+      fr: jus de pomme
+    scaling: linear
+
+  - quantity: 0.3333
+    unit: cup
+    item:
+      en: dark brown sugar
+      fr: cassonade foncée
+    scaling: linear
+
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: honey
+      fr: miel
+    scaling: linear
+
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: apple cider vinegar
+      fr: vinaigre de cidre
+    scaling: linear
+
+  - quantity: 0.25
+    unit: tsp
+    item:
+      en: molasses
+      fr: mélasse
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: Worcestershire sauce
+      fr: sauce Worcestershire
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: yellow mustard
+      fr: moutarde jaune
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: soy sauce
+      fr: sauce soja
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: hot sauce
+      fr: sauce piquante
+    notes:
+      en: or to taste
+      fr: ou au goût
+    scaling: to_taste
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: black pepper
+      fr: poivre noir
+    scaling: to_taste
+
+  - section:
+      en: To Serve
+      fr: Pour servir
+
+  - quantity: null
+    unit: as_needed
+    item:
+      en: hamburger buns
+      fr: pains à sandwich
+    scaling: fixed
+
+  - quantity: null
+    unit: as_needed
+    item:
+      en: coleslaw
+      fr: salade de chou
+    scaling: fixed
+
+steps:
+  - en: >
+      Rub the chicken: Combine all rub ingredients in a small bowl. Clean the
+      chicken halves and pat dry with paper towels. Season with the rub, lifting
+      the skin so some rub gets directly onto the breast, leg, and wing meat.
+      Return the skin to cover the meat so the chicken stays as moist as possible.
+      Refrigerate for 6 to 12 hours.
+    fr: >
+      Assaisonner le poulet : Mélangez tous les ingrédients du mélange d'épices
+      dans un petit bol. Nettoyez les morceaux de poulet et séchez-les avec du
+      papier absorbant. Assaisonnez avec le mélange, en soulevant la peau pour en
+      mettre directement sur la chair des blancs, des cuisses et des ailes.
+      Replacez la peau pour garder le poulet aussi moelleux que possible.
+      Réfrigérez pendant 6 à 12 heures.
+
+  - en: >
+      Cook the sauce: Finely chop the onion. Heat the oil in a medium pan over
+      medium-high heat. Add the onion and cook, stirring occasionally, until soft
+      and browned around the edges, about 6 to 8 minutes. Stir in the garlic and
+      cook until fragrant, about 30 seconds. Stir in the remaining sauce
+      ingredients and bring to a boil. Reduce the heat and simmer until slightly
+      thickened, 15 to 20 minutes. Remove from the heat and let cool slightly.
+    fr: >
+      Cuire la sauce : Hachez finement l'oignon. Faites chauffer l'huile dans une
+      casserole moyenne à feu moyen-vif. Ajoutez l'oignon et faites cuire, en
+      remuant de temps en temps, jusqu'à ce qu'il soit tendre et doré sur les
+      bords, environ 6 à 8 minutes. Ajoutez l'ail et faites cuire jusqu'à ce qu'il
+      soit parfumé, environ 30 secondes. Ajoutez le reste des ingrédients de la
+      sauce et portez à ébullition. Baissez le feu et laissez mijoter jusqu'à ce
+      que la sauce épaississe légèrement, 15 à 20 minutes. Retirez du feu et
+      laissez tiédir.
+
+  - en: >
+      Purée and store the sauce: Blend the sauce with an immersion blender or food
+      processor until completely smooth. Season with salt and pepper; it should
+      not need much salt because the ketchup is already salty. Transfer to a jar
+      and store in the refrigerator.
+    fr: >
+      Mixer et conserver la sauce : Mixez la sauce au mixeur plongeant ou au robot
+      jusqu'à ce qu'elle soit complètement lisse. Assaisonnez avec du sel et du
+      poivre ; elle ne devrait pas demander beaucoup de sel, car le ketchup est
+      déjà salé. Transférez dans un bocal et conservez au réfrigérateur.
+
+  - en: >
+      Cook the chicken: Heat the oven to 225°F / 110°C. Place the chicken on a
+      rack and cook until the internal temperature reaches 160°F to 170°F in the
+      thickest part of the breast. Wrap the chicken in foil and let it rest for 45
+      minutes.
+    fr: >
+      Cuire le poulet : Chauffez le four à 225°F / 110°C. Placez le poulet sur
+      une grille et faites cuire jusqu'à ce que la température interne atteigne
+      160°F à 170°F dans la partie la plus épaisse du blanc. Enveloppez le poulet
+      dans du papier aluminium et laissez reposer 45 minutes.
+
+  - en: >
+      Pull the chicken: Using two forks, shred the chicken meat.
+    fr: >
+      Effilocher le poulet : À l'aide de deux fourchettes, effilochez la viande.
+
+  - en: >
+      Serve: Mix about half the sauce into the chicken and warm it before serving.
+      Serve on a bun with coleslaw and extra sauce.
+    fr: >
+      Servir : Mélangez environ la moitié de la sauce avec le poulet et réchauffez
+      avant de servir. Servez dans un pain avec de la salade de chou et un peu de
+      sauce en plus.
+
+chef_note:
+  en: >
+    Seasoning under the skin matters. It gets flavor directly on the meat while
+    the skin helps protect the chicken during the long, low cook.
+  fr: >
+    Assaisonner sous la peau est important. Cela met les épices directement sur
+    la chair tandis que la peau aide à protéger le poulet pendant la cuisson lente.
+
+notes:
+  en: >
+    The sauce can be made ahead and refrigerated. The pulled chicken is best
+    served warm with coleslaw and extra sauce.
+  fr: >
+    La sauce peut être préparée à l'avance et réfrigérée. Le poulet effiloché est
+    meilleur servi chaud avec de la salade de chou et un supplément de sauce.
+
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: unknown
+    adaptation:
+      en: >
+        Use gluten-free Worcestershire sauce, soy sauce or tamari, mustard,
+        ketchup, hot sauce, and buns if needed.
+      fr: >
+        Utilisez une sauce Worcestershire, une sauce soja ou du tamari, de la
+        moutarde, du ketchup, de la sauce piquante et des pains sans gluten si
+        nécessaire.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: contains
+    adaptation:
+      en: >
+        Replace the soy sauce with a soy-free alternative if needed.
+      fr: >
+        Remplacez la sauce soja par une alternative sans soja si nécessaire.
+  citrus:
+    status: free
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      Good year-round, especially for casual meals, cookouts, and sandwiches.
+    fr: >
+      Bon toute l'année, surtout pour les repas décontractés, les grillades et les
+      sandwichs.
+
+wine_pairings:
+  - wine:
+      en: Zinfandel
+      fr: Zinfandel
+    style: red
+    body: medium
+    region: California
+    notes:
+      en: >
+        Ripe fruit and spice work well with sweet, smoky barbecue sauce.
+      fr: >
+        Le fruit mûr et les notes épicées accompagnent bien une sauce barbecue
+        douce et fumée.
+
+  - wine:
+      en: Dry rosé
+      fr: Rosé sec
+    style: rose
+    body: light
+    region: Provence or similar dry rosé regions
+    notes:
+      en: >
+        A dry rosé keeps the sandwich from feeling too heavy and handles slaw
+        nicely.
+      fr: >
+        Un rosé sec allège le sandwich et accompagne bien la salade de chou.
+
+photos: []

@@ -1,0 +1,99 @@
+id: honey-garlic-shrimp
+type: food
+chapter_id: seafood
+chapter_order: 150
+title:
+  en: Honey Garlic Shrimp
+  fr: Crevettes miel et ail
+base_servings: 4
+times:
+  prep:
+    en: 15 minutes
+    fr: ''
+  cook:
+    en: 5 minutes
+    fr: ''
+  total:
+    en: 3 hours for frozen shrimp; up to 12 hours
+    fr: ''
+story:
+  en: A quick and easy fix. Serve with rice and maybe asparagus or broccoli, depending on the
+    season.
+  fr: ''
+ingredients:
+- section:
+    en: Shrimp and Marinade
+    fr: Crevettes et marinade
+- quantity: 0.5
+  unit: cup
+  item:
+    en: honey
+    fr: miel
+  scaling: linear
+- quantity: 0.333
+  unit: cup
+  item:
+    en: soy sauce
+    fr: sauce soja
+  scaling: linear
+- quantity: 1
+  unit: tbsp
+  item:
+    en: garlic, minced
+    fr: ail haché
+  scaling: linear
+- quantity: 2
+  unit: tsp
+  item:
+    en: ginger, minced
+    fr: gingembre haché
+  scaling: linear
+- quantity: 500
+  unit: g
+  item:
+    en: peeled shrimp
+    fr: crevettes décortiquées
+  scaling: linear
+- quantity: null
+  unit: to_taste
+  item:
+    en: green onion, for garnish
+    fr: oignon vert, pour garnir
+  scaling: to_taste
+steps:
+- en: 'Marinade: if frozen, thaw the shrimp for 1 hour on the counter; they may still be partially
+    frozen. Whisk the honey, soy sauce, garlic, and ginger in a medium bowl. Put the shrimp in
+    a plastic bag, pour in half the sauce, roll tightly, and refrigerate for at least 30 minutes
+    and up to 12 hours. Reserve the remaining sauce in the refrigerator.'
+  fr: ''
+- en: 'Cook shrimp: heat olive oil in a pan over medium-high heat. Add the shrimp to the pan and
+    discard the marinade. Cook for 1 minute, then flip. Add the reserved sauce and cook for another
+    2 to 3 minutes. Garnish with green onion.'
+  fr: ''
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: contains
+    adaptation:
+      en: Use gluten-free tamari instead of soy sauce.
+      fr: ''
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: contains
+  citrus:
+    status: free
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+equipment: []
+photos: []
+needs_review:
+- The source has a second sauce table and directions that mention ketchup, Worcestershire, red
+  wine, and sugar, but those ingredients are not listed in the table. I omitted that orphaned
+  sauce from the main recipe pending review.

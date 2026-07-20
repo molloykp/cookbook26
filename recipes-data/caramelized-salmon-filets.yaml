@@ -1,0 +1,94 @@
+id: caramelized-salmon-filets
+type: food
+chapter_id: seafood
+chapter_order: 110
+title:
+  en: Caramelized Salmon Fillets
+  fr: Filets de saumon caramélisés
+yield:
+  en: 4 to 6 salmon fillets
+  fr: ''
+times:
+  need_to_start:
+    en: 30 minutes
+    fr: ''
+  prep:
+    en: 5 minutes
+    fr: ''
+  cook:
+    en: 15 minutes
+    fr: ''
+story:
+  en: This is an adaptation of a few recipes found on the Internet. It is elegant and very simple
+    to make.
+  fr: ''
+ingredients:
+- quantity: 4 to 6
+  unit: each
+  item:
+    en: thick salmon fillets with skin
+    fr: filets épais de saumon avec peau
+  scaling: linear
+- quantity: 2.5
+  unit: tbsp
+  item:
+    en: coarse sea salt, lightly processed
+    fr: gros sel de mer légèrement mixé
+  scaling: linear
+- quantity: 0.5
+  unit: cup
+  item:
+    en: sugar
+    fr: sucre
+  scaling: linear
+- quantity: null
+  unit: to_taste
+  item:
+    en: black pepper
+    fr: poivre noir
+  scaling: to_taste
+- quantity: null
+  unit: to_taste
+  item:
+    en: olive oil
+    fr: huile d’olive
+  scaling: to_taste
+steps:
+- en: 'Make the mix: combine the sugar, salt, and black pepper, then spread it in a very shallow
+    plate.'
+  fr: ''
+- en: 'Season the salmon: press each fillet into the mixture so the surface is coated. Make sure
+    a little mixture gets on the sides as well.'
+  fr: ''
+- en: 'Cook in pan: start heating the oven to broil, up to 500°F / 260°C. Heat a skillet over
+    medium heat with a little olive oil. Add the salmon skin side down and sauté about 5 minutes,
+    depending on thickness. The fish should be cooked at most halfway through.'
+  fr: ''
+- en: 'Back and sides: carefully flip each fillet so the skin side is up. Cook for 1 to 2 minutes.
+    If thick enough, cook each side for 1 to 2 minutes.'
+  fr: ''
+- en: 'Crusting: sprinkle 1 to 2 teaspoons of the sugar-salt mixture over the top of each fillet.
+    Transfer the skillet to the oven and broil for 5 to 6 minutes. The sugar in the pan may look
+    burnt; that is fine as long as the salmon is not burning. Let cool for about 1 minute and
+    serve.'
+  fr: ''
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: free
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+equipment: []
+photos: []

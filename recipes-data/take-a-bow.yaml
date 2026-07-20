@@ -2,7 +2,6 @@ id: take-a-bow
 
 type: drink
 chapter_id: drinks
-chapter_order: 10
 
 title:
   en: Take a Bow
@@ -40,22 +39,21 @@ dietary:
     status: contains
 
 seasonality:
-  best_seasons:
-    - spring
-    - summer
-  best_months: [5, 6, 7, 8, 9]
+  availability: year-round
+  best_months: [4,5,6]
   notes:
     en: >
-      Best served very cold, especially in warm weather.
+      The drink can be made year-around,
+      but is best when Strawberries are in season.
     fr: >
-      Meilleur servi très frais, surtout par temps chaud.
-
+      La boisson peut être préparée toute l’année,
+      mais elle est meilleure lorsque les fraises sont de saison.
 ingredients:
   - section:
       en: Cocktail
       fr: Cocktail
 
-  - quantity: 3
+  - quantity: 2.0
     unit: oz
     item:
       en: Port wine
@@ -69,68 +67,57 @@ ingredients:
       fr: jus de citron
     scaling: linear
 
-  - quantity: 0.5
+  - quantity: 0.25
     unit: oz
     item:
       en: strawberry shrub
       fr: vinaigre de fraise
     scaling: linear
+    recipe_id: strawberry-shrub
 
-  - quantity: 1
-    unit: each
+  - quantity: 0.25
+    unit: oz
     item:
-      en: orange slice, for garnish
-      fr: tranche d’orange, pour garnir
+      en: Cardamaro
+      fr: Cardamaro
     scaling: linear
 
 steps:
   - en: >
-      Fill a large wine glass with ice.
+      In a shaker add ice and the ingredients.  Lightly shake to combine
+      and chill the ingredients.
     fr: >
-      Remplissez un grand verre à vin de glaçons.
-
+      Dans un shaker, ajoutez de la glace et les ingrédients. Secouez légèrement
+      pour combiner et refroidir les ingrédients.
   - en: >
-      Add the Prosecco, Aperol, and sparkling water.
+      In a martini glass add ice and strain the cocktail into the glass.
     fr: >
-      Ajoutez le Prosecco, l’Aperol et l’eau gazeuse.
-
+      Dans un verre à martini, ajoutez de la glace et filtrez le cocktail dans le
+      verre.
   - en: >
-      Stir gently, garnish with the orange slice, and serve immediately.
+      Optionally garnish with a lemon peel and serve.
     fr: >
-      Mélangez délicatement, garnissez avec la tranche d’orange et servez aussitôt.
-
+      Garnir éventuellement d’un zeste de citron et servir.
 story:
   en: >
-    Add a short story here about where this drink came from, when you first made
-    it, or why it belongs in the cookbook.
+    Ethan Herman introduced me to this drink at Local Chop in
+    Harrisonburg, Virginia. I wanted an after dinner drink that
+    was refreshing and sweet. The combination of Port wine, lemon juice, strawberry shrub
+    creates that perfectly balanced sweet and tart flavor. 
+    The Cardamaro adds a subtle herbal note that makes this 
+    drink even more interesting.
   fr: >
-    Ajoutez ici une courte histoire sur l’origine de cette boisson, la première
-    fois que vous l’avez préparée ou pourquoi elle mérite sa place dans le livre.
+    Ethan Herman m’a présenté cette boisson au Local Chop à Harrisonburg, en Virginie.
+    Je voulais un digestif rafraîchissant et sucré. La combinaison de vin de Porto,
+    de jus de citron et de vinaigre de fraise crée cette saveur parfaitement équilibrée
+    entre le sucré et l’acidulé. Le Cardamaro ajoute une note herbacée subtile qui rend
+    cette boisson encore plus intéressante.
 
-chef_note:
-  en: >
-    Add the sparkling ingredients gently so the drink stays lively. The glass,
-    wine, and water should all be cold before mixing.
-  fr: >
-    Ajoutez les ingrédients pétillants délicatement afin que la boisson reste
-    vive. Le verre, le vin et l’eau doivent être bien froids avant le mélange.
-
-notes:
-  en: >
-    Adjust the ratio to taste. For a lighter drink, increase the sparkling water;
-    for a stronger, more bitter drink, increase the Aperol slightly.
-  fr: >
-    Ajustez les proportions selon votre goût. Pour une boisson plus légère,
-    augmentez l’eau gazeuse ; pour une boisson plus amère et plus soutenue,
-    augmentez légèrement l’Aperol.
-
-# photos:
-#   - role: hero
-#     layout: full
-#     path: images/drinks/aperol-spritz.jpg
-#     caption:
-#       en: Aperol Spritz served over ice with orange.
-#       fr: Spritz à l’Aperol servi sur glace avec de l’orange.
-#     alt:
-#       en: A bright orange Aperol Spritz in a wine glass with ice and an orange slice.
-#       fr: Un Spritz à l’Aperol orange vif dans un verre à vin avec des glaçons et une tranche d’orange.
+recipe_links:
+  - id: strawberry-shrub
+    title:
+      en: Strawberry Shrub
+      fr: Shrub de fraise
+    note:
+      en: Used as the strawberry-acid component in this cocktail.
+      fr: Utilisé comme composant fraise-acidité dans ce cocktail.

@@ -1,0 +1,195 @@
+id: pork-brine-formula
+
+type: component
+chapter_id: pork
+chapter_order: 10
+
+title:
+  en: Pork Brine Formula
+  fr: Formule de saumure pour le porc
+
+base_servings: 4
+yield:
+  en: enough brine for about 3 to 4 pork chops when X = 4
+  fr: assez de saumure pour environ 3 à 4 côtes de porc quand X = 4
+
+time:
+  total:
+    quantity: 6
+    unit: hour
+  prep:
+    quantity: 10
+    unit: minute
+  inactive:
+    quantity: 4-6
+    unit: hour
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      Useful year-round whenever lean pork needs help staying juicy.
+    fr: >
+      Utile toute l’année quand une pièce de porc maigre doit rester juteuse.
+
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: unknown
+    adaptation:
+      en: >
+        If using soy sauce as the optional ingredient, choose gluten-free tamari
+        if needed.
+      fr: >
+        Si vous utilisez de la sauce soja comme ingrédient optionnel, choisissez
+        du tamari sans gluten si nécessaire.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: adaptable
+    adaptation:
+      en: >
+        Omit soy sauce or replace it with another optional flavoring.
+      fr: >
+        Omettez la sauce soja ou remplacez-la par un autre aromate optionnel.
+  citrus:
+    status: adaptable
+    adaptation:
+      en: >
+        Use vinegar or another acid instead of lemon juice if avoiding citrus.
+      fr: >
+        Utilisez du vinaigre ou un autre acide à la place du jus de citron si
+        vous évitez les agrumes.
+
+story:
+  en: >
+    This brining formula was provided by Dan Veltri and became a reliable way
+    to improve pork chops and other lean cuts before quick cooking.
+  fr: >
+    Cette formule de saumure vient de Dan Veltri et est devenue une méthode
+    fiable pour améliorer les côtes de porc et autres pièces maigres avant une
+    cuisson rapide.
+
+ingredients:
+  - section:
+      en: Formula
+      fr: Formule
+
+  - quantity: X
+    unit: cup
+    item:
+      en: water
+      fr: eau
+    scaling: linear
+
+  - quantity: X
+    unit: tbsp
+    item:
+      en: kosher salt
+      fr: sel kasher
+    scaling: linear
+
+  - quantity: X
+    unit: tbsp
+    item:
+      en: olive oil
+      fr: huile d’olive
+    scaling: linear
+
+  - quantity: X
+    unit: tsp
+    item:
+      en: acid, such as vinegar, lemon juice, or pineapple juice
+      fr: acide, comme vinaigre, jus de citron ou jus d’ananas
+    scaling: linear
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: optional flavoring, such as soy sauce
+      fr: aromate optionnel, comme sauce soja
+    scaling: to_taste
+
+steps:
+  - en: >
+      Combine water, salt, olive oil, acid, and the optional flavoring. For
+      three to four pork chops, use X = 4: 4 cups water, 4 tablespoons salt,
+      4 tablespoons olive oil, and 4 teaspoons acid.
+    fr: >
+      Mélangez l’eau, le sel, l’huile d’olive, l’acide et l’aromate optionnel.
+      Pour trois à quatre côtes de porc, utilisez X = 4 : 4 tasses d’eau,
+      4 cuillères à soupe de sel, 4 cuillères à soupe d’huile d’olive et
+      4 cuillères à café d’acide.
+
+  - en: >
+      Submerge the pork in the brine and refrigerate for 4 to 6 hours.
+    fr: >
+      Immergez le porc dans la saumure et réfrigérez pendant 4 à 6 heures.
+
+  - en: >
+      Remove the pork from the brine about 30 minutes before cooking. Stack the
+      pieces with paper towels between them for about 5 minutes, turning once
+      or twice with fresh towels.
+    fr: >
+      Sortez le porc de la saumure environ 30 minutes avant la cuisson. Empilez
+      les morceaux avec du papier absorbant entre eux pendant environ 5 minutes,
+      en les retournant une ou deux fois avec du papier propre.
+
+  - en: >
+      Lay the pork pieces side by side on a plate and let them dry for another
+      10 minutes, flipping every 5 minutes and drying the plate underneath.
+    fr: >
+      Disposez les morceaux côte à côte sur une assiette et laissez-les sécher
+      encore 10 minutes, en les retournant toutes les 5 minutes et en essuyant
+      l’assiette.
+
+  - en: >
+      Season with coarse salt and let the pork continue to warm for about
+      10 minutes before browning.
+    fr: >
+      Assaisonnez avec du gros sel et laissez le porc continuer à tempérer
+      environ 10 minutes avant de le faire dorer.
+
+chef_note:
+  en: >
+    Brining helps lean pork stay juicy, but it can make browning harder. Drying
+    the surface carefully after brining is what lets the meat brown well.
+  fr: >
+    La saumure aide le porc maigre à rester juteux, mais elle peut compliquer
+    le brunissement. Bien sécher la surface après la saumure permet à la viande
+    de dorer correctement.
+
+photos:
+  - role: process
+    layout: three_up
+    path: images/recipes/3chopsAndBrine.jpg
+    caption:
+      en: Pork chops before brining.
+      fr: Côtes de porc avant la saumure.
+    alt:
+      en: Pork chops ready to be placed in brine.
+      fr: Côtes de porc prêtes à être mises en saumure.
+  - role: process
+    layout: three_up
+    path: images/recipes/3chopsInBrine.jpg
+    caption:
+      en: Pork chops submerged in brine.
+      fr: Côtes de porc immergées dans la saumure.
+    alt:
+      en: Pork chops submerged in a brining liquid.
+      fr: Côtes de porc immergées dans une saumure.
+  - role: process
+    layout: three_up
+    path: images/recipes/3chopsDrying.jpg
+    caption:
+      en: Pork chops drying after brining.
+      fr: Côtes de porc en train de sécher après la saumure.
+    alt:
+      en: Pork chops drying on paper towels after brining.
+      fr: Côtes de porc séchant sur du papier absorbant après la saumure.

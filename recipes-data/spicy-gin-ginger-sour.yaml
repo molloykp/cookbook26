@@ -1,0 +1,148 @@
+id: spicy-gin-ginger-sour
+type: drink
+chapter_id: drinks
+
+title:
+  en: Spicy Gin-Ginger Sour
+  fr: Gin sour épicé au gingembre
+
+base_servings: 1
+
+story:
+  en: >
+    Marika Robertson ordered this drink at a speakeasy in Leesburg, VA.  I 
+    had never had a drink with egg whites in it and was a little nervous about it.
+    It was amazing, and the ginger juice gives it a nice spicy kick, which
+    extends into the foam.
+  fr: >
+    Marika Robertson a commandé ce cocktail dans un speakeasy à Leesburg, en Virginie.
+    Je n’avais jamais bu de cocktail avec du blanc d’œuf et j’étais un peu nerveux à
+    ce sujet. C’était incroyable, et le jus de gingembre lui donne un agréable piquant
+    qui se prolonge dans la mousse.
+yield:
+  en: 1 cocktail
+  fr: 1 cocktail
+
+time:
+  total:
+    quantity: 10
+    unit: minutes
+  prep:
+    quantity: 10
+    unit: minutes
+  cook:
+    quantity: 0
+    unit: minutes
+
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: contains
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      Good year-round; this cocktail uses ingredients that are generally
+      available throughout the year.
+    fr: >
+      Bon toute l’année ; ce cocktail utilise des ingrédients généralement
+      disponibles toute l’année.
+
+ingredients:
+  - quantity: 2
+    unit: oz
+    item:
+      en: gin
+      fr: gin
+    scaling: linear
+
+  - quantity: 0.75
+    unit: oz
+    item:
+      en: fresh lemon juice
+      fr: jus de citron frais
+    scaling: linear
+
+  - quantity: 0.5
+    unit: oz
+    item:
+      en: fresh raw ginger juice
+      fr: jus de gingembre frais cru
+    scaling: linear
+
+  - quantity: 0.5
+    unit: oz
+    item:
+      en: simple syrup
+      fr: sirop simple
+    scaling: linear
+
+  - quantity: 1
+    unit: each
+    item:
+      en: egg white
+      fr: blanc d’œuf
+    scaling: linear
+
+  - quantity: 1
+    unit: each
+    item:
+      en: large ice cube, for serving
+      fr: gros glaçon, pour le service
+    scaling: linear
+
+steps:
+  - en: >
+      Add the gin, lemon juice, raw ginger juice, simple syrup, and egg white to
+      a shaker without ice. Dry shake for 10 to 15 seconds to build the foam.
+    fr: >
+      Versez le gin, le jus de citron, le jus de gingembre cru, le sirop simple
+      et le blanc d’œuf dans un shaker sans glace. Secouez à sec pendant 10 à
+      15 secondes pour former la mousse.
+
+  - en: >
+      Add ice and shake hard again until well chilled.
+    fr: >
+      Ajoutez de la glace et secouez de nouveau vigoureusement jusqu’à ce que le
+      cocktail soit bien froid.
+
+  - en: >
+      Strain over one large cube into a rocks glass and serve immediately.
+    fr: >
+      Filtrez dans un verre old fashioned sur un gros glaçon et servez aussitôt.
+
+chef_note:
+  en: >
+    The key is raw ginger juice. Ginger syrup tastes rounder
+    and sweeter, but it will not give the same sharp spicy bite. To make ginger
+    juice, grate fresh ginger and squeeze it through cheesecloth or a fine
+    strainer.
+  fr: >
+    L’élément essentiel est le jus de gingembre cru. Un sirop de gingembre ou du
+    gingembre chauffé donnera une saveur plus ronde et plus sucrée, mais pas le
+    même piquant vif. Pour préparer le jus de gingembre, râpez du gingembre frais
+    puis pressez-le dans une étamine ou une passoire fine.
+
+recipe_links:
+  - id: simple-syrup
+    title:
+      en: Simple Syrup
+      fr: Sirop simple
+    note:
+      en: Used to sweeten and balance the sour.
+      fr: Utilisé pour sucrer et équilibrer le sour.
+
+photos: []

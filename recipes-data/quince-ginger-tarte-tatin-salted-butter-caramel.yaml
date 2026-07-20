@@ -1,0 +1,283 @@
+id: quince-ginger-tarte-tatin-salted-butter-caramel
+
+type: food
+chapter_id: desserts
+chapter_order: 50
+
+title:
+  en: Quince and Ginger Tarte Tatin with Salted Butter Caramel
+  fr: Tarte Tatin aux coings et gingembre, caramel au beurre demi-sel
+
+base_servings: 4
+
+time:
+  total:
+    quantity: 75
+    unit: minute
+  prep:
+    quantity: 30
+    unit: minute
+  cook:
+    quantity: 45
+    unit: minute
+
+seasonality:
+  availability: seasonal
+  best_seasons:
+    - fall
+    - winter
+  best_months: [10, 11, 12]
+  peak_ingredients:
+    - quince
+  notes:
+    en: >
+      Best in fall and early winter, when quinces are available.
+    fr: >
+      Meilleure en automne et au début de l’hiver, lorsque les coings sont disponibles.
+
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: contains
+    adaptation:
+      en: >
+        Use gluten-free puff pastry if available.
+      fr: >
+        Utilisez une pâte feuilletée sans gluten si vous en trouvez.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+    adaptation:
+      en: >
+        Check the puff pastry label if avoiding soy-based additives.
+      fr: >
+        Vérifiez l’étiquette de la pâte feuilletée si vous évitez les additifs
+        à base de soja.
+  citrus:
+    status: free
+
+credits:
+  public:
+    - type: inspired_by
+      name: L’atelier des Chefs
+      work: Tarte Tatin aux coings et gingembre, caramel au beurre demi-sel
+      note:
+        en: >
+          Inspired by the French source recipe. The instructions have been rewritten
+          and adapted to this cookbook format.
+        fr: >
+          Inspiré de la recette source en français. Les instructions ont été réécrites
+          et adaptées au format de ce livre.
+
+story:
+  en: >
+    A fall tarte Tatin made with caramelized quince, fresh ginger, puff pastry,
+    and a salted-butter caramel sauce.
+  fr: >
+    Une tarte Tatin d’automne aux coings caramélisés, gingembre frais, pâte
+    feuilletée et sauce caramel au beurre demi-sel.
+
+ingredients:
+  - section:
+      en: Tarts
+      fr: Tartes
+
+  - quantity: 2.5
+    unit: each
+    item:
+      en: quinces
+      fr: coings
+    scaling: linear
+
+  - quantity: 40
+    unit: g
+    item:
+      en: fresh ginger
+      fr: gingembre frais
+    scaling: linear
+
+  - quantity: 100
+    unit: g
+    item:
+      en: granulated sugar, for caramelizing the quinces
+      fr: sucre en poudre, pour caraméliser les coings
+    scaling: linear
+
+  - quantity: 50
+    unit: g
+    item:
+      en: granulated sugar, for poaching the quinces
+      fr: sucre en poudre, pour pocher les coings
+    scaling: linear
+
+  - quantity: 20
+    unit: g
+    item:
+      en: unsalted butter
+      fr: beurre doux
+    scaling: linear
+
+  - quantity: 0.5
+    unit: sheet
+    item:
+      en: puff pastry
+      fr: pâte feuilletée
+    scaling: linear
+
+  - section:
+      en: Salted Butter Caramel Sauce
+      fr: Sauce caramel au beurre demi-sel
+
+  - quantity: 53.5
+    unit: g
+    item:
+      en: granulated sugar
+      fr: sucre en poudre
+    scaling: linear
+
+  - quantity: 13.5
+    unit: g
+    item:
+      en: salted butter
+      fr: beurre demi-sel
+    scaling: linear
+
+  - quantity: 10
+    unit: cl
+    item:
+      en: heavy cream
+      fr: crème liquide entière
+    scaling: linear
+
+steps:
+  - en: >
+      Preheat the oven to 210°C / 410°F.
+    fr: >
+      Préchauffez le four à 210°C.
+
+  - en: >
+      Prepare the ginger and quinces: Peel the ginger. Peel the quinces, cut
+      them in half, and remove the cores. Put the quinces in a saucepan with
+      the peels, which helps preserve their color. Cover with cold water and add
+      50 g sugar and the ginger cut into cubes. Bring to a boil, lower the heat,
+      and simmer gently for 10 minutes.
+    fr: >
+      Préparer le gingembre et les coings : épluchez le gingembre. Épluchez les
+      coings, coupez-les en deux et retirez les pépins. Mettez les coings dans
+      une casserole avec les épluchures, ce qui aide à préserver leur couleur.
+      Couvrez d’eau froide, ajoutez 50 g de sucre et le gingembre coupé en cubes.
+      Portez à ébullition, baissez le feu et faites cuire à petits bouillons
+      pendant 10 minutes.
+
+  - en: >
+      Drain the quinces, then cut them into slices about 0.5 cm thick.
+    fr: >
+      Égouttez les coings, puis coupez-les en tranches d’environ 0,5 cm.
+
+  - en: >
+      Caramelize the quinces: Put 100 g sugar in a stainless-steel skillet and
+      heat over high heat. Let it melt and turn into caramel, then stir. When
+      the caramel is brown and smooth, remove from the heat, add the unsalted
+      butter, and mix well. Return the pan to the heat, add the quince slices,
+      let the caramel come back to temperature, and stir gently with a wooden
+      spoon. Reserve.
+    fr: >
+      Caraméliser les coings : mettez 100 g de sucre dans une poêle en inox et
+      chauffez à feu vif. Laissez fondre et caraméliser, puis mélangez. Lorsque
+      le caramel est brun et homogène, retirez du feu, ajoutez le beurre doux
+      et mélangez bien. Remettez la poêle sur le feu, ajoutez les tranches de
+      coing, laissez le caramel reprendre sa température et mélangez délicatement
+      avec une cuillère en bois. Réservez.
+
+  - en: >
+      Cut the puff pastry: Using a cutter, cut rounds of puff pastry slightly
+      larger than the tart molds.
+    fr: >
+      Découper la pâte : à l’aide d’un emporte-pièce, découpez des ronds de pâte
+      feuilletée légèrement plus grands que les moules à tarte.
+
+  - en: >
+      Assemble and bake: Arrange the quinces neatly in the bottom of the molds
+      and spoon a generous amount of caramel over them. Cover with puff pastry,
+      tucking the edges inside the molds. Bake for about 20 to 25 minutes.
+    fr: >
+      Monter et cuire : disposez harmonieusement les coings au fond des moules
+      et arrosez-les d’une belle cuillerée de caramel. Recouvrez de pâte
+      feuilletée en rentrant bien les bords à l’intérieur des moules. Enfournez
+      environ 20 à 25 minutes.
+
+  - en: >
+      Cut the remaining ginger into very fine julienne.
+    fr: >
+      Coupez le reste de gingembre en julienne très fine.
+
+  - en: >
+      Unmold while the tarts are still warm, then scatter the ginger julienne
+      over the top.
+    fr: >
+      Lorsque les tartes sont tièdes, démoulez-les et parsemez-les de julienne
+      de gingembre.
+
+  - en: >
+      Make the salted-butter caramel sauce: In a hot heavy-bottomed pan, sprinkle
+      in the sugar and let it caramelize without stirring. Tilt the pan to help
+      the sugar melt evenly, and cook until it reaches a warm amber color. Over
+      low heat, incorporate the salted butter. Once melted, add the cream and
+      stir into a smooth sauce.
+    fr: >
+      Préparer la sauce caramel au beurre demi-sel : dans une poêle ou casserole
+      à fond épais chaude, saupoudrez le sucre et laissez-le caraméliser sans
+      mélanger. Inclinez le récipient pour faire fondre le sucre uniformément et
+      laissez colorer jusqu’à obtenir une belle teinte rousse. À feu doux,
+      incorporez le beurre demi-sel. Lorsqu’il est fondu, ajoutez la crème
+      liquide et mélangez jusqu’à obtenir une sauce lisse.
+
+chef_note:
+  en: >
+    Unmold the tarts while still warm onto a rack set over a plate. This helps
+    keep the puff pastry from becoming soggy.
+  fr: >
+    Démoulez les tartes encore chaudes sur une grille posée sur une assiette :
+    cela évite que la pâte ne détrempe.
+
+notes:
+  en: >
+    The caramel sauce can be flavored with spices or aromatics such as vanilla,
+    chocolate, or red fruits.
+  fr: >
+    La sauce caramel peut être parfumée avec les épices ou aromates de votre
+    choix, comme la vanille, le chocolat ou les fruits rouges.
+
+wine_pairings:
+  - wine:
+      en: Sauternes
+      fr: Sauternes
+    style: dessert
+    body: full
+    region: Bordeaux
+    notes:
+      en: >
+        Honeyed sweetness and acidity work well with quince, caramel, ginger,
+        and puff pastry.
+      fr: >
+        Sa douceur miellée et son acidité accompagnent bien le coing, le caramel,
+        le gingembre et la pâte feuilletée.
+
+  - wine:
+      en: Coteaux du Layon
+      fr: Coteaux du Layon
+    style: dessert
+    body: medium
+    region: Loire Valley
+    notes:
+      en: >
+        Chenin Blanc dessert wine pairs naturally with quince and caramel.
+      fr: >
+        Un vin moelleux de Chenin blanc accompagne naturellement le coing et le
+        caramel.
+
+photos: []

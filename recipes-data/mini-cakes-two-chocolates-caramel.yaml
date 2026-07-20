@@ -1,0 +1,215 @@
+id: mini-cakes-two-chocolates-caramel
+
+type: food
+chapter_id: desserts
+chapter_order: 20
+
+title:
+  en: Mini Cakes of Two Chocolates with Caramel
+  fr: Mini-gâteaux aux deux chocolats et caramel
+
+base_servings: 4
+yield:
+  en: 4 small cakes
+  fr: 4 petits gâteaux
+
+time:
+  total:
+    quantity: 60
+    unit: minute
+  prep:
+    quantity: 20
+    unit: minute
+  cook:
+    quantity: 10
+    unit: minute
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      A year-round dessert that works especially well when you want something
+      small, warm, and elegant.
+    fr: >
+      Un dessert pour toute l’année, particulièrement utile quand on veut
+      quelque chose de petit, chaud et élégant.
+
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: contains
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+    adaptation:
+      en: >
+        Check the chocolate labels if cooking for someone avoiding soy lecithin.
+      fr: >
+        Vérifiez les étiquettes du chocolat si vous cuisinez pour une personne
+        qui évite la lécithine de soja.
+  citrus:
+    status: free
+
+story:
+  en: >
+    Little chocolate cakes that are quick, elegant, and easy to serve.
+  fr: >
+    De petits gâteaux au chocolat rapides, élégants et faciles à servir.
+
+ingredients:
+  - section:
+      en: Cakes
+      fr: Gâteaux
+
+  - quantity: 60
+    unit: g
+    item:
+      en: dark chocolate
+      fr: chocolat noir
+    scaling: linear
+
+  - quantity: 2
+    unit: each
+    item:
+      en: eggs
+      fr: œufs
+    scaling: linear
+
+  - quantity: 65
+    unit: g
+    item:
+      en: sugar
+      fr: sucre en poudre
+    scaling: linear
+
+  - quantity: 25
+    unit: g
+    item:
+      en: flour
+      fr: farine
+    scaling: linear
+
+  - quantity: 55
+    unit: g
+    item:
+      en: unsalted butter
+      fr: beurre doux
+    scaling: linear
+
+  - quantity: 6
+    unit: pieces
+    item:
+      en: white chocolate squares, about 20 g total
+      fr: carrés de chocolat blanc, environ 20 g au total
+    scaling: linear
+
+  - section:
+      en: Caramel Sauce
+      fr: Sauce caramel
+
+  - quantity: 15
+    unit: g
+    item:
+      en: salted butter
+      fr: beurre demi-sel
+    scaling: linear
+
+  - quantity: 200
+    unit: ml
+    item:
+      en: heavy cream
+      fr: crème liquide entière
+    scaling: linear
+
+  - quantity: 65
+    unit: g
+    item:
+      en: sugar
+      fr: sucre en poudre
+    scaling: linear
+
+steps:
+  - en: >
+      Preheat the oven to 200°C / 395°F.
+    fr: >
+      Préchauffez le four à 200°C / 395°F.
+
+  - en: >
+      Melt the chocolate and butter: Using a double boiler, melt the dark
+      chocolate with the unsalted butter.
+    fr: >
+      Faire fondre le chocolat et le beurre : au bain-marie, faites fondre
+      le chocolat noir avec le beurre doux.
+
+  - en: >
+      Whip the eggs and sugar: Using a mixer, beat the eggs with 65 g sugar
+      until very foamy and thick.
+    fr: >
+      Blanchir les œufs et le sucre : au batteur, fouettez les œufs avec
+      65 g de sucre jusqu’à obtenir un mélange très mousseux et épais.
+
+  - en: >
+      Add the chocolate mixture and flour: Gently fold in the melted chocolate
+      and butter, then mix in the sifted flour.
+    fr: >
+      Ajouter le mélange chocolat-beurre et la farine : incorporez délicatement
+      le chocolat et le beurre fondus, puis ajoutez la farine tamisée.
+
+  - en: >
+      Prepare the cake molds: Use oven-safe ramekins or steel rings. If using
+      steel rings, place them on a parchment-lined baking sheet and line the
+      inside of each ring with parchment.
+    fr: >
+      Préparer les moules : utilisez des ramequins allant au four ou des cercles
+      en métal. Si vous utilisez des cercles, posez-les sur une plaque couverte
+      de papier cuisson et chemisez l’intérieur de chaque cercle.
+
+  - en: >
+      Assemble and bake: Pour in enough chocolate batter to cover the bottom
+      of each mold. Place white chocolate in the center, then cover with the
+      remaining batter, filling no more than three-quarters full. Bake for
+      6 to 10 minutes.
+    fr: >
+      Monter et cuire : versez assez de pâte au chocolat pour couvrir le fond
+      de chaque moule. Placez le chocolat blanc au centre, puis recouvrez avec
+      le reste de pâte, sans dépasser les trois quarts du moule. Faites cuire
+      6 à 10 minutes.
+
+  - en: >
+      Make the caramel sauce: In a heavy saucepan, melt the remaining sugar
+      over medium heat without stirring. You can rotate the pan to distribute
+      the heat. When the sugar starts to color, stir gently with a wooden spoon.
+      Lower the heat, add the salted butter in small pieces, and swirl to mix.
+      Add the cream. Spoon the sauce over the cakes immediately and use any
+      remaining chocolate to decorate the plates.
+    fr: >
+      Préparer le caramel : dans une casserole à fond épais, faites fondre le
+      reste du sucre à feu moyen sans remuer. Vous pouvez incliner la casserole
+      pour répartir la chaleur. Quand le sucre commence à colorer, mélangez
+      doucement avec une cuillère en bois. Baissez le feu, ajoutez le beurre
+      demi-sel en petits morceaux et faites tourner la casserole pour mélanger.
+      Ajoutez la crème. Nappez immédiatement les gâteaux et utilisez le reste
+      de chocolat pour décorer les assiettes.
+
+  - en: >
+      Serve warm or cooled. If served cold, the caramel topping will become
+      quite firm.
+    fr: >
+      Servez tiède ou froid. Si le dessert est servi froid, le caramel sera
+      assez ferme.
+
+chef_note:
+  en: >
+    Fill the molds only three-quarters full because the cakes rise as they bake.
+  fr: >
+    Ne remplissez les moules qu’aux trois quarts, car les gâteaux gonflent à
+    la cuisson.
+
+photos: []

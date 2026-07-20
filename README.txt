@@ -1,43 +1,38 @@
-Seasonality generator update
-============================
+Side-by-side ingredient/photo layout fix
+=======================================
 
-Copy these files into your project:
+This package corrects the generator bug that emitted:
+
+  \\begin{ingredientswithphoto}{...}
+
+instead of:
+
+  \begin{ingredientswithphoto}{...}
+
+The doubled backslash made LaTeX treat the line as a line break command, causing:
+
+  LaTeX Error: There's no line here to end.
+
+Files included:
 
   scripts/generate_latex.py
-  scripts/generate_app_data.py
+  cookbook_sty_side_by_side_ingredients_snippet.tex
 
-New YAML convention:
+Install:
 
-  seasonality:
-    availability: year_round
-    best_seasons: []
-    best_months: []
-    peak_ingredients: []
-    notes:
-      en: >
-        Good year-round; this recipe does not depend strongly on seasonal produce.
-      fr: >
-        Bon toute l’année ; cette recette ne dépend pas fortement des produits de saison.
+1. Replace your scripts/generate_latex.py with the included version.
+2. Replace the earlier ingredientswithphoto snippet in latex/cookbook.sty with the corrected snippet in cookbook_sty_side_by_side_ingredients_snippet.tex.
+3. Regenerate the LaTeX files and rebuild the PDF.
 
-Supported availability values:
+YAML usage:
 
-  seasonal
-  year_round
-  holiday
-  pantry
-
-LaTeX behavior:
-- availability: year_round displays a concise "Year-round" badge.
-- availability: holiday displays "Holiday".
-- availability: pantry displays "Pantry".
-- seasonal or missing availability keeps the previous behavior: display the first best_seasons entry, e.g. Summer.
-
-App JSON behavior:
-- The full seasonality object is preserved.
-- A generated seasonality_badge field is also added when applicable, e.g. "Year-round".
-
-Rebuild:
-
-  python3 scripts/generate_latex.py
-  python3 scripts/generate_app_data.py --pretty
-  ./build.sh
+photos:
+  - role: hero
+    layout: side_by_side_with_ingredients
+    path: images/recipes/ScallopsWatercress.jpg
+    caption:
+      en: Scallops in watercress cream.
+      fr: Noix de Saint-Jacques à la crème de cresson.
+    alt:
+      en: Seared scallops served over watercress cream.
+      fr: Noix de Saint-Jacques poêlées servies sur une crème de cresson.

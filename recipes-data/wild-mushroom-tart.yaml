@@ -1,0 +1,117 @@
+id: wild-mushroom-tart
+type: food
+chapter_id: vegetarian
+chapter_order: 50
+title:
+  en: Wild Mushroom Tart
+  fr: Tarte aux champignons sauvages
+base_servings: 4
+time:
+  prep: 15 minutes
+  cook: 45 minutes
+  total: 1 hour
+  need_to_start: 1 hour
+chef_note:
+  en: Cook the mushrooms hot enough that their released water evaporates instead of soaking
+    the pastry. Keep a clean margin around the pastry edge so it can puff and brown.
+ingredients:
+- quantity: 1
+  unit: lb
+  item:
+    en: mixed mushrooms, such as cremini and shiitake
+    fr: champignons mélangés, comme cremini et shiitake
+  scaling: linear
+- quantity: 2
+  unit: each
+  item:
+    en: shallots
+    fr: échalotes
+  scaling: linear
+- quantity: 6
+  unit: oz
+  item:
+    en: Gruyère or Parmesan cheese
+    fr: Gruyère ou Parmesan
+  scaling: linear
+- quantity: null
+  unit: to_taste
+  item:
+    en: flour, for dusting
+    fr: farine, pour fariner
+  scaling: to_taste
+- quantity: 5
+  unit: sprig
+  item:
+    en: thyme
+    fr: thym
+  scaling: linear
+- quantity: 1
+  unit: sheet
+  item:
+    en: frozen puff pastry
+    fr: pâte feuilletée surgelée
+  scaling: linear
+- quantity: null
+  unit: to_taste
+  item:
+    en: olive oil
+    fr: huile d’olive
+  scaling: to_taste
+- quantity: null
+  unit: to_taste
+  item:
+    en: kosher salt
+    fr: gros sel
+  scaling: to_taste
+steps:
+- en: 'Thaw the pastry: Thaw the puff pastry according to the package directions, usually
+    about 1 hour ahead, or hold it in the refrigerator.'
+- en: 'Prepare the filling: Thinly slice the shallots and shred the cheese.'
+- en: 'Preheat: Heat the oven according to the puff pastry package directions.'
+- en: 'Sweat the shallots: Cook the shallots in a little olive oil over medium heat for about
+    3 minutes.'
+- en: 'Cook the mushrooms: Add the mushrooms and season with salt. Increase the heat so the
+    mushroom liquid evaporates. Cook 8 to 10 minutes.'
+- en: 'Assemble: Unroll the pastry onto a floured surface and roll to about 10 by 16 inches.
+    Transfer to a parchment-lined baking sheet. Add the cheese, leaving about a 2-cm border,
+    then top with the mushroom mixture and thyme.'
+- en: 'Bake: Bake until the pastry is lightly browned, following the temperature and timing
+    guidance for the pastry dough.'
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: contains
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+  citrus:
+    status: free
+seasonality:
+  availability: year_round
+  best_seasons:
+  - fall
+  best_months:
+  - 9
+  - 10
+  - 11
+  peak_ingredients:
+  - mushrooms
+wine_pairings:
+- wine:
+    en: Pinot Noir
+  style: red
+  body: light
+  region: Burgundy or other cool-climate regions
+  notes:
+    en: Earthy Pinot Noir works naturally with mushrooms and does not overwhelm the pastry.
+- wine:
+    en: Chardonnay
+  style: white
+  body: medium
+  region: Burgundy or other cool-climate regions
+  notes:
+    en: A restrained Chardonnay has enough texture for pastry and cheese.

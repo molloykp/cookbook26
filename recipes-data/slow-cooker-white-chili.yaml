@@ -1,0 +1,156 @@
+id: slow-cooker-white-chili
+type: food
+chapter_id: soups
+chapter_order: 70
+title:
+  en: Slow Cooker White Chili
+  fr: Chili blanc à la mijoteuse
+base_servings: 4
+yield:
+  en: 4 servings
+  fr: 4 portions
+time:
+  total:
+    quantity: 2.25
+    unit: hours
+  prep:
+    quantity: 15
+    unit: minutes
+  cook:
+    quantity: 2
+    unit: hours
+dietary:
+  dairy:
+    status: adaptable
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+  citrus:
+    status: free
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: Good year-round; this is a pantry-friendly slow-cooker chili.
+    fr: Bon toute l’année ; cette recette ne dépend pas fortement des produits de saison.
+ingredients:
+- section:
+    en: Chili
+    fr: Chili
+- quantity: 2
+  unit: can
+  item:
+    en: navy beans, about 14 oz each
+    fr: haricots blancs, environ 14 oz chacun
+  scaling: linear
+- quantity: 1
+  unit: cup
+  item:
+    en: diced cooked chicken
+    fr: poulet cuit coupé en dés
+  scaling: linear
+- quantity: 1.5
+  unit: cup
+  item:
+    en: chicken broth
+    fr: bouillon de poulet
+  scaling: linear
+- quantity: 1
+  unit: each
+  item:
+    en: medium onion, chopped
+    fr: oignon moyen, haché
+  scaling: linear
+- quantity: 1
+  unit: clove
+  item:
+    en: garlic, minced
+    fr: gousse d’ail, hachée
+  scaling: linear
+- quantity: 1
+  unit: can
+  item:
+    en: diced green chiles, about 4 oz
+    fr: piments verts en dés, environ 4 oz
+  scaling: linear
+- quantity: 1
+  unit: tbsp
+  item:
+    en: vegetable oil
+    fr: huile végétale
+  scaling: linear
+- quantity: 1
+  unit: tsp
+  item:
+    en: ground cumin
+    fr: cumin moulu
+  scaling: linear
+- quantity: 0.75
+  unit: tsp
+  item:
+    en: dried oregano
+    fr: origan séché
+  scaling: linear
+- quantity: 0.125
+  unit: tsp
+  item:
+    en: cayenne pepper
+    fr: piment de Cayenne
+  scaling: linear
+- quantity: 0.25
+  unit: tsp
+  item:
+    en: black pepper
+    fr: poivre noir
+  scaling: linear
+- quantity: null
+  unit: to_taste
+  item:
+    en: salt
+    fr: sel
+  scaling: to_taste
+- section:
+    en: Optional Garnishes
+    fr: Garnitures facultatives
+- quantity: null
+  unit: to_taste
+  item:
+    en: sour cream
+    fr: crème aigre
+  scaling: to_taste
+- quantity: null
+  unit: to_taste
+  item:
+    en: chopped green onions
+    fr: oignons verts hachés
+  scaling: to_taste
+- quantity: null
+  unit: to_taste
+  item:
+    en: Monterey Jack cheese
+    fr: Monterey Jack
+  scaling: to_taste
+steps:
+- en: Place the beans, cooked chicken, and chicken broth in the slow cooker.
+  fr: Place the beans, cooked chicken, and chicken broth in the slow cooker.
+- en: Sauté the onion and garlic in the oil until translucent. Add the cumin, oregano, cayenne,
+    black pepper, and green chiles and stir well.
+  fr: Sauté the onion and garlic in the oil until translucent. Add the cumin, oregano, cayenne,
+    black pepper, and green chiles and stir well.
+- en: Add the onion mixture to the slow cooker and stir well.
+  fr: Add the onion mixture to the slow cooker and stir well.
+- en: Cook on low for at least 2 hours, until hot and the flavors have blended.
+  fr: Cook on low for at least 2 hours, until hot and the flavors have blended.
+- en: Serve with sour cream, chopped green onions, and Monterey Jack, if desired.
+  fr: Serve with sour cream, chopped green onions, and Monterey Jack, if desired.
+notes:
+  en: Original source made 6 to 8 servings; this version is scaled to 4 servings.
+  fr: La source originale donnait 6 à 8 portions ; cette version est réduite à 4 portions.
+photos: []

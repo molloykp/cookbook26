@@ -1,0 +1,294 @@
+id: cold-curried-zucchini-soup
+
+type: food
+chapter_id: soups
+chapter_order: 30
+
+title:
+  en: Cold Curried Zucchini Soup
+  fr: Soupe froide de courgettes au curry
+
+base_servings: 4
+
+yield:
+  en: 4 servings
+  fr: 4 portions
+
+time:
+  prep:
+    quantity: 15
+    unit: minutes
+  cook:
+    quantity: 30
+    unit: minutes
+  inactive:
+    quantity: 4
+    unit: hours
+  total:
+    quantity: 5
+    unit: hours
+
+seasonality:
+  availability: seasonal
+  best_seasons:
+    - summer
+  best_months: [6, 7, 8, 9]
+  peak_ingredients:
+    - zucchini
+    - cilantro
+  notes:
+    en: >
+      Best in summer, when zucchini is abundant and the soup can be served
+      thoroughly chilled.
+    fr: >
+      Idéale en été, lorsque les courgettes sont abondantes et que la soupe peut
+      être servie bien froide.
+
+dietary:
+  dairy:
+    status: contains
+    adaptation:
+      en: >
+        Use a dairy-free sour cream or a small amount of plain, unsweetened
+        coconut yogurt for a dairy-free version.
+      fr: >
+        Utilisez une crème aigre végétale ou un peu de yaourt de coco nature non
+        sucré pour une version sans produits laitiers.
+  gluten:
+    status: free
+    adaptation:
+      en: >
+        Confirm that the curry powder and stock are gluten-free if cooking for
+        someone who must strictly avoid gluten.
+      fr: >
+        Vérifiez que la poudre de curry et le bouillon sont sans gluten si vous
+        cuisinez pour une personne qui doit l’éviter strictement.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+    adaptation:
+      en: >
+        Check the vegetable stock, curry powder, and dairy substitute labels if
+        using one; choose soy-free versions if needed.
+      fr: >
+        Vérifiez les étiquettes du bouillon de légumes, de la poudre de curry et
+        du substitut laitier si vous en utilisez un ; choisissez des versions sans
+        soja si nécessaire.
+  citrus:
+    status: free
+
+ingredients:
+  - section:
+      en: Soup
+      fr: Soupe
+
+  - quantity: 0.5
+    unit: each
+    item:
+      en: yellow onion, chopped
+      fr: oignon jaune, haché
+    scaling: linear
+
+  - quantity: 0.5
+    unit: clove
+    item:
+      en: garlic, minced
+      fr: ail, haché
+    scaling: linear
+
+  - quantity: 1
+    unit: tsp
+    item:
+      en: curry powder
+      fr: poudre de curry
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: olive oil
+      fr: huile d’olive
+    scaling: linear
+
+  - quantity: 1
+    unit: lb
+    metric_quantity: 600
+    metric_unit: g
+    item:
+      en: zucchini, trimmed and chopped
+      fr: courgettes, parées et coupées en morceaux
+    scaling: linear
+
+  - quantity: 2
+    unit: cup
+    metric_quantity: 0.5
+    metric_unit: liter
+    item:
+      en: vegetable stock
+      fr: bouillon de légumes
+    scaling: linear
+
+  - quantity: 0.25
+    unit: tsp
+    item:
+      en: kosher salt, plus more to taste
+      fr: sel casher, plus au goût
+    scaling: to_taste
+
+  - section:
+      en: To Finish
+      fr: Finition
+
+  - quantity: 0.5
+    unit: cup
+    item:
+      en: sour cream or crème fraîche
+      fr: crème aigre ou crème fraîche
+    scaling: linear
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: freshly ground black pepper
+      fr: poivre noir fraîchement moulu
+    scaling: to_taste
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: chopped cilantro
+      fr: coriandre fraîche hachée
+    scaling: linear
+
+steps:
+  - en: >
+      Prepare the zucchini: Wash and trim the ends of the zucchini; do not peel
+      them. Chop into coarse pieces. A good approach is to split each zucchini
+      lengthwise into quarters, then cut crosswise into 1/2-inch / 1-cm pieces.
+    fr: >
+      Préparer les courgettes : Lavez les courgettes et coupez les extrémités ;
+      ne les épluchez pas. Coupez-les en gros morceaux. Vous pouvez les couper
+      en quatre dans la longueur, puis en morceaux d’environ 1 cm.
+
+  - en: >
+      Cook the onion, garlic, and curry: Warm the olive oil in a large stockpot
+      over low-medium heat. Add the onion and cook until soft, 6 to 8 minutes,
+      without browning. Add the garlic and curry powder and stir for about
+      1 minute, until fragrant.
+    fr: >
+      Faire cuire l’oignon, l’ail et le curry : Faites chauffer l’huile d’olive
+      dans une grande casserole à feu doux à moyen. Ajoutez l’oignon et faites-le
+      cuire jusqu’à ce qu’il soit tendre, 6 à 8 minutes, sans le faire colorer.
+      Ajoutez l’ail et la poudre de curry, puis mélangez environ 1 minute,
+      jusqu’à ce que le mélange soit parfumé.
+
+  - en: >
+      Cook the zucchini: Raise the heat to medium-high. Add the zucchini,
+      vegetable stock, and 1/4 teaspoon salt. If using regular-sodium chicken
+      stock instead of vegetable stock, start with 1/8 teaspoon salt. Cover and
+      bring to a simmer, then uncover and simmer for about 20 minutes, or until
+      the zucchini is very tender. Remove from the heat and let cool for 5 to
+      10 minutes.
+    fr: >
+      Cuire les courgettes : Augmentez le feu à moyen-vif. Ajoutez les
+      courgettes, le bouillon de légumes et 1/4 de cuillère à café de sel. Si
+      vous utilisez un bouillon de poulet salé à la place du bouillon de légumes,
+      commencez avec 1/8 de cuillère à café de sel. Couvrez et portez à
+      frémissement, puis retirez le couvercle et laissez mijoter environ
+      20 minutes, jusqu’à ce que les courgettes soient très tendres. Retirez du
+      feu et laissez tiédir 5 à 10 minutes.
+
+  - en: >
+      Blend and chill: Purée the soup until very smooth, either in batches in a
+      blender or with an immersion blender. Transfer to the refrigerator and chill
+      for at least 4 hours.
+    fr: >
+      Mixer et refroidir : Mixez la soupe jusqu’à ce qu’elle soit très lisse,
+      soit en plusieurs fois dans un blender, soit avec un mixeur plongeant.
+      Placez au réfrigérateur et laissez refroidir au moins 4 heures.
+
+  - en: >
+      Finish and serve: Just before serving, whisk sour cream or crème fraîche
+      into only the portion of soup you plan to serve. Season with salt and pepper
+      to taste; depending on the stock, you may need little or no additional salt.
+      Serve in chilled bowls and garnish with chopped cilantro.
+    fr: >
+      Finir et servir : Juste avant de servir, incorporez la crème aigre ou la
+      crème fraîche uniquement dans la portion de soupe que vous prévoyez de
+      servir. Salez et poivrez au goût ; selon le bouillon utilisé, il faudra
+      peut-être très peu ou pas de sel supplémentaire. Servez dans des bols froids
+      et garnissez de coriandre hachée.
+
+story:
+  en: >
+    Jessica found this recipe on the Internet, and it became one of our summer
+    favorites: simple, cool, and especially good when zucchini is plentiful.
+  fr: >
+    Jessica a trouvé cette recette sur Internet, et elle est devenue l’une de nos
+    favorites de l’été : simple, fraîche et particulièrement bonne lorsque les
+    courgettes sont abondantes.
+
+chef_note:
+  en: >
+    Keep the heat gentle when cooking the onion so it softens without browning.
+    That keeps the soup bright and clean-tasting. Blend until completely smooth,
+    then chill thoroughly before adding the sour cream or crème fraîche.
+  fr: >
+    Faites cuire l’oignon doucement pour qu’il s’attendrisse sans colorer. La
+    soupe reste ainsi plus fraîche et plus nette. Mixez jusqu’à une texture très
+    lisse, puis refroidissez complètement avant d’ajouter la crème aigre ou la
+    crème fraîche.
+
+notes:
+  en: >
+    If you plan to store leftovers, add the sour cream or crème fraîche only to
+    the portion being served. Keep the remaining soup plain and stir in the dairy
+    just before serving. This makes the soup easier to store and keeps the texture
+    fresher.
+  fr: >
+    Si vous prévoyez de conserver des restes, ajoutez la crème aigre ou la crème
+    fraîche seulement à la portion servie. Gardez le reste de la soupe nature et
+    incorporez la crème juste avant de servir. La soupe se conserve mieux et garde
+    une texture plus fraîche.
+
+wine_pairings:
+  - wine:
+      en: Sauvignon Blanc
+      fr: Sauvignon blanc
+    style: white
+    body: light
+    region: Loire Valley or New Zealand
+    notes:
+      en: >
+        A crisp Sauvignon Blanc works well with chilled zucchini soup, cilantro,
+        and the gentle spice of curry.
+      fr: >
+        Un Sauvignon blanc vif accompagne bien la soupe froide de courgettes, la
+        coriandre et les notes douces de curry.
+
+  - wine:
+      en: Grüner Veltliner
+      fr: Grüner Veltliner
+    style: white
+    body: light
+    region: Austria
+    notes:
+      en: >
+        Grüner Veltliner has enough freshness for the chilled soup and often
+        brings a subtle peppery note that complements curry.
+      fr: >
+        Le Grüner Veltliner apporte assez de fraîcheur pour la soupe froide et
+        une légère note poivrée qui complète bien le curry.
+
+credits:
+  private:
+    - type: source_tracking
+      note:
+        en: >
+          Family version based on a recipe Jessica originally found online.
+        fr: >
+          Version familiale basée sur une recette que Jessica avait trouvée en
+          ligne.

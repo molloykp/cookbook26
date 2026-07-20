@@ -1,0 +1,140 @@
+id: classic-french-madeleines
+type: food
+chapter_id: desserts
+chapter_order: 60
+title:
+  en: Classic French Madeleines
+  fr: Madeleines classiques françaises
+base_servings: 24
+yield:
+  en: 24 madeleines
+  fr: 24 madeleines
+time:
+  total:
+    quantity: 2
+    unit: hours
+  prep:
+    quantity: 30
+    unit: minutes
+  cook:
+    quantity: 15
+    unit: minutes
+  inactive:
+    quantity: 75
+    unit: minutes
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: contains
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: contains
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: Good year-round; madeleines are especially nice with tea or coffee.
+    fr: Bon toute l’année ; cette recette ne dépend pas fortement des produits de saison.
+ingredients:
+- section:
+    en: Madeleines
+    fr: Madeleines
+- quantity: 7
+  unit: tbsp
+  item:
+    en: unsalted butter, divided
+    fr: beurre non salé, divisé
+  scaling: linear
+- quantity: 0.667
+  unit: cup
+  item:
+    en: white sugar
+    fr: sucre blanc
+  scaling: linear
+- quantity: 1
+  unit: cup
+  item:
+    en: all-purpose flour, plus 1 tablespoon, divided
+    fr: farine tout usage, plus 1 c. à soupe, divisée
+  scaling: linear
+- quantity: 2
+  unit: each
+  item:
+    en: large eggs
+    fr: gros œufs
+  scaling: linear
+- quantity: 1
+  unit: tsp
+  item:
+    en: vanilla extract
+    fr: extrait de vanille
+  scaling: linear
+- quantity: 1
+  unit: pinch
+  item:
+    en: salt
+    fr: sel
+  scaling: linear
+- quantity: 1
+  unit: tbsp
+  item:
+    en: lemon juice
+    fr: jus de citron
+  scaling: linear
+- quantity: 1
+  unit: tbsp
+  item:
+    en: lemon zest
+    fr: zeste de citron
+  scaling: linear
+- quantity: null
+  unit: to_taste
+  item:
+    en: powdered sugar, optional
+    fr: sucre glace, facultatif
+  scaling: to_taste
+steps:
+- en: Melt the butter. Reserve 3 tablespoons in a small bowl for preparing the pans; let the
+    remaining melted butter cool slightly.
+  fr: Melt the butter. Reserve 3 tablespoons in a small bowl for preparing the pans; let the
+    remaining melted butter cool slightly.
+- en: In one bowl, whisk 1 cup flour with the sugar. In another bowl, whisk the eggs with
+    the vanilla, salt, lemon juice, and lemon zest until frothy.
+  fr: In one bowl, whisk 1 cup flour with the sugar. In another bowl, whisk the eggs with
+    the vanilla, salt, lemon juice, and lemon zest until frothy.
+- en: Stir the egg mixture into the flour mixture until just combined. Add the 4 ounces melted
+    butter and stir only until incorporated.
+  fr: Stir the egg mixture into the flour mixture until just combined. Add the 4 ounces melted
+    butter and stir only until incorporated.
+- en: Cover and refrigerate the batter for at least 1 hour, or up to overnight.
+  fr: Cover and refrigerate the batter for at least 1 hour, or up to overnight.
+- en: Stir the remaining 1 tablespoon flour into the reserved 3 tablespoons butter. Brush
+    the madeleine pans well with this butter-flour mixture and freeze the pans for at least
+    1 hour.
+  fr: Stir the remaining 1 tablespoon flour into the reserved 3 tablespoons butter. Brush
+    the madeleine pans well with this butter-flour mixture and freeze the pans for at least
+    1 hour.
+- en: Heat the oven to 350°F. Fill each madeleine mold with about 1 tablespoon batter.
+  fr: Heat the oven to 350°F. Fill each madeleine mold with about 1 tablespoon batter.
+- en: Bake until the edges brown and the centers spring back lightly when touched, checking
+    after 8 minutes and rotating the pans as needed.
+  fr: Bake until the edges brown and the centers spring back lightly when touched, checking
+    after 8 minutes and rotating the pans as needed.
+- en: Cool for 2 minutes, then unmold onto a rack. Dust with powdered sugar just before serving,
+    if desired.
+  fr: Cool for 2 minutes, then unmold onto a rack. Dust with powdered sugar just before serving,
+    if desired.
+notes:
+  en: Madeleines are best the day they are baked. Store cooled madeleines airtight for a few
+    days or freeze them well wrapped; dust with sugar only before serving.
+  fr: Les madeleines sont meilleures le jour même. Conservez-les dans une boîte hermétique
+    quelques jours ou congelez-les bien emballées ; poudrez de sucre seulement avant de servir.
+photos: []

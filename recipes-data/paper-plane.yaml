@@ -1,0 +1,89 @@
+id: paper-plane
+type: drink
+chapter_id: drinks
+
+title:
+  en: Paper Plane
+  fr: Plane en papier
+
+base_servings: 1
+
+yield:
+  en: 1 cocktail
+  fr: 1 cocktail
+
+time:
+  total:
+    quantity: 5
+    unit: minutes
+  prep:
+    quantity: 5
+    unit: minutes
+  cook:
+    quantity: 0
+    unit: minutes
+
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: contains
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+
+ingredients:
+  - quantity: 1.5
+    unit: oz
+    item:
+      en: Bourbon
+      fr: Bourbon
+    scaling: linear
+
+  - quantity: 1.0
+    unit: oz
+    item:
+      en: fresh lemon juice
+      fr: jus de citron frais
+    scaling: linear
+
+  - quantity: 1.0
+    unit: oz
+    item:
+      en: Aperol
+      fr: Aperol
+    scaling: linear
+
+  - quantity: 1.5
+    unit: oz
+    item:
+      en: Ammaro Nonino
+      fr: Ammaro Nonino
+    scaling: linear
+
+steps:
+  - en: >
+      Add the bourbon, lemon juice, Aperol, and Ammaro Nonino to a shaker with ice. 
+      Shake vigorously for 10 to 15 seconds.
+    fr: >
+      Ajoutez le bourbon, le jus de citron, l’Aperol et l’Ammaro Nonino dans un
+      shaker avec de la glace. Secouez vigoureusement pendant 10 à 15 secondes.
+
+  - en: >
+      Strain over one large cube into a rocks glass and serve immediately.
+    fr: >
+      Filtrez dans un verre old fashioned sur un gros glaçon et servez aussitôt.
+
+
+photos: []

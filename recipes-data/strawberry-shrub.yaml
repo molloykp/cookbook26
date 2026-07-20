@@ -1,0 +1,155 @@
+id: strawberry-shrub
+
+type: component
+chapter_id: drinks
+
+title:
+  en: Strawberry Shrub
+  fr: Shrub de fraise
+
+base_servings: 24
+
+yield:
+  en: >
+   About 1 1/2 cups, enough for about twenty-four 1/2-ounce cocktail portions
+  fr: >
+    Environ 1 1/2 tasse, soit environ vingt-quatre portions de cocktail de 1/2 oz
+
+intro:
+  en: >
+    Strawberry shrub is a sweet-tart fruit vinegar syrup used in cocktails,
+    sparkling water, and nonalcoholic drinks. A typical cocktail amount is
+    1/4 to 1/2 oz per drink.
+  fr: >
+    Le shrub de fraise est un sirop aigre-doux à base de fruit et de vinaigre,
+    utilisé dans les cocktails, l’eau pétillante et les boissons sans alcool.
+    Une quantité typique pour un cocktail est de 1/4 à 1/2 oz par verre.
+
+storage:
+  en: >
+    Refrigerate in a clean, tightly covered jar or bottle for up to 1 month.
+    Discard if it develops mold, off aromas, bubbling, cloudiness, or pressure
+    in the bottle.
+  fr: >
+    Conserver au réfrigérateur dans un bocal ou une bouteille propre et bien fermé,
+    jusqu’à 1 mois. Jeter en cas de moisissure, d’odeur anormale, de bulles,
+    d’aspect trouble ou de pression dans la bouteille.
+
+time:
+  total:
+    quantity: 24
+    unit: hours
+  prep:
+    quantity: 15
+    unit: minutes
+  cook:
+    quantity: 0
+    unit: minutes
+  inactive:
+    quantity: 24
+    unit: hours
+
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: free
+
+seasonality:
+  availability: year_round
+  best_seasons:
+    - spring
+    - summer
+  best_months: [4, 5, 6]
+  peak_ingredients:
+    - strawberries
+  notes:
+    en: >
+      This shrub can be made year-round with good strawberries, but it is best
+      in late spring and early summer when strawberries are at their peak.
+    fr: >
+      Ce shrub peut être préparé toute l’année avec de bonnes fraises, mais il
+      est meilleur à la fin du printemps et au début de l’été, lorsque les
+      fraises sont à leur meilleur.
+
+ingredients:
+  - quantity: 8
+    unit: oz
+    item:
+      en: strawberries, trimmed and quartered
+      fr: fraises, équeutées et coupées en quartiers
+    scaling: linear
+    notes:
+      en: Use 7 to 9 oz strawberries.
+      fr: Utilisez 7 à 9 oz de fraises.
+
+  - quantity: 1.5
+    unit: cup
+    item:
+      en: granulated sugar
+      fr: sucre granulé
+    scaling: linear
+
+  - quantity: 1.5
+    unit: cup
+    item:
+      en: champagne vinegar or white wine vinegar
+      fr: vinaigre de champagne ou vinaigre de vin blanc
+    scaling: linear
+
+steps:
+  - en: >
+      Macerate the fruit: Toss the strawberries with the sugar in a
+      large bowl or sealable glass jar. Mash gently with a fork or potato masher
+      to release the juices.
+    fr: >
+      Faire macérer les fruits : Mélangez les fraises coupées en quartiers avec
+      le sucre dans un grand bol ou un bocal en verre refermable. Écrasez-les
+      délicatement avec une fourchette ou un presse-purée pour libérer le jus.
+
+  - en: >
+      Rest: Seal the container and let the mixture sit at room temperature for
+      24 hours, or up to 2 days in the refrigerator. Stir or shake occasionally, until
+      the berries break down and the sugar dissolves.
+    fr: >
+      Repos : Fermez le récipient et laissez le mélange reposer à température
+      ambiante pendant 24 heures, ou jusqu’à 2 jours au réfrigérateur. Remuez
+      ou secouez de temps en temps, jusqu’à ce que les baies se décomposent et
+      que le sucre se dissolve.
+
+  - en: >
+      Strain: Pour the mixture through a fine-mesh sieve into a bowl to separate
+      the liquid. Discard the fruit solids.
+    fr: >
+      Filtrer : Versez le mélange à travers une passoire fine dans un bol pour
+      séparer le liquide. Jetez les solides de fraise.
+
+  - en: >
+      Mix and age: Stir the vinegar into the strawberry syrup. Transfer the shrub
+      to a clean jar or bottle, cover tightly, and refrigerate.
+    fr: >
+      Mélanger et laisser vieillir : Incorporez le vinaigre au sirop de fraise.
+      Transférez le shrub dans un bocal ou une bouteille propre, fermez bien et
+      conservez au réfrigérateur.
+
+chef_note:
+  en: >
+    Champagne vinegar gives the shrub a slightly softer, more elegant acidity;
+    white wine vinegar gives a brighter, sharper result. Taste after a day in the
+    refrigerator and let it age longer if you want the fruit and vinegar to meld
+    more fully.
+  fr: >
+    Le vinaigre de Champagne donne au shrub une acidité un peu plus douce et
+    élégante ; le vinaigre de vin blanc donne un résultat plus vif et plus franc.
+    Goûtez après une journée au réfrigérateur et laissez vieillir davantage si
+    vous voulez que le fruit et le vinaigre se fondent plus complètement.
+
+photos: []

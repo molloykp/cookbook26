@@ -1,0 +1,94 @@
+id: baked-salmon-mustard-dill-sauce
+type: food
+chapter_id: seafood
+chapter_order: 120
+title:
+  en: Baked Salmon with Mustard Dill Sauce
+  fr: Saumon au four, sauce moutarde et aneth
+yield:
+  en: 4 fillets
+  fr: ''
+times:
+  need_to_start:
+    en: 120 minutes
+    fr: ''
+  prep:
+    en: 15 minutes
+    fr: ''
+  cook:
+    en: 20 minutes
+    fr: ''
+ingredients:
+- quantity: 1
+  unit: each
+  item:
+    en: lemon
+    fr: citron
+  scaling: linear
+- quantity: 7
+  unit: tbsp
+  item:
+    en: fresh dill, chopped
+    fr: aneth frais ciselé
+  scaling: linear
+- quantity: 1.5
+  unit: tbsp
+  item:
+    en: extra-virgin olive oil
+    fr: huile d’olive extra-vierge
+  scaling: linear
+- quantity: 3
+  unit: tbsp
+  item:
+    en: Dijon mustard
+    fr: moutarde de Dijon
+  scaling: linear
+- quantity: 4
+  unit: fillet
+  item:
+    en: salmon
+    fr: saumon
+  scaling: linear
+- quantity: 0.25
+  unit: cup
+  item:
+    en: milk, yogurt, or crème fraîche
+    fr: lait, yaourt ou crème fraîche
+  scaling: linear
+steps:
+- en: 'Marinate the fish: combine 4 tablespoons lemon juice, 1.5 tablespoons extra-virgin olive
+    oil, and 4 tablespoons chopped fresh dill. Place the salmon in a baking dish and cover with
+    the marinade for at least 30 minutes and up to 6 hours in the refrigerator.'
+  fr: ''
+- en: 'Make the sauce: combine the Dijon mustard, 1/4 cup milk, yogurt, or crème fraîche, 3 tablespoons
+    finely chopped dill, and 2 tablespoons lemon juice. Cover and refrigerate.'
+  fr: ''
+- en: 'Cook: preheat the oven to 400°F. Lightly salt and pepper the salmon. Place the salmon skin
+    side down in a foil-lined baking dish and bake for 15 minutes. Serve with the sauce.'
+  fr: ''
+dietary:
+  dairy:
+    status: adaptable
+    adaptation:
+      en: Use a dairy-free yogurt or omit the dairy from the mustard-dill sauce.
+      fr: ''
+  gluten:
+    status: unknown
+    adaptation:
+      en: Verify the Dijon mustard label if gluten-free is required.
+      fr: ''
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+  citrus:
+    status: contains
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+equipment: []
+photos: []

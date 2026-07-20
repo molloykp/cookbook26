@@ -1,0 +1,305 @@
+id: celery-root-puree
+
+type: food
+chapter_id: sauces-condiments-rubs
+chapter_order: 70
+
+needs_review: false
+
+title:
+  en: Celery Root Purée
+  fr: Purée de céleri-rave
+
+base_servings: 6
+
+yield:
+  en: About 4 cups
+  fr: Environ 1 litre
+
+time:
+  prep:
+    quantity: 20
+    unit: minutes
+  cook:
+    quantity: 25
+    unit: minutes
+  total:
+    quantity: 45
+    unit: minutes
+
+story:
+  en: >
+    A smooth celery root purée is a useful alternative to mashed potatoes: lighter,
+    more elegant, and especially good with beef, scallops, pork, or roasted poultry.
+    The key is gentle cooking, thorough draining, and blending until the texture is
+    glossy and completely smooth.
+  fr: >
+    Une purée de céleri-rave bien lisse est une belle alternative à la purée de
+    pommes de terre : plus légère, plus élégante, et particulièrement bonne avec
+    le bœuf, les noix de Saint-Jacques, le porc ou une volaille rôtie. Le secret
+    est une cuisson douce, un bon égouttage et un mixage jusqu’à obtenir une texture
+    brillante et parfaitement lisse.
+
+ingredients:
+  - quantity: 2
+    unit: each
+    item:
+      en: large celery roots, about 2 1/2 to 3 lb total raw weight
+      fr: gros céleris-raves, environ 1,1 à 1,4 kg au total crus
+    scaling: linear
+
+  - quantity: 2.5
+    unit: cup
+    item:
+      en: whole milk, plus more warm milk as needed for texture
+      fr: lait entier, plus un peu de lait chaud au besoin pour ajuster la texture
+    scaling: linear
+
+  - quantity: null
+    unit: as_needed
+    item:
+      en: water, enough to combine with the milk and cover the celery root
+      fr: eau, assez pour mélanger avec le lait et couvrir le céleri-rave
+    scaling: linear
+
+  - quantity: 2
+    unit: each
+    item:
+      en: small shallots, thinly sliced
+      fr: petites échalotes, finement émincées
+    scaling: linear
+
+  - quantity: 2
+    unit: each
+    item:
+      en: bay leaves
+      fr: feuilles de laurier
+    scaling: linear
+
+  - quantity: 1
+    unit: tsp
+    item:
+      en: kosher salt, divided, plus more to taste
+      fr: gros sel ou sel casher, divisé, puis au goût
+    scaling: linear
+
+  - quantity: 3
+    unit: tbsp
+    item:
+      en: unsalted butter, optional, especially when reheating
+      fr: beurre doux, facultatif, surtout au moment de réchauffer
+    scaling: linear
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: white pepper
+      fr: poivre blanc
+    scaling: to_taste
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: lemon juice or white wine vinegar
+      fr: jus de citron ou vinaigre de vin blanc
+    scaling: to_taste
+
+  - quantity: null
+    unit: optional
+    item:
+      en: crème fraîche
+      fr: crème fraîche
+    scaling: linear
+
+  - quantity: null
+    unit: optional
+    item:
+      en: freshly grated nutmeg or brown butter
+      fr: noix de muscade fraîchement râpée ou beurre noisette
+    scaling: to_taste
+
+equipment:
+  - en: Large saucepan
+    fr: Grande casserole
+  - en: High-speed blender or strong hand blender
+    fr: Blender puissant ou mixeur plongeant robuste
+  - en: Fine-mesh sieve, optional but recommended for a very fine texture
+    fr: Tamis fin, facultatif mais recommandé pour une texture très fine
+
+steps:
+  - en: >
+      Prep the celery root: Peel the celery root thickly, removing all of the
+      fibrous exterior. Cut into 1-inch cubes and immediately toss with a little
+      lemon juice to help prevent oxidation.
+    fr: >
+      Préparer le céleri-rave : Épluchez le céleri-rave assez largement pour
+      enlever toute la partie fibreuse extérieure. Coupez-le en cubes d’environ
+      2,5 cm et mélangez aussitôt avec un peu de jus de citron pour limiter
+      l’oxydation.
+
+  - en: >
+      Cook gently: Place the celery root in a saucepan. Add equal parts milk and
+      water, just enough to cover. Add the shallots, bay leaves, and 1/2 teaspoon
+      of the salt. Bring to a gentle simmer, not a hard boil, and cook for 20 to
+      25 minutes, until the celery root is very tender. Gentle heat helps keep the
+      purée pale and clean-tasting.
+    fr: >
+      Cuire doucement : Mettez le céleri-rave dans une casserole. Ajoutez un
+      mélange à parts égales de lait et d’eau, juste assez pour couvrir. Ajoutez
+      les échalotes, les feuilles de laurier et 1/2 cuillère à café de sel. Portez
+      à frémissement doux, sans forte ébullition, et faites cuire 20 à 25 minutes,
+      jusqu’à ce que le céleri-rave soit très tendre. Une cuisson douce garde la
+      purée plus pâle et plus nette en goût.
+
+  - en: >
+      Drain thoroughly: Drain the celery root very well, discarding the bay leaves.
+      Let it steam off for 2 to 3 minutes. Excess liquid can make the purée loose
+      and grey.
+    fr: >
+      Bien égoutter : Égouttez très soigneusement le céleri-rave et retirez les
+      feuilles de laurier. Laissez évaporer 2 à 3 minutes. Un excès de liquide
+      peut rendre la purée trop fluide et grisâtre.
+
+  - en: >
+      Blend until silky: Transfer the cooked celery root and shallots to a
+      high-speed blender. Add the butter, crème fraîche if using, and the remaining
+      salt. Blend on high for 2 to 3 minutes, scraping as needed, until completely
+      smooth.
+    fr: >
+      Mixer jusqu’à texture soyeuse : Transférez le céleri-rave et les échalotes
+      cuits dans un blender puissant. Ajoutez le beurre, la crème fraîche si vous
+      en utilisez, et le reste du sel. Mixez à pleine puissance pendant 2 à 3 minutes,
+      en raclant les parois au besoin, jusqu’à obtenir une purée parfaitement lisse.
+
+  - en: >
+      Finish and adjust: Add white pepper and a small amount of lemon juice or
+      white wine vinegar to taste. If desired, add a little nutmeg or brown butter.
+      Taste for salt; the purée should be slightly assertive on its own. If it is
+      too thick, add warm milk 1 tablespoon at a time.
+    fr: >
+      Finir et ajuster : Ajoutez du poivre blanc et un peu de jus de citron ou de
+      vinaigre de vin blanc au goût. Si désiré, ajoutez une pointe de muscade ou de
+      beurre noisette. Goûtez le sel ; la purée doit être légèrement bien assaisonnée
+      lorsqu’elle est dégustée seule. Si elle est trop épaisse, ajoutez du lait chaud,
+      une cuillère à soupe à la fois.
+
+  - en: >
+      Sieve, optional but recommended: For an ultra-fine texture, pass the purée
+      through a fine-mesh sieve. This removes any graininess and lightens the
+      appearance.
+    fr: >
+      Tamiser, facultatif mais recommandé : Pour une texture très fine, passez la
+      purée au tamis fin. Cela retire toute granulosité et éclaircit l’apparence.
+
+  - en: >
+      Serve: The purée should be spoonable but not runny, with a glossy surface
+      and a warm ivory color. It should hold a clean swoosh on the plate without
+      slumping.
+    fr: >
+      Servir : La purée doit être souple à la cuillère sans être liquide, avec une
+      surface brillante et une couleur ivoire chaude. Elle doit tenir une belle trace
+      nette dans l’assiette sans s’affaisser.
+
+chef_note:
+  en: >
+    The most important details are gentle heat, careful draining, and enough blending
+    time. Boiling hard or blending excess cooking liquid into the purée can make it
+    grey and loose. For service with a plated protein, season the purée slightly more
+    assertively than you would if eating it alone.
+  fr: >
+    Les points essentiels sont une cuisson douce, un égouttage soigneux et un mixage
+    suffisamment long. Une forte ébullition ou trop de liquide de cuisson mixé avec
+    la purée peut la rendre grise et trop fluide. Pour accompagner une viande ou un
+    poisson à l’assiette, assaisonnez la purée un peu plus franchement que si elle
+    était servie seule.
+
+notes:
+  en: >
+    Make ahead: Cool quickly, store airtight, and refrigerate for up to 48 hours.
+    Reheat gently over low heat or in a double boiler, stirring frequently. Add
+    1 tablespoon warm milk or a little butter if the purée tightens. Taste again
+    for salt before serving.
+  fr: >
+    Préparation à l’avance : Refroidissez rapidement, conservez dans un récipient
+    hermétique et gardez au réfrigérateur jusqu’à 48 heures. Réchauffez doucement
+    à feu doux ou au bain-marie, en remuant souvent. Ajoutez 1 cuillère à soupe de
+    lait chaud ou un peu de beurre si la purée se raffermit. Goûtez de nouveau le
+    sel avant de servir.
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients:
+    - celery root
+  notes:
+    en: >
+      Celery root is especially associated with cooler months, but this purée works
+      well year-round as a side or plating element.
+    fr: >
+      Le céleri-rave est surtout associé aux mois frais, mais cette purée fonctionne
+      très bien toute l’année comme accompagnement ou élément de dressage.
+
+dietary:
+  dairy:
+    status: contains
+    adaptation:
+      en: >
+        For a dairy-free version, cook the celery root in water or vegetable stock
+        and blend with olive oil or a dairy-free butter alternative. The result will
+        be less rich and less ivory in color.
+      fr: >
+        Pour une version sans produits laitiers, cuisez le céleri-rave dans de l’eau
+        ou du bouillon de légumes et mixez avec de l’huile d’olive ou un substitut
+        de beurre sans produits laitiers. Le résultat sera moins riche et moins ivoire.
+
+  gluten:
+    status: free
+
+  peanuts:
+    status: free
+
+  tree_nuts:
+    status: free
+
+  soy:
+    status: free
+
+  citrus:
+    status: adaptable
+    adaptation:
+      en: >
+        Use white wine vinegar instead of lemon juice.
+      fr: >
+        Utilisez du vinaigre de vin blanc à la place du jus de citron.
+
+wine_pairings:
+  - wine:
+      en: White Burgundy or lightly oaked Chardonnay
+      fr: Bourgogne blanc ou Chardonnay légèrement boisé
+    style: white
+    body: medium
+    region: Burgundy or cool-climate Chardonnay regions
+    notes:
+      en: >
+        A round Chardonnay echoes the butter and milk while keeping enough acidity
+        to balance the earthy celery root.
+      fr: >
+        Un Chardonnay rond accompagne le beurre et le lait tout en gardant assez
+        d’acidité pour équilibrer le côté terreux du céleri-rave.
+
+  - wine:
+      en: Chenin Blanc
+      fr: Chenin blanc
+    style: white
+    body: medium
+    region: Loire Valley
+    notes:
+      en: >
+        Chenin Blanc works well with the sweet-earthy flavor of celery root and has
+        enough acidity for a purée served with seafood or poultry.
+      fr: >
+        Le Chenin blanc s’accorde bien avec le goût doux et terreux du céleri-rave
+        et possède assez d’acidité pour une purée servie avec du poisson ou une volaille.
+
+photos: []

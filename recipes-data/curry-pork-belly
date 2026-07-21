@@ -1,0 +1,358 @@
+id: curried-pork-belly
+
+type: food
+chapter_id: pork
+
+title:
+  en: Pork Belly with Curry Sauce and Poached Apricots
+  fr: Poitrine de porc au curry et abricots pochés
+
+base_servings: 6
+
+yield:
+  en: "Serves 4 to 6"
+  fr: "Pour 4 à 6 personnes"
+
+time:
+  prep:
+    quantity: 30
+    unit: minutes
+  cook:
+    quantity: 2
+    unit: hours
+  total:
+    quantity: 2.5
+    unit: hours
+
+intro:
+  en: >
+    A rich roasted pork belly served with a warm spiced curry sauce and briefly
+    poached dried apricots. The original method is written for a Big Green Egg,
+    but the structure also works on an indirect grill or in a low oven.
+  fr: >
+    Une poitrine de porc riche et rôtie, servie avec une sauce au curry épicée
+    et des abricots secs rapidement pochés. La méthode originale est prévue pour
+    un Big Green Egg, mais la recette fonctionne aussi au gril en cuisson
+    indirecte ou au four doux.
+
+credits:
+  public:
+    - type: adapted_from
+      name: Reuben Riffel
+      work: Reuben Riffel’s Yellow Bellied Pork
+      note:
+        en: >
+          Adapted from a recipe credited to Reuben Riffel and shared with the
+          pork belly, curry sauce, and poached apricot components.
+        fr: >
+          Adapté d’une recette créditée à Reuben Riffel, avec les éléments de
+          poitrine de porc, sauce au curry et abricots pochés.
+
+ingredients:
+  - section:
+      en: Pork Belly
+      fr: Poitrine de porc
+  - quantity: null
+    unit: null
+    item:
+      en: 1/2 deboned pork belly, fat scored finely
+      fr: 1/2 poitrine de porc désossée, gras finement quadrillé
+    scaling: linear
+  - quantity: 3
+    unit: tbsp
+    item:
+      en: coarse salt
+      fr: gros sel
+    scaling: linear
+  - quantity: 4
+    unit: each
+    item:
+      en: fresh thyme sprigs
+      fr: brins de thym frais
+    scaling: linear
+  - quantity: 1.5
+    unit: cup
+    item:
+      en: curry sauce
+      fr: sauce au curry
+    scaling: linear
+
+  - section:
+      en: Poached Apricots
+      fr: Abricots pochés
+  - quantity: 8
+    unit: each
+    item:
+      en: dried apricots
+      fr: abricots secs
+    scaling: linear
+  - quantity: 1
+    unit: cup
+    item:
+      en: water
+      fr: eau
+    scaling: linear
+  - quantity: 1
+    unit: cup
+    item:
+      en: sugar
+      fr: sucre
+    scaling: linear
+  - quantity: 2
+    unit: each
+    item:
+      en: star anise pods
+      fr: étoiles de badiane
+    scaling: linear
+  - quantity: 2
+    unit: tsp
+    item:
+      en: ground cinnamon
+      fr: cannelle moulue
+    scaling: linear
+
+  - section:
+      en: Curry Sauce
+      fr: Sauce au curry
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: vegetable oil
+      fr: huile végétale
+    scaling: linear
+  - quantity: 2
+    unit: each
+    item:
+      en: medium onions, chopped
+      fr: oignons moyens, hachés
+    scaling: linear
+  - quantity: 0.5
+    unit: cup
+    item:
+      en: white wine vinegar
+      fr: vinaigre de vin blanc
+    scaling: linear
+  - quantity: 1
+    unit: tsp
+    item:
+      en: chopped garlic
+      fr: ail haché
+    scaling: linear
+  - quantity: 1
+    unit: tsp
+    item:
+      en: chopped ginger
+      fr: gingembre haché
+    scaling: linear
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: curry powder
+      fr: poudre de curry
+    scaling: linear
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: garam masala
+      fr: garam masala
+    scaling: linear
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: turmeric
+      fr: curcuma
+    scaling: linear
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: paprika
+      fr: paprika
+    scaling: linear
+  - quantity: 3
+    unit: each
+    item:
+      en: allspice berries
+      fr: grains de quatre-épices
+    scaling: linear
+  - quantity: 2
+    unit: each
+    item:
+      en: bay leaves
+      fr: feuilles de laurier
+    scaling: linear
+  - quantity: 1
+    unit: cup
+    item:
+      en: whole peeled tomatoes
+      fr: tomates pelées entières
+    scaling: linear
+  - quantity: 1
+    unit: cup
+    item:
+      en: water
+      fr: eau
+    scaling: linear
+  - quantity: 1
+    unit: cup
+    item:
+      en: chicken stock
+      fr: bouillon de poulet
+    scaling: linear
+  - quantity: 0.5
+    unit: cup
+    item:
+      en: sugar
+      fr: sucre
+    scaling: linear
+  - quantity: 1
+    unit: tsp
+    item:
+      en: salt
+      fr: sel
+    scaling: linear
+  - quantity: 1
+    unit: tsp
+    item:
+      en: ground black pepper
+      fr: poivre noir moulu
+    scaling: linear
+
+steps:
+  - en: >
+      Rub the pork belly evenly with coarse salt, focusing on the fatty side.
+      Rub in the thyme and let cure for 30 minutes.
+    fr: >
+      Frotter uniformément la poitrine de porc avec le gros sel, surtout du côté
+      gras. Ajouter le thym en frottant et laisser saler pendant 30 minutes.
+  - en: >
+      Prepare an indirect grill or Big Green Egg at 325°F / 163°C, with a drip
+      pan below the cooking grate.
+    fr: >
+      Préparer un gril en cuisson indirecte ou un Big Green Egg à 325°F / 163°C,
+      avec une lèchefrite sous la grille.
+  - en: >
+      Dust excess salt from the pork belly. Place it fat-side up on the grate and
+      cook for about 1 hour 40 minutes, turning once halfway through.
+    fr: >
+      Retirer l’excès de sel de la poitrine. La placer côté gras vers le haut sur
+      la grille et cuire environ 1 h 40, en la retournant à mi-cuisson.
+  - en: >
+      Rest the pork for 10 minutes before slicing.
+    fr: >
+      Laisser reposer le porc 10 minutes avant de le trancher.
+  - en: >
+      For the apricots, bring the water, sugar, star anise, and cinnamon to a
+      boil. Reduce to a simmer, add the dried apricots, and poach for 2 to 3
+      minutes. Remove from the heat and strain.
+    fr: >
+      Pour les abricots, porter à ébullition l’eau, le sucre, la badiane et la
+      cannelle. Réduire à frémissement, ajouter les abricots secs et pocher 2 à
+      3 minutes. Retirer du feu et égoutter.
+  - en: >
+      For the curry sauce, heat the oil in a wide pan over medium heat. Add the
+      onions, garlic, ginger, curry powder, garam masala, turmeric, paprika,
+      allspice, and bay leaves; cook until soft and fragrant.
+    fr: >
+      Pour la sauce au curry, chauffer l’huile dans une grande poêle à feu moyen.
+      Ajouter les oignons, l’ail, le gingembre, la poudre de curry, le garam
+      masala, le curcuma, le paprika, le quatre-épices et le laurier ; cuire
+      jusqu’à ce que le mélange soit tendre et parfumé.
+  - en: >
+      Deglaze with the white wine vinegar, then add the tomatoes, water, chicken
+      stock, sugar, salt, and pepper. Simmer for 20 to 30 minutes, until thickened
+      to a gravy-like consistency.
+    fr: >
+      Déglacer avec le vinaigre de vin blanc, puis ajouter les tomates, l’eau, le
+      bouillon de poulet, le sucre, le sel et le poivre. Laisser mijoter 20 à
+      30 minutes, jusqu’à obtenir une consistance de sauce épaisse.
+  - en: >
+      Blend the curry sauce until smooth and strain if desired. Serve the sliced
+      pork belly with warm curry sauce and the poached apricots.
+    fr: >
+      Mixer la sauce au curry jusqu’à ce qu’elle soit lisse et la passer au
+      tamis si désiré. Servir la poitrine de porc tranchée avec la sauce chaude
+      et les abricots pochés.
+
+chef_note:
+  en: >
+    The curry sauce can be made ahead and reheated gently. For cleaner slices,
+    let the pork rest fully before cutting, then spoon the warm sauce over the
+    meat just before serving.
+  fr: >
+    La sauce au curry peut être préparée à l’avance et réchauffée doucement. Pour
+    des tranches plus nettes, laisser bien reposer le porc avant de le couper,
+    puis napper de sauce chaude au moment de servir.
+
+notes:
+  en: >
+    The original recipe uses a Big Green Egg, first for indirect cooking of the
+    pork and then for direct cooking of the curry sauce. A grill-safe pan or
+    stovetop pan may be used for the sauce.
+  fr: >
+    La recette originale utilise un Big Green Egg, d’abord en cuisson indirecte
+    pour le porc, puis en cuisson directe pour la sauce au curry. Une poêle
+    compatible avec le gril ou une poêle sur la cuisinière convient aussi pour
+    la sauce.
+
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: unknown
+    adaptation:
+      en: Use gluten-free chicken stock and verify spice blends.
+      fr: Utiliser un bouillon de poulet sans gluten et vérifier les mélanges d’épices.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: unknown
+    adaptation:
+      en: Check the chicken stock and spice blends.
+      fr: Vérifier le bouillon de poulet et les mélanges d’épices.
+  citrus:
+    status: free
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      Good year-round; the dried apricots and warm spices make it especially
+      appealing in cooler weather.
+    fr: >
+      Bon toute l’année ; les abricots secs et les épices chaudes le rendent
+      particulièrement agréable par temps frais.
+
+wine_pairings:
+  - wine:
+      en: Off-dry Riesling
+      fr: Riesling demi-sec
+    style: white
+    body: medium
+    region: Alsace or Germany
+    notes:
+      en: >
+        A little sweetness and bright acidity handle the curry spices, pork fat,
+        and poached apricots.
+      fr: >
+        Une légère douceur et une acidité vive accompagnent les épices du curry,
+        le gras du porc et les abricots pochés.
+  - wine:
+      en: Chenin Blanc
+      fr: Chenin blanc
+    style: white
+    body: medium
+    region: Loire Valley or South Africa
+    notes:
+      en: >
+        Chenin’s acidity, orchard-fruit character, and occasional honeyed notes
+        work well with the pork and apricot.
+      fr: >
+        L’acidité du chenin, ses notes de fruits du verger et parfois de miel
+        vont bien avec le porc et l’abricot.
+
+photos: []

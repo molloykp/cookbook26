@@ -133,7 +133,7 @@ ingredients:
       fr: côtes de porc d’environ 2,5 cm d’épaisseur
     scaling: linear
 
-  - quantity: 2-3
+  - quantity: 2.5
     unit: tbsp
     item:
       en: olive oil

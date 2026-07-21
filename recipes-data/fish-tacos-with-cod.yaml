@@ -65,7 +65,7 @@ ingredients:
     en: cayenne pepper
     fr: piment de Cayenne
   scaling: linear
-- quantity: 1 to 2
+- quantity: 1.5
   unit: tbsp
   item:
     en: canola oil
@@ -131,13 +131,13 @@ ingredients:
     en: red onion, finely diced
     fr: oignon rouge finement coupé
   scaling: linear
-- quantity: 1 to 2
+- quantity: 2
   unit: clove
   item:
     en: garlic, minced
     fr: gousses d’ail hachées
   scaling: linear
-- quantity: 0.5 to 1
+- quantity: 1
   unit: each
   item:
     en: jalapeño pepper, diced
@@ -155,7 +155,7 @@ ingredients:
     en: cilantro
     fr: coriandre
   scaling: to_taste
-- quantity: 1 to 2
+- quantity: 1.5
   unit: cup
   item:
     en: salsa

@@ -39,7 +39,7 @@ ingredients:
       fr: bœuf haché maigre, ou poulet ou dinde hachés
     scaling: linear
 
-  - quantity: 3-4
+  - quantity: 4
     unit: each
     item:
       en: Vidalia or yellow onions
@@ -60,7 +60,7 @@ ingredients:
       fr: piments forts, comme jalapeño, habanero ou serrano
     scaling: linear
 
-  - quantity: 5-6
+  - quantity: 6
     unit: cloves
     item:
       en: garlic, minced
@@ -81,7 +81,7 @@ ingredients:
       fr: tomates concassées ou broyées, boîtes de 16 oz
     scaling: linear
 
-  - quantity: 6-8
+  - quantity: 8
     unit: tbsp
     item:
       en: chili powder

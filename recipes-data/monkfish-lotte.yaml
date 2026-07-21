@@ -22,7 +22,7 @@ story:
     house.
   fr: ''
 ingredients:
-- quantity: 200 g each
+- quantity: 200
   unit: g
   item:
     en: monkfish

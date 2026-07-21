@@ -141,7 +141,7 @@ ingredients:
       fr: farine tamisée
     scaling: linear
 
-  - quantity: 3-4
+  - quantity: 3.5
     unit: cup
     item:
       en: panko breadcrumbs

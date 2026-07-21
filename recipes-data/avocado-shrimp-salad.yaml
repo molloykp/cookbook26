@@ -17,7 +17,7 @@ ingredients:
 - section:
     en: Salad
     fr: Salade
-- quantity: 4 to 5
+- quantity: 5
   unit: each
   item:
     en: avocados
@@ -29,7 +29,7 @@ ingredients:
     en: precooked shelled shrimp
     fr: crevettes cuites décortiquées
   scaling: linear
-- quantity: 2 to 3
+- quantity: 3
   unit: tbsp
   item:
     en: chives

@@ -17,7 +17,7 @@ ingredients:
 - section:
     en: Fish Marinade
     fr: Marinade du poisson
-- quantity: 150 g per person
+- quantity: 150
   unit: g
   item:
     en: salmon

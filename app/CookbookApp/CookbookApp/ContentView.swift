@@ -457,17 +457,36 @@ struct SectionBlock<Content: View>: View {
 // MARK: - Loading helpers
 
 func loadRecipes() -> [Recipe] {
+//    guard let url = Bundle.main.url(forResource: "recipes", withExtension: "json") else {
+//        print("Could not find recipes.json in app bundle.")
+//        return []
+//    }
+//
+//    do {
+//        let data = try Data(contentsOf: url)
+//        let decoder = JSONDecoder()
+//        return try decoder.decode([Recipe].self, from: data)
+//    } catch {
+//        print("Error loading recipes.json: \(error)")
+//        return []
+//    }
     guard let url = Bundle.main.url(forResource: "recipes", withExtension: "json") else {
-        print("Could not find recipes.json in app bundle.")
+        print("Could not find recipes.json in bundle")
         return []
     }
 
     do {
         let data = try Data(contentsOf: url)
-        let decoder = JSONDecoder()
-        return try decoder.decode([Recipe].self, from: data)
+        print("recipes.json bytes:", data.count)
+
+        let preview = String(data: data.prefix(500), encoding: .utf8) ?? "not utf8"
+        print("recipes.json preview:", preview)
+
+        let recipes = try JSONDecoder().decode([Recipe].self, from: data)
+        print("Decoded recipes:", recipes.count)
+        return recipes
     } catch {
-        print("Error loading recipes.json: \(error)")
+        print("Failed to load/decode recipes.json:", error)
         return []
     }
 }

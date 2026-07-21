@@ -1,0 +1,123 @@
+id: ginger-juice
+
+type: component
+chapter_id: drinks
+
+title:
+  en: Fresh Ginger Juice
+  fr: Jus de gingembre frais
+
+base_servings: 8
+
+yield:
+  en: "≈ 1/2 cup, enough for eight 1/2-ounce cocktail portions"
+  fr: "≈ 120 ml, soit environ huit portions de cocktail de 15 ml"
+time:
+  prep: 10 minutes
+  cook: 0 minutes
+  total: 10 minutes
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients: []
+  notes:
+    en: >
+      Fresh ginger is available year-round. Use firm, juicy ginger with smooth skin
+      for the best yield and strongest flavor.
+    fr: >
+      Le gingembre frais est disponible toute l’année. Utiliser du gingembre ferme
+      et juteux, à la peau lisse, pour obtenir le meilleur rendement et le goût le
+      plus intense.
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: free
+  nuts:
+    status: free
+  peanuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: free
+intro:
+  en: >
+    Fresh ginger juice gives cocktails a sharper, cleaner heat than ginger syrup.
+    It is best made in small batches, then refrigerated briefly or frozen in
+    cocktail-size cubes for longer storage.
+  fr: >
+    Le jus de gingembre frais apporte aux cocktails une chaleur plus vive et plus
+    nette qu’un sirop de gingembre. Il est préférable de le préparer en petite
+    quantité, puis de le réfrigérer brièvement ou de le congeler en glaçons de
+    format cocktail pour une conservation plus longue.
+storage:
+  en: >
+    Refrigerate in a clean, tightly covered jar for up to 2 days; shake before use.
+    Discard sooner if it smells off, ferments, bubbles, or develops mold, and
+    discard any refrigerated juice after 5 days. For longer storage, freeze in an
+    ice cube tray in 1/2-ounce portions for up to 3 months.
+  fr: >
+    Conserver au réfrigérateur dans un bocal propre et bien fermé jusqu’à 2 jours ;
+    agiter avant utilisation. Jeter plus tôt si le jus sent mauvais, fermente,
+    forme des bulles ou développe de la moisissure, et jeter tout jus réfrigéré
+    après 5 jours. Pour une conservation plus longue, congeler dans un bac à
+    glaçons en portions de 15 ml jusqu’à 3 mois.
+ingredients:
+  - quantity: 6
+    unit: oz
+    item:
+      en: fresh ginger, scrubbed and roughly chopped
+      fr: gingembre frais, brossé et grossièrement haché
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: cold water, only if needed to help blend
+      fr: eau froide, seulement si nécessaire pour aider à mixer
+    scaling: linear
+steps:
+  - en: >
+      Scrub the ginger well. Peel it only if the skin is tough, dry, or dirty.
+    fr: >
+      Bien brosser le gingembre. Le peler seulement si la peau est dure, sèche ou
+      sale.
+
+  - en: >
+      Chop the ginger into small pieces and blend until very finely broken down,
+      adding a small splash of cold water only if needed.
+    fr: >
+      Couper le gingembre en petits morceaux et mixer jusqu’à ce qu’il soit très
+      finement broyé, en ajoutant un petit trait d’eau froide seulement si
+      nécessaire.
+
+  - en: >
+      Scrape the mixture into a fine-mesh strainer, nut-milk bag, or several layers
+      of cheesecloth. Press or squeeze firmly to extract as much juice as possible.
+    fr: >
+      Verser le mélange dans une passoire fine, un sac à lait végétal ou plusieurs
+      couches d’étamine. Presser fermement pour extraire le plus de jus possible.
+
+  - en: >
+      Strain once more if you want a smoother cocktail texture, then refrigerate
+      until ready to use. Shake before measuring.
+    fr: >
+      Filtrer une deuxième fois pour une texture de cocktail plus lisse, puis
+      réfrigérer jusqu’à utilisation. Agiter avant de mesurer.
+
+  - en: >
+      To freeze, pour the juice into an ice cube tray in 1/2-ounce portions. 
+    fr: >
+      Pour congeler, verser le jus dans un bac à glaçons en portions de 15 ml.
+      
+chef_note:
+  en: >
+    A juicer gives the cleanest result. A blender works well too, but use as little
+    added water as possible so the ginger heat stays concentrated.
+  fr: >
+    Une centrifugeuse donne le résultat le plus net. Un mixeur fonctionne aussi,
+    mais il faut ajouter le moins d’eau possible pour garder la force du gingembre.
+photos: []

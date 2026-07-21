@@ -82,14 +82,15 @@ ingredients:
       en: fresh raw ginger juice
       fr: jus de gingembre frais cru
     scaling: linear
+    recipe_id: ginger-juice
 
-  - quantity: 0.5
+  - quantity: 0.25
     unit: oz
     item:
-      en: simple syrup
-      fr: sirop simple
+      en: ginger simple syrup
+      fr: sirop simple au gingembre
     scaling: linear
-
+    recipe_id: ginger-simple-syrup
   - quantity: 1
     unit: each
     item:

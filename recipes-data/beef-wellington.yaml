@@ -54,7 +54,7 @@ ingredients:
       fr: pâte feuilletée
     scaling: linear
 
-  - quantity: 8-10
+  - quantity: 9
     unit: slices
     item:
       en: Parma ham

@@ -82,14 +82,14 @@ ingredients:
       fr: longe de porc
     scaling: linear
 
-  - quantity: 2-3
+  - quantity: 2
     unit: each
     item:
       en: eggplants
       fr: aubergines
     scaling: linear
 
-  - quantity: 1-2
+  - quantity: 2
     unit: each
     item:
       en: red bell peppers
@@ -103,7 +103,7 @@ ingredients:
       fr: oignon jaune
     scaling: linear
 
-  - quantity: 20-30
+  - quantity: 25
     unit: leaves
     item:
       en: basil
@@ -138,7 +138,7 @@ ingredients:
       fr: cassonade
     scaling: linear
 
-  - quantity: 1-2
+  - quantity: 2
     unit: clove
     item:
       en: garlic, minced

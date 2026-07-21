@@ -11,31 +11,27 @@ base_servings: 16
 
 yield:
   en: >
-    About 1 cup, enough for about sixteen 1/2-ounce cocktail portions
+     ≈ 1 cup (16 1/2-ounce cocktail portions)
   fr: >
     Environ 1 tasse, soit environ seize portions de cocktail de 1/2 oz
 
 intro:
   en: >
-    This is a strong ginger syrup for cocktails, made with enough sugar, water,
-    and ginger to reliably finish at about 1 cup after steeping, blending, and
-    straining. It gives drinks both sweetness and a sharp ginger bite.
+    This is a strong ginger syrup for cocktails.
+    It gives drinks both sweetness and a sharp ginger bite.
   fr: >
-    C’est un sirop de gingembre fort pour cocktails, préparé avec assez de sucre,
-    d’eau et de gingembre pour obtenir environ 1 tasse après infusion, mixage et
-    filtration. Il apporte à la fois du sucre et une note vive de gingembre.
-
+    Il s’agit d’un sirop de gingembre fort pour les cocktails. Il apporte aux
+    boissons à la fois du sucre et une note forte de gingembre.
 storage:
   en: >
-    Refrigerate in a clean, tightly covered jar or bottle for 2 to 4 weeks. For
-    the best ginger flavor, use within 2 weeks. Discard if the syrup becomes
+    Refrigerate in a clean, tightly covered jar or bottle for 2 to 4 weeks 
+    (best is 2 weeks). Discard if the syrup becomes
     cloudy, smells off, ferments, bubbles, or develops mold.
   fr: >
-    Conserver au réfrigérateur dans un bocal ou une bouteille propre et bien fermé,
-    pendant 2 à 4 semaines. Pour une meilleure saveur de gingembre, utiliser dans
-    les 2 semaines. Jeter si le sirop devient trouble, sent mauvais, fermente,
-    forme des bulles ou développe de la moisissure.
-
+    Conservez au réfrigérateur dans un bocal ou une bouteille propre et bien
+    fermée pendant 2 à 4 semaines (le mieux est 2 semaines). Jetez le sirop
+    s’il devient trouble, sent mauvais, fermente, fait des bulles ou développe
+    de la moisissure.
 time:
   total:
     quantity: 60
@@ -78,10 +74,6 @@ seasonality:
       frais, généralement disponible toute l’année.
 
 ingredients:
-  - section:
-      en: Syrup
-      fr: Sirop
-
   - quantity: 1.5
     unit: cup
     item:
@@ -112,13 +104,14 @@ ingredients:
 
 steps:
   - en: >
-      Combine the sugar and water in a small saucepan. Warm over medium heat,
-      stirring occasionally, just until the sugar dissolves and the syrup comes
-      barely to a simmer.
+      Warm the sugar and water in a small saucepan over medium heat, 
+      stirring occasionally, until the sugar dissolves and the syrup 
+      barely simmers.
+
     fr: >
-      Mélangez le sucre et l’eau dans une petite casserole. Faites chauffer à feu
-      moyen, en remuant de temps en temps, juste jusqu’à ce que le sucre se dissolve
-      et que le sirop frémisse à peine.
+      Faites chauffer le sucre et l’eau dans une petite casserole à feu moyen,
+      en remuant de temps en temps, jusqu’à ce que le sucre se dissolve et que
+      le sirop frémisse à peine.
 
   - en: >
       Add the ginger. Simmer very gently for 5 minutes, then turn off the heat,
@@ -128,13 +121,12 @@ steps:
       éteignez le feu, couvrez et laissez infuser de 30 à 45 minutes.
 
   - en: >
-      Let the mixture cool until warm (10 minutes)rather than boiling hot. Blend briefly, about
-      10 to 20 seconds, just enough to break up the ginger and extract more flavor.
+      Let cool until warm, about 10 minutes, then blend briefly, 10 to 20 seconds, 
+      just enough to break up the ginger and extract more flavor.
     fr: >
-      Laissez le mélange refroidir jusqu’à ce qu’il soit tiède (10 minutes) plutôt
-      que brûlant. Mixez brièvement, environ 10 à 20 secondes, juste assez pour
-      briser le gingembre et extraire plus de saveur.
-
+      Laissez refroidir jusqu’à ce que le mélange soit tiède, environ 10 minutes,
+      puis mixez brièvement, de 10 à 20 secondes, juste assez pour briser le gingembre
+      et en extraire plus de saveur.
   - en: >
       Strain through a fine-mesh sieve into a clean bowl or measuring cup, pressing
       the ginger firmly to extract as much syrup as possible. For a clearer syrup,

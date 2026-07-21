@@ -41,12 +41,12 @@ ingredients:
     en: paprika
     fr: paprika
   scaling: linear
-- quantity: dash
-  unit: tsp
+- quantity: null
+  unit: null
   item:
-    en: sugar
-    fr: sucre
-  scaling: linear
+    en: sugar (as needed)
+    fr: sucre, au besoin
+  scaling: to_taste
 - quantity: 2
   unit: tbsp
   item:

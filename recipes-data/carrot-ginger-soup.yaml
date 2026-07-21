@@ -1,19 +1,20 @@
 id: carrot-ginger-soup
+
 chapter_id: soups
-chapter_order: 10
 type: food
 
 title:
   en: Carrot Ginger Coconut Soup
   fr: Soupe carotte, gingembre et lait de coco
-subtitle:
-  en: Silky, warming, and dairy-free.
-  fr: Soyeuse, réconfortante et sans produits laitiers.
+
+
 base_servings: 4
 yield:
   en: about 2 quarts
   fr: environ 2 litres
+
 prep_time: 20 minutes
+
 cook_time: 35 minutes
 dietary:
   dairy:
@@ -46,13 +47,7 @@ seasonality:
     en: Best in cool weather, when carrots are sweet and soups feel especially welcome.
     fr: Idéale par temps frais, lorsque les carottes sont sucrées et les soupes particulièrement
       réconfortantes.
-story:
-  en: >
-    This recipe began as part of our Small Plates tradition, where everyone
-    brought a small dish and paired it with a wine.
-  fr: >
-    Cette recette est née de notre tradition des petites assiettes, où chacun
-    apportait un petit plat accompagné d’un vin.
+
 tags:
 - soup
 - vegetarian
@@ -65,6 +60,7 @@ ingredients:
     fr: carottes, épluchées et coupées en rondelles
   scaling: linear
   index: carrots
+
 - quantity: 25
   unit: g
   item:
@@ -72,6 +68,7 @@ ingredients:
     fr: gingembre frais, pelé et émincé
   scaling: linear
   index: ginger
+
 - quantity: 1
   unit: medium
   item:
@@ -86,6 +83,7 @@ ingredients:
     fr: bouillon de légumes ou de volaille
   scaling: linear
   index: stock
+
 - quantity: 400
   unit: ml
   item:
@@ -93,6 +91,7 @@ ingredients:
     fr: lait de coco
   scaling: linear
   index: coconut milk
+
 - quantity: 1
   unit: tsp
   item:
@@ -100,6 +99,14 @@ ingredients:
     fr: sel kasher, plus au goût
   scaling: to_taste
   index: salt
+
+- quantity: 1
+  unit: tsp
+  item:
+    en: tumeric
+    fr: curcuma
+
+
 steps:
 - en: Warm a little oil in a heavy pot over medium heat. Add the onion and cook until
     soft but not browned.
@@ -118,7 +125,7 @@ steps:
     mixez de nouveau et rectifiez l’assaisonnement.
 notes:
   en: For the smoothest texture, cook the carrots longer than you think and blend
-    in batches if needed.
+    in batches if needed.  Baby 
   fr: Pour une texture parfaitement lisse, prolongez la cuisson des carottes et mixez
     en plusieurs fois si nécessaire.
 wine_pairings:

@@ -81,28 +81,28 @@ ingredients:
       en: Formula
       fr: Formule
 
-  - quantity: X
+  - quantity: 4
     unit: cup
     item:
       en: water
       fr: eau
     scaling: linear
 
-  - quantity: X
+  - quantity: 4
     unit: tbsp
     item:
       en: kosher salt
       fr: sel kasher
     scaling: linear
 
-  - quantity: X
+  - quantity: 4
     unit: tbsp
     item:
       en: olive oil
       fr: huile d’olive
     scaling: linear
 
-  - quantity: X
+  - quantity: 4
     unit: tsp
     item:
       en: acid, such as vinegar, lemon juice, or pineapple juice

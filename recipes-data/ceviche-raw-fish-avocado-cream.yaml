@@ -71,7 +71,7 @@ ingredients:
     en: shallots
     fr: échalotes
   scaling: linear
-- quantity: 3 to 4
+- quantity: 3
   unit: tbsp
   item:
     en: olive oil

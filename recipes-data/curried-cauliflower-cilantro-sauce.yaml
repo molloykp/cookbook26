@@ -83,7 +83,7 @@ ingredients:
     en: Greek yogurt
     fr: yaourt grec
   scaling: linear
-- quantity: 1/4-1/2
+- quantity: 0.5
   unit: cup
   item:
     en: Thai sweet chili sauce

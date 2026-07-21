@@ -67,7 +67,7 @@ story:
     pouvoir être partagée avec plus de monde.
 
 ingredients:
-  - quantity: 1-1.25
+  - quantity: 1
     unit: lb
     item:
       en: pork tenderloin

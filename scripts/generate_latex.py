@@ -70,14 +70,19 @@ GENERATED_CHAPTERS_DIR = GENERATED_DIR / "chapters"
 LANG = "en"
 
 
-def localized(value: Any, lang: str = LANG, fallback: str = "en") -> str:
-    """Return localized text from either a string or {en, fr} mapping."""
+def localized(value: Any, lang: str | None = None, fallback: str = "en") -> str:
+    """Return localized text from either a string or {en, fr} mapping.
+
+    Important: the default language must be read at call time, not function
+    definition time. This lets --lang fr actually affect all later rendering.
+    """
+    active_lang = LANG if lang is None else lang
     if value is None:
         return ""
     if isinstance(value, str):
         return value
     if isinstance(value, dict):
-        selected = value.get(lang) or value.get(fallback)
+        selected = value.get(active_lang) or value.get(fallback)
         if selected is None:
             for v in value.values():
                 if isinstance(v, str) and v.strip():
@@ -281,6 +286,128 @@ def format_quantity(q: Any) -> str:
     return str(q)
 
 
+G_PER_OZ = 28.349523125
+G_PER_LB = 453.59237
+ML_PER_FL_OZ = 29.5735295625
+ML_PER_CUP = 236.5882365
+
+
+def _clean_number(value: float, max_decimals: int = 2) -> str:
+    """Format a number without unnecessary trailing zeroes."""
+    if abs(value - round(value)) < 1e-9:
+        return str(int(round(value)))
+    return f"{value:.{max_decimals}f}".rstrip("0").rstrip(".")
+
+
+def _mixed_fraction(value: float, denominator: int = 4) -> str:
+    """Return a practical mixed fraction such as 1 1/2 or 3/4."""
+    from fractions import Fraction
+
+    whole = int(value)
+    frac = value - whole
+    n = round(frac * denominator)
+
+    if n == 0:
+        return str(whole)
+    if n == denominator:
+        return str(whole + 1)
+
+    f = Fraction(n, denominator)
+    if whole == 0:
+        return f"{f.numerator}/{f.denominator}"
+    return f"{whole} {f.numerator}/{f.denominator}"
+
+
+def format_amount_for_book(quantity: Any, unit: Any) -> str:
+    """Format an ingredient amount for the printed book.
+
+    YAML stays canonical and machine-readable. The printed book changes display
+    by language:
+
+      - English: metric weights/volumes render as US first with metric in parens.
+        Example: 900 g -> 2 lb (900 g)
+      - French: metric weights/volumes render as metric only.
+        Example: 900 g -> 900 g
+
+    This function only formats the amount. The ingredient name is appended later.
+    """
+    if quantity is None:
+        return ""
+
+    unit_s = "" if unit is None else str(unit).strip()
+    unit_l = unit_s.lower()
+
+    if unit_l in {"to_taste", "to taste"}:
+        return ""
+
+    try:
+        q = float(quantity)
+        numeric = True
+    except (TypeError, ValueError):
+        numeric = False
+
+    if not numeric:
+        return f"{quantity} {unit_s}".strip()
+
+    # Metric weights.
+    if unit_l in {"g", "gram", "grams", "gramme", "grammes", "kg", "kilogram", "kilograms", "kilogramme", "kilogrammes"}:
+        grams = q * 1000 if unit_l in {"kg", "kilogram", "kilograms", "kilogramme", "kilogrammes"} else q
+
+        if LANG == "fr":
+            # French book: metric only. Keep grams unless clean kilograms.
+            if grams >= 1000 and abs((grams / 1000) - round(grams / 1000)) < 1e-9:
+                return f"{_clean_number(grams / 1000)} kg"
+            return f"{_clean_number(grams)} g"
+
+        # English book: US first, metric in parentheses.
+        lb = grams / G_PER_LB
+        oz = grams / G_PER_OZ
+
+        if lb >= 0.75:
+            nearest_int = round(lb)
+            # Snap very-close values, e.g. 900 g -> 1.98 lb -> 2 lb.
+            if abs(lb - nearest_int) <= 0.06:
+                us = f"{nearest_int} lb"
+            else:
+                us = f"{_mixed_fraction(lb, denominator=4)} lb"
+            return f"{us} ({_clean_number(grams)} g)"
+
+        nearest_oz = round(oz)
+        if abs(oz - nearest_oz) <= 0.08:
+            us = f"{nearest_oz} oz"
+        else:
+            us = f"{_clean_number(oz, 1)} oz"
+        return f"{us} ({_clean_number(grams)} g)"
+
+    # Metric volumes.
+    if unit_l in {"ml", "milliliter", "milliliters", "millilitre", "millilitres", "l", "liter", "liters", "litre", "litres"}:
+        ml = q * 1000 if unit_l in {"l", "liter", "liters", "litre", "litres"} else q
+
+        if LANG == "fr":
+            if ml >= 1000 and abs((ml / 1000) - round(ml / 1000)) < 1e-9:
+                return f"{_clean_number(ml / 1000)} l"
+            return f"{_clean_number(ml)} ml"
+
+        cups = ml / ML_PER_CUP
+        fl_oz = ml / ML_PER_FL_OZ
+
+        if cups >= 0.25:
+            # Readable cookbook rounding for larger liquid amounts.
+            return f"{_mixed_fraction(cups, denominator=4)} cup ({_clean_number(ml)} ml)"
+
+        # Cocktail/small liquid amounts.
+        return f"{_clean_number(fl_oz, 2)} oz ({_clean_number(ml)} ml)"
+
+    # Countable items.
+    if unit_l == "each":
+        return format_quantity(quantity)
+
+    # Existing US/customary/kitchen units stay as written.
+    if unit_s:
+        return f"{format_quantity(quantity)} {unit_s}"
+    return format_quantity(quantity)
+
+
 def ingredient_line(item: dict[str, Any]) -> str:
     """Return the rendered LaTeX text for one ingredient row.
 
@@ -311,10 +438,9 @@ def ingredient_line(item: dict[str, Any]) -> str:
     else:
         name = tex_escape(raw_name)
 
-    if qty and unit and unit != "each":
-        return f"{tex_escape(qty)} {tex_escape(unit)} {name}"
-    if qty:
-        return f"{tex_escape(qty)} {name}"
+    amount = format_amount_for_book(item.get("quantity"), item.get("unit"))
+    if amount:
+        return f"{tex_escape(amount)} {name}"
     return name
 
 
@@ -573,7 +699,8 @@ def emit_compact_metadata(recipe: dict[str, Any]) -> list[str]:
     if yld:
         parts.append(yld)
     elif base_servings is not None:
-        parts.append(f"Serves {format_quantity(base_servings)}")
+        label = "Pour" if LANG == "fr" else "Serves"
+        parts.append(f"{label} {format_quantity(base_servings)}")
 
     parts.extend(metadata_time_parts(recipe))
     parts.extend(seasonality_parts(recipe))

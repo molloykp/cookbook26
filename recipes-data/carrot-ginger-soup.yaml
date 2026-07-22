@@ -10,8 +10,8 @@ title:
 
 base_servings: 4
 yield:
-  en: about 2 quarts
-  fr: environ 2 litres
+  en: about 1 quarts
+  fr: environ 1 litre
 
 prep_time: 20 minutes
 
@@ -28,7 +28,7 @@ dietary:
   soy:
     status: free
   citrus:
-    status: free
+    status: adaptable
 seasonality:
   best_months:
   - 10
@@ -53,39 +53,68 @@ tags:
 - vegetarian
 - make-ahead
 ingredients:
-- quantity: 900
-  unit: g
+- quantity: 1.5
+  unit: lb
   item:
-    en: carrots, peeled and sliced
-    fr: carottes, épluchées et coupées en rondelles
+    en: carrots
+    fr: carottes
   scaling: linear
   index: carrots
+  preparation:
+      en: peeled and thinly sliced
+      fr: épluchées et coupées en rondelles
 
-- quantity: 25
+- quantity: 2
+  unit: tbsp
+  item:
+    en: olive oil
+    fr: huile d’olive
+  scaling: to_taste
+
+
+- quantity: 20
   unit: g
   item:
-    en: fresh ginger, peeled and sliced
-    fr: gingembre frais, pelé et émincé
+    en: ginger
+    fr: gingembre frais
   scaling: linear
   index: ginger
+  preparation:
+    en: peeled and thinly sliced
+    fr: épluchées et coupées en rondelles
 
 - quantity: 1
   unit: medium
   item:
-    en: yellow onion, sliced
-    fr: oignon jaune, émincé
-  scaling: linear
+    en: yellow onion
+    fr: oignon jaune
+  scaling: linear 
   index: onion
-- quantity: 700
-  unit: ml
+  preparation:
+    en: thinly sliced
+    fr: émincé
+
+- quantity: 2
+  unit: clove
   item:
-    en: vegetable or chicken stock
-    fr: bouillon de légumes ou de volaille
+    en: garlic
+    fr: ail
+  scaling: linear
+  index: garlic
+  preparation:
+    en: minced
+    fr: FILL
+
+- quantity: 4
+  unit: cups
+  item:
+    en: chicken stock
+    fr: bouillon de volaille
   scaling: linear
   index: stock
 
-- quantity: 400
-  unit: ml
+- quantity: 8
+  unit: oz
   item:
     en: coconut milk
     fr: lait de coco
@@ -116,39 +145,66 @@ steps:
   fr: Ajoutez les carottes et le gingembre, salez légèrement, puis mélangez pendant
     deux minutes.
 - en: Add the stock, bring to a simmer, and cook until the carrots are completely
-    tender.
+    tender.  25 to 35 minutes.
   fr: Ajoutez le bouillon, portez à frémissement et laissez cuire jusqu’à ce que les
-    carottes soient parfaitement tendres.
+    carottes soient parfaitement tendres. 25 à 35 minutes.
 - en: Blend until very smooth. Add the coconut milk near the end and blend again.
     Adjust seasoning.
   fr: Mixez jusqu’à obtenir une texture très lisse. Ajoutez le lait de coco à la fin,
     mixez de nouveau et rectifiez l’assaisonnement.
-notes:
-  en: For the smoothest texture, cook the carrots longer than you think and blend
-    in batches if needed.  Baby 
-  fr: Pour une texture parfaitement lisse, prolongez la cuisson des carottes et mixez
-    en plusieurs fois si nécessaire.
+
+
 wine_pairings:
-- wine:
-    en: Viognier or white Rhône blend
-    fr: Viognier ou assemblage blanc du Rhône
-  style: white
-  region: Rhône Valley
-  notes:
-    en: Look for a medium-bodied white with stone-fruit aroma and enough texture to
-      echo the coconut milk without fighting the ginger.
-    fr: Choisissez un blanc de corps moyen, aux arômes de fruits à noyau, avec assez
-      de texture pour accompagner le lait de coco sans heurter le gingembre.
-- wine:
-    en: Off-dry Chenin Blanc
-    fr: Chenin blanc demi-sec
-  style: white
-  region: Loire Valley
-  notes:
-    en: A barely off-dry Chenin can handle the ginger and the natural sweetness of
-      the carrots.
-    fr: Un Chenin légèrement demi-sec accompagne bien le gingembre et la douceur naturelle
-      des carottes.
+  - wine:
+      en: Off-dry Riesling
+      fr: Riesling légèrement demi-sec
+    style: white
+    body: light
+    notes:
+      en: >
+        The wine’s bright acidity refreshes the palate after the coconut milk,
+        while a small amount of residual sweetness softens the ginger and
+        complements the natural sweetness of the carrots. This is particularly
+        well suited to the soup when served cold, but also works when it is hot.
+      fr: >
+        L’acidité vive du vin rafraîchit le palais après le lait de coco, tandis
+        qu’une légère douceur adoucit le gingembre et accompagne la douceur
+        naturelle des carottes. Cet accord convient particulièrement bien à la
+        soupe froide, mais fonctionne également lorsqu’elle est servie chaude.
+
+  - wine:
+      en: Vouvray demi-sec or other off-dry Chenin Blanc
+      fr: Vouvray demi-sec ou autre Chenin blanc légèrement demi-sec
+    style: white
+    body: medium
+    notes:
+      en: >
+        Chenin Blanc combines sufficient acidity for the coconut milk with
+        enough texture and gentle sweetness to accommodate the carrots and
+        ginger. It works with either the cold or hot version of the soup.
+      fr: >
+        Le Chenin blanc associe une acidité suffisante pour équilibrer le lait
+        de coco à une texture et une douceur délicates qui accompagnent les
+        carottes et le gingembre. Il convient à la soupe aussi bien froide que
+        chaude.
+
+  - wine:
+      en: Viognier
+      fr: Viognier
+    style: white
+    body: medium
+    notes:
+      en: >
+        A fresh, unoaked Viognier can accompany the soup when served hot,
+        particularly when the ginger is moderate. Its peach and apricot aromas
+        echo the sweetness of the carrots, but rich, low-acid, or high-alcohol
+        examples may make the pairing feel heavy.
+      fr: >
+        Un Viognier frais et non boisé peut accompagner la soupe chaude,
+        particulièrement lorsque le gingembre reste modéré. Ses arômes de pêche
+        et d’abricot rappellent la douceur des carottes, mais les versions riches,
+        peu acides ou fortement alcoolisées risquent d’alourdir l’accord.
+
 photos:
 - role: hero
   path: images/recipes/carrot-ginger-soup.jpg

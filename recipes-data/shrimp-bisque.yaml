@@ -2,7 +2,7 @@ id: shrimp-bisque
 
 type: food
 chapter_id: soups
-chapter_order: 190
+
 
 title:
   en: Shrimp Bisque
@@ -135,9 +135,12 @@ ingredients:
   - quantity: 2
     unit: each
     item:
-      en: carrots, cut into large chunks
-      fr: carottes, coupées en gros morceaux
+      en: carrots
+      fr: carottes
     scaling: linear
+    preparation:
+      en: cut into large chunks
+      fr: coupées en gros morceaux
 
   - quantity: 3
     unit: sprig

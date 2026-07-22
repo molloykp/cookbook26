@@ -1,8 +1,7 @@
 id: celery-root-puree
 
 type: food
-chapter_id: sauces-condiments-rubs
-chapter_order: 70
+chapter_id: sides
 
 needs_review: false
 

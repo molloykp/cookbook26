@@ -13,10 +13,16 @@ yield:
   en: "≈ 1/2 cup, enough for eight 1/2-ounce cocktail portions"
   fr: "≈ 120 ml, soit environ huit portions de cocktail de 15 ml"
 time:
-  prep: 10 minutes
-  cook: 0 minutes
-  total: 10 minutes
+  prep:
+    quantity: 10
+    unit: minutes
+  cook:
+    quantity: 0
+    unit: minutes
+  total:
 
+    quantity: 10
+    unit: minutes
 seasonality:
   availability: year_round
   best_seasons: []
@@ -112,7 +118,7 @@ steps:
       To freeze, pour the juice into an ice cube tray in 1/2-ounce portions. 
     fr: >
       Pour congeler, verser le jus dans un bac à glaçons en portions de 15 ml.
-      
+
 chef_note:
   en: >
     A juicer gives the cleanest result. A blender works well too, but use as little

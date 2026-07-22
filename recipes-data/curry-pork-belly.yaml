@@ -7,7 +7,7 @@ title:
   en: Pork Belly with Curry Sauce and Poached Apricots
   fr: Poitrine de porc au curry et abricots pochés
 
-base_servings: 6
+base_servings: 4
 
 yield:
   en: "Serves 4 to 6"
@@ -52,12 +52,15 @@ ingredients:
   - section:
       en: Pork Belly
       fr: Poitrine de porc
-  - quantity: null
-    unit: null
+  - quantity: 4
+    unit: lbs
     item:
-      en: 1/2 deboned pork belly, fat scored finely
+      en: pork belly 
       fr: 1/2 poitrine de porc désossée, gras finement quadrillé
     scaling: linear
+    preparation:
+      en: buy deboned and score the fat cap
+      fr: FILL
   - quantity: 3
     unit: tbsp
     item:

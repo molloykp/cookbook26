@@ -409,7 +409,7 @@ def format_amount_for_book(quantity: Any, unit: Any) -> str:
 
 
 def ingredient_line(item: dict[str, Any]) -> str:
-    """Return the rendered LaTeX text for one ingredient row.
+    r"""Return the rendered LaTeX text for one ingredient row.
 
     If the ingredient has `recipe_id`, the ingredient name is turned into an
     inline recipe hyperlink. This is intended for components such as simple
@@ -431,12 +431,19 @@ def ingredient_line(item: dict[str, Any]) -> str:
     qty = format_quantity(item.get("quantity"))
     unit = item.get("unit", "") or ""
     raw_name = localized(item.get("item"))
+    preparation = localized(item.get("preparation")).strip()
 
     recipe_id = item.get("recipe_id") or item.get("recipe_link")
     if recipe_id:
         name = rf"\recipelink{{{tex_escape(str(recipe_id))}}}{{{tex_escape(raw_name)}}}"
     else:
         name = tex_escape(raw_name)
+
+    # Keep the canonical ingredient name separate in YAML so the app can match
+    # pantry and shopping-list entries reliably, but render the preparation as
+    # normal cookbook prose (for example, "1 shallot, chopped").
+    if preparation:
+        name = f"{name}, {tex_escape(preparation)}"
 
     amount = format_amount_for_book(item.get("quantity"), item.get("unit"))
     if amount:
@@ -519,20 +526,149 @@ def emit_photos(recipe: dict[str, Any]) -> list[str]:
     return lines
 
 
+def _time_number(value: Any) -> float | None:
+    """Return a numeric time value, or None if it cannot be interpreted."""
+    if isinstance(value, bool) or value is None:
+        return None
+    if isinstance(value, (int, float)):
+        return float(value)
+    try:
+        return float(str(value).strip())
+    except (TypeError, ValueError):
+        return None
+
+
+def _compact_time_number(value: float) -> str:
+    """Format time numbers without distracting trailing zeroes."""
+    if abs(value - round(value)) < 1e-9:
+        return str(int(round(value)))
+    return f"{value:.2f}".rstrip("0").rstrip(".")
+
+
+def _normalize_time_unit(unit: Any, lang: str | None = None) -> str:
+    """Return a short display unit for metadata lines."""
+    active_lang = LANG if lang is None else lang
+    u = str(unit or "").strip().lower()
+    if u in {"minute", "minutes", "min", "mins"}:
+        return "min"
+    if u in {"hour", "hours", "hr", "hrs"}:
+        return "h" if active_lang == "fr" else "hr"
+    return str(unit or "").strip()
+
+
+def _format_single_time(quantity: Any, unit: Any) -> str:
+    """Format a single time amount for compact recipe metadata."""
+    q = _time_number(quantity)
+    if q is None:
+        return ""
+    unit_s = str(unit or "").strip().lower()
+
+    # Turn 195 minutes into 3 hr 15 min so long totals remain readable.
+    if unit_s in {"minute", "minutes", "min", "mins"} and q >= 60 and abs(q - round(q)) < 1e-9:
+        total = int(round(q))
+        hours, minutes = divmod(total, 60)
+        hour_unit = "h" if LANG == "fr" else "hr"
+        if minutes == 0:
+            return f"{hours} {hour_unit}"
+        return f"{hours} {hour_unit} {minutes} min"
+
+    return f"{_compact_time_number(q)} {_normalize_time_unit(unit_s)}".strip()
+
+
+def format_time_amount(value: Any) -> str:
+    """Format a time object for the PDF.
+
+    Supported schema:
+
+      total:
+        quantity: 45
+        unit: minutes
+
+      cook:
+        min_quantity: 45
+        max_quantity: 60
+        unit: minutes
+
+    This also tolerates older string forms such as "45 minutes" so the generator
+    is forgiving while the YAML is being cleaned up.
+    """
+    if isinstance(value, str):
+        parsed = parse_time_amount(value)
+        if parsed:
+            return format_time_amount(parsed)
+        return value
+
+    if not isinstance(value, dict):
+        return ""
+
+    unit = value.get("unit")
+    q = value.get("quantity")
+    min_q = value.get("min_quantity")
+    max_q = value.get("max_quantity")
+
+    if min_q is not None and max_q is not None:
+        start = _format_single_time(min_q, unit)
+        end = _format_single_time(max_q, unit)
+        if start and end:
+            # Avoid repeating unit when both endpoints use the same simple unit:
+            # 45 min–60 min becomes 45–60 min.
+            simple_unit = _normalize_time_unit(unit)
+            start_num = _time_number(min_q)
+            end_num = _time_number(max_q)
+            if start_num is not None and end_num is not None and simple_unit:
+                return f"{_compact_time_number(start_num)}–{_compact_time_number(end_num)} {simple_unit}"
+            return f"{start}–{end}"
+
+    if q is not None:
+        return _format_single_time(q, unit)
+
+    return ""
+
+
+def parse_time_amount(value: str) -> dict[str, Any] | None:
+    """Parse common old YAML time strings into the structured schema."""
+    raw = str(value).strip()
+    if not raw:
+        return None
+    x = raw.lower().replace("–", "-").replace("—", "-")
+    unit_re = r"(minutes?|mins?|min|hours?|hrs?|hr)"
+
+    m = re.fullmatch(r"\s*([0-9]+(?:\.[0-9]+)?)\s*(?:-|to|à)\s*([0-9]+(?:\.[0-9]+)?)\s*" + unit_re + r"\s*", x)
+    if m:
+        unit = m.group(3)
+        unit = "hours" if unit.startswith(("hour", "hr")) else "minutes"
+        return {"min_quantity": float(m.group(1)), "max_quantity": float(m.group(2)), "unit": unit}
+
+    m = re.fullmatch(r"\s*([0-9]+(?:\.[0-9]+)?)\s*" + unit_re + r"\s*", x)
+    if m:
+        unit = m.group(2)
+        unit = "hours" if unit.startswith(("hour", "hr")) else "minutes"
+        return {"quantity": float(m.group(1)), "unit": unit}
+
+    m = re.fullmatch(r"\s*([0-9]+(?:\.[0-9]+)?)\s*(hours?|hrs?|hr)\s+([0-9]+(?:\.[0-9]+)?)\s*(minutes?|mins?|min)\s*", x)
+    if m:
+        total_minutes = float(m.group(1)) * 60 + float(m.group(3))
+        return {"quantity": total_minutes, "unit": "minutes"}
+
+    return None
+
+
 def metadata_time_parts(recipe: dict[str, Any]) -> list[str]:
     """Return compact time metadata pieces for the recipe header line."""
     time = recipe.get("time") or {}
     if not isinstance(time, dict) or not time:
         return []
 
-    # Keep the labels short so the whole practical metadata area is more likely
-    # to stay on one line in the PDF.
-    labels = [("Total", "total"), ("Prep", "prep"), ("Cook", "cook"), ("Inactive", "inactive")]
+    if LANG == "fr":
+        labels = [("Total", "total"), ("Prépa", "prep"), ("Cuisson", "cook"), ("Repos", "inactive")]
+    else:
+        labels = [("Total", "total"), ("Prep", "prep"), ("Cook", "cook"), ("Inactive", "inactive")]
+
     parts: list[str] = []
     for label, key in labels:
-        amt = time.get(key)
-        if isinstance(amt, dict) and amt.get("quantity") is not None and amt.get("unit"):
-            parts.append(f"{label} {format_quantity(amt['quantity'])} {amt['unit']}")
+        rendered = format_time_amount(time.get(key))
+        if rendered:
+            parts.append(f"{label} {rendered}")
     return parts
 
 

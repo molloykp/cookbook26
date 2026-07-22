@@ -1,0 +1,101 @@
+id: vinegar-bbq-sauce
+
+type: sauce
+chapter_id: sauces-condiments-rubs
+
+title:
+  en: Vinegar BBQ Sauce
+  fr: Sauce barbecue au vinaigre
+
+base_servings: null
+
+yield:
+  quantity: cups
+  unit:
+    en: 2
+    fr: 2
+
+times:
+  prep:
+    quantity: 5
+    unit: minutes
+  cook:
+    quantity: 10
+    unit: minutes
+  total:
+    quantity: 30
+    unit: minutes
+
+ingredients:
+  - quantity: 1.5
+    unit: cup
+    item:
+      en: apple cider vinegar
+      fr: vinaigre de cidre de pomme
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: sugar
+      fr: sucre
+    scaling: linear
+
+  - quantity: 1
+    unit: tsp
+    item:
+      en: tabasco
+      fr: tabasco
+    scaling: linear
+
+  - quantity: 0.5
+    unit: tsp
+    item:
+      en: red pepper flakes
+      fr: flocons de piment rouge
+    scaling: linear
+
+  - quantity: null
+    unit: taste
+    item:
+      en: salt
+      fr: sel
+
+  - quantity: null
+    unit: taste
+    item:
+      en: pepper
+      fr: poirve
+  
+steps:
+  - en: >
+      Combine everything small pot and bring to gentle simmer. Hold
+      for 10 minutes stirring occasionally to combine ingredients. 
+    fr: >
+      Mélangez tous les ingrédients dans une petite casserole et portez à léger frémissement. 
+      Laissez frémir pendant 10 minutes, en remuant de temps en temps.
+  - en: >
+      Let it cool and store in the refrigerator.  
+    fr: >
+      Laissez refroidir, puis conservez au réfrigérateur.
+
+chef_note:
+  en: >
+    Remove from fridge 1 hour before serving.
+  fr: >
+    Sortez du réfrigérateur une heure avant de servir.
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: free
+
+photos: []

@@ -2,7 +2,6 @@ id: korean-pork-bulgogi
 
 type: food
 chapter_id: pork
-chapter_order: 20
 
 title:
   en: Korean Pork Bulgogi
@@ -18,7 +17,8 @@ time:
     quantity: 15
     unit: minute
   inactive:
-    quantity: 6-8
+    min_quantity: 6
+    max_quantity: 8
     unit: hour
   cook:
     quantity: 15
@@ -77,16 +77,22 @@ ingredients:
   - quantity: 0.25
     unit: each
     item:
-      en: Asian pear, grated
-      fr: poire asiatique, râpée
+      en: Asian pear
+      fr: poire asiatique
     scaling: linear
+    preparation:
+    en: grated
+    fr: râpée
 
   - quantity: 1
     unit: clove
     item:
-      en: garlic, grated
-      fr: gousse d’ail, râpée
+      en: garlic
+      fr: gousse d’ail
     scaling: linear
+    preparation:
+      en: grated
+      fr: râpée
 
   - quantity: 2
     unit: tbsp
@@ -108,6 +114,9 @@ ingredients:
       en: fresh ginger, peeled and grated
       fr: gingembre frais, pelé et râpé
     scaling: linear
+    preparation:
+      en: peeled and grated
+      fr: FILL
 
   - quantity: 1
     unit: tbsp

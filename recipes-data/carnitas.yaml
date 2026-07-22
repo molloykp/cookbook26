@@ -1,8 +1,12 @@
 id: carnitas
 
 type: food
+features:
+  - slow_cooker
+  - make_ahead
+  - weekly_fridge
+  - freezer_friendly
 chapter_id: pork
-chapter_order: 30
 
 title:
   en: Carnitas
@@ -18,9 +22,9 @@ time:
     quantity: 15
     unit: minute
   cook:
-    quantity: 6-8
+    min_quantity: 6
+    max_quantity: 8
     unit: hour
-
 seasonality:
   availability: year_round
   best_seasons: []
@@ -140,7 +144,7 @@ ingredients:
       fr: poivre noir
     scaling: linear
 
-  - quantity: null
+  - quantity:
     unit: to_taste
     item:
       en: olive oil, for finishing

@@ -116,8 +116,11 @@ ingredients:
 - quantity: 0.7
   unit: cup
   item:
-    en: diced grape tomatoes
-    fr: tomates raisins en dés
+    en: grape tomatoes
+    fr: tomates raisins
+  preparation:
+    en: diced
+    fr: FILL
   scaling: linear
 - quantity: 0.5
   unit: tsp

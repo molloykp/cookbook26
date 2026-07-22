@@ -21,9 +21,9 @@ time:
     quantity: 10
     unit: minute
   inactive:
-    quantity: 4-6
+    min_quantity: 4
+    max_quantity: 6
     unit: hour
-
 seasonality:
   availability: year_round
   best_seasons: []
@@ -105,16 +105,12 @@ ingredients:
   - quantity: 4
     unit: tsp
     item:
-      en: acid, such as vinegar, lemon juice, or pineapple juice
-      fr: acide, comme vinaigre, jus de citron ou jus d’ananas
+      en: lemon juice
+      fr: jus de citron
     scaling: linear
-
-  - quantity: null
-    unit: to_taste
-    item:
-      en: optional flavoring, such as soy sauce
-      fr: aromate optionnel, comme sauce soja
-    scaling: to_taste
+    notes:
+      en: vinegar will also work as a sub
+      fr: FILL
 
 steps:
   - en: >

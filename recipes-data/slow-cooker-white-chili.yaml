@@ -1,7 +1,11 @@
 id: slow-cooker-white-chili
 type: food
+features:
+  - slow_cooker
+  - make_ahead
+  - weekly_fridge
 chapter_id: soups
-chapter_order: 70
+
 title:
   en: Slow Cooker White Chili
   fr: Chili blanc à la mijoteuse
@@ -128,9 +132,12 @@ ingredients:
 - quantity: null
   unit: to_taste
   item:
-    en: chopped green onions
+    en: scallions
     fr: oignons verts hachés
   scaling: to_taste
+  preparation:
+    en: chopped
+    fr: FILL
 - quantity: null
   unit: to_taste
   item:

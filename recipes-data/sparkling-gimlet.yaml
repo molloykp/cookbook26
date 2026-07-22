@@ -1,11 +1,11 @@
-id: gimlet
+id: sparkling-gimlet
 
 type: drink
 chapter_id: drinks
 
 title:
-  en: Gimlet
-  fr: Gimlet
+  en: Sparkling Gimlet
+  fr: Gimlet pétillant
 
 aliases:
   - en: Elderflower Gimlet
@@ -45,13 +45,22 @@ ingredients:
       fr: jus de citron vert frais
     scaling: linear
 
-  - quantity: 0.5
+  - quantity: 0.25
     unit: oz
     item:
       en: simple syrup
       fr: sirop simple
     scaling: linear
     recipe_id: simple-syrup
+
+  - quantity: 1.75
+    unit: oz
+    item:
+      en: sparkling water
+      fr: sirop simple
+    scaling: linear
+    recipe_id: simple-syrup
+
 
 steps:
   - en: >

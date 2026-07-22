@@ -7,118 +7,126 @@ title:
   fr: Chou-fleur au curry avec sauce à la coriandre
 base_servings: 4
 time:
-  prep: 40 minutes
-  cook: 30 minutes
-  total: 40 minutes
-  need_to_start: 40 minutes
+  prep:
+    quantity: 40
+    unit: minutes
+  cook:
+    quantity: 30
+    unit: minutes
+  total:
+    quantity: 40
+    unit: minutes
+  need_to_start:
+    quantity: 40
+    unit: minutes
 story:
-  en: A vegetarian bowl built around roasted curried cauliflower, brown rice, poblano peppers,
-    yogurt-cilantro sauce, sweet chili sauce, and crispy onions.
+  en: A vegetarian bowl built around roasted curried cauliflower, brown rice, poblano 
+    peppers, yogurt-cilantro sauce, sweet chili sauce, and crispy onions.
 chef_note:
-  en: Roast the cauliflower at high heat so it gets color before it softens completely. The
-    contrast between warm curry, cool yogurt sauce, and crispy onions is the point of the
-    dish.
+  en: Roast the cauliflower at high heat so it gets color before it softens completely. 
+    The contrast between warm curry, cool yogurt sauce, and crispy onions is the point 
+    of the dish.
 ingredients:
-- section:
-    en: Bowl
-- quantity: 2
-  unit: each
-  item:
-    en: cauliflower heads
-    fr: choux-fleurs
-  scaling: linear
-- quantity: 1.5
-  unit: cup
-  item:
-    en: brown rice
-    fr: riz brun
-  scaling: linear
-- quantity: 2
-  unit: each
-  item:
-    en: poblano peppers
-    fr: piments poblano
-  scaling: linear
-- quantity: 2
-  unit: clove
-  item:
-    en: garlic
-    fr: ail
-  scaling: linear
-- quantity: 1.5
-  unit: tbsp
-  item:
-    en: curry powder
-    fr: poudre de curry
-  scaling: linear
-- quantity: null
-  unit: to_taste
-  item:
-    en: olive oil
-    fr: huile d’olive
-  scaling: to_taste
-- quantity: null
-  unit: to_taste
-  item:
-    en: kosher salt
-    fr: gros sel
-  scaling: to_taste
-- quantity: null
-  unit: to_taste
-  item:
-    en: black pepper
-    fr: poivre noir
-  scaling: to_taste
-- section:
-    en: Sauce and Finish
-- quantity: 0.3333333333333333
-  unit: cup
-  item:
-    en: cilantro sauce
-    fr: sauce à la coriandre
-  scaling: linear
-- quantity: 0.5
-  unit: cup
-  item:
-    en: Greek yogurt
-    fr: yaourt grec
-  scaling: linear
-- quantity: 0.5
-  unit: cup
-  item:
-    en: Thai sweet chili sauce
-    fr: sauce chili douce thaïlandaise
-  scaling: linear
-- quantity: 0.5
-  unit: cup
-  item:
-    en: crispy onions
-    fr: oignons croustillants
-  scaling: linear
-- quantity: null
-  unit: to_taste
-  item:
-    en: cilantro leaves, for garnish
-    fr: feuilles de coriandre, pour garnir
-  scaling: to_taste
+  - section:
+      en: Bowl
+  - quantity: 2
+    unit: heads
+    item:
+      en: cauliflower
+      fr: choux-fleurs
+    scaling: linear
+  - quantity: 1.5
+    unit: cup
+    item:
+      en: brown rice
+      fr: riz brun
+    scaling: linear
+  - quantity: 2
+    unit: each
+    item:
+      en: poblano peppers
+      fr: piments poblano
+    scaling: linear
+  - quantity: 2
+    unit: clove
+    item:
+      en: garlic
+      fr: ail
+    scaling: linear
+  - quantity: 1.5
+    unit: tbsp
+    item:
+      en: curry powder
+      fr: poudre de curry
+    scaling: linear
+  - quantity:
+    unit: to_taste
+    item:
+      en: olive oil
+      fr: huile d’olive
+    scaling: to_taste
+  - quantity:
+    unit: to_taste
+    item:
+      en: kosher salt
+      fr: gros sel
+    scaling: to_taste
+  - quantity:
+    unit: to_taste
+    item:
+      en: black pepper
+      fr: poivre noir
+    scaling: to_taste
+  - section:
+      en: Sauce and Finish
+  - quantity: 0.3333333333333333
+    unit: cup
+    item:
+      en: cilantro sauce
+      fr: sauce à la coriandre
+    scaling: linear
+  - quantity: 0.5
+    unit: cup
+    item:
+      en: Greek yogurt
+      fr: yaourt grec
+    scaling: linear
+  - quantity: 0.5
+    unit: cup
+    item:
+      en: Thai sweet chili sauce
+      fr: sauce chili douce thaïlandaise
+    scaling: linear
+  - quantity: 0.5
+    unit: cup
+    item:
+      en: crispy onions
+      fr: oignons croustillants
+    scaling: linear
+  - quantity:
+    unit: to_taste
+    item:
+      en: cilantro leaves, for garnish
+      fr: feuilles de coriandre, pour garnir
+    scaling: to_taste
 steps:
-- en: 'Preheat: Heat the oven to 450°F / 230°C. Bring a medium pot of water with 1/2 teaspoon
-    salt to a boil.'
-- en: 'Cut the cauliflower: Cut the cauliflower into small florets, discarding the core. Toss
-    with olive oil, then season with salt, pepper, and curry powder.'
-- en: 'Roast: Roast the cauliflower for 20 to 25 minutes, until tender and browned in spots.'
-- en: 'Cook the rice: Add the brown rice to the boiling water and cook uncovered for 17 to
-    20 minutes, or until tender. Drain thoroughly and return to the pot.'
-- en: 'Prepare the aromatics: Peel and dice the garlic. Medium-dice the poblano peppers, removing
-    the ribs and seeds.'
-- en: 'Make the sauce: Combine the Greek yogurt with the cilantro sauce.'
-- en: 'Sauté the peppers: Cook the poblano peppers in a nonstick pan over medium-high heat
-    with olive oil for 3 to 5 minutes. Reduce the heat to medium, add the garlic, and cook
-    for another 2 to 3 minutes.'
-- en: 'Combine: In a large bowl, toss the roasted cauliflower, sautéed peppers and garlic,
-    Thai sweet chili sauce, and most of the cilantro-yogurt sauce. Season to taste.'
-- en: 'Plate: Spoon rice into small bowls, top with the cauliflower mixture, drizzle with
-    the remaining sauce, and finish with cilantro leaves and crispy onions.'
+  - en: 'Preheat: Heat the oven to 450°F / 230°C. Bring a medium pot of water with 1/2 teaspoon
+      salt to a boil.'
+  - en: 'Cut the cauliflower: Cut the cauliflower into small florets, discarding the core.
+      Toss with olive oil, then season with salt, pepper, and curry powder.'
+  - en: 'Roast: Roast the cauliflower for 20 to 25 minutes, until tender and browned in spots.'
+  - en: 'Cook the rice: Add the brown rice to the boiling water and cook uncovered for 17
+      to 20 minutes, or until tender. Drain thoroughly and return to the pot.'
+  - en: 'Prepare the aromatics: Peel and dice the garlic. Medium-dice the poblano peppers,
+      removing the ribs and seeds.'
+  - en: 'Make the sauce: Combine the Greek yogurt with the cilantro sauce.'
+  - en: 'Sauté the peppers: Cook the poblano peppers in a nonstick pan over medium-high heat
+      with olive oil for 3 to 5 minutes. Reduce the heat to medium, add the garlic, and cook
+      for another 2 to 3 minutes.'
+  - en: 'Combine: In a large bowl, toss the roasted cauliflower, sautéed peppers and garlic,
+      Thai sweet chili sauce, and most of the cilantro-yogurt sauce. Season to taste.'
+  - en: 'Plate: Spoon rice into small bowls, top with the cauliflower mixture, drizzle with
+      the remaining sauce, and finish with cilantro leaves and crispy onions.'
 dietary:
   dairy:
     status: contains
@@ -140,23 +148,24 @@ seasonality:
   notes:
     en: Good year-round, especially useful when cauliflower and peppers look good.
 recipe_links:
-- id: cilantro-sauce
-  label:
-    en: Cilantro Sauce
-  relation:
-    en: component
+  - id: cilantro-sauce
+    label:
+      en: Cilantro Sauce
+    relation:
+      en: component
 wine_pairings:
-- wine:
-    en: Grüner Veltliner
-  style: white
-  body: light
-  region: Austria
-  notes:
-    en: Fresh acidity and peppery notes work with curry, cauliflower, poblano, and yogurt.
-- wine:
-    en: Off-dry Riesling
-  style: white
-  body: light
-  region: Germany or Alsace
-  notes:
-    en: A small amount of sweetness helps with the chili sauce and curry spice.
+  - wine:
+      en: Grüner Veltliner
+    style: white
+    body: light
+    region: Austria
+    notes:
+      en: Fresh acidity and peppery notes work with curry, cauliflower, poblano, and 
+        yogurt.
+  - wine:
+      en: Off-dry Riesling
+    style: white
+    body: light
+    region: Germany or Alsace
+    notes:
+      en: A small amount of sweetness helps with the chili sauce and curry spice.

@@ -1,0 +1,119 @@
+id: coffee-bbq-sauce
+
+type: sauce
+chapter_id: sauces-condiments-rubs
+
+title:
+  en: Coffee BBQ Sauce
+  fr: Sauce barbecue au café
+
+base_servings: null
+
+yield:
+  quantity: cups
+  unit:
+    en: 2
+    fr: 2
+
+times:
+  prep:
+    quantity: 5
+    unit: minutes
+  cook:
+    quantity: 10
+    unit: minutes
+  total:
+    quantity: 30
+    unit: minutes
+
+ingredients:
+  - quantity: 1.5
+    unit: cup
+    item:
+      en: ketchup
+      fr: ketchup
+    scaling: linear
+
+  - quantity: 0.5
+    unit: cup
+    item:
+      en: white vinegar
+      fr: vinaigre blanc
+    scaling: linear
+
+  - quantity: 0.5
+    unit: cup
+    item:
+      en: apple cider vineger
+      fr: vinaigre de cidre de pomme
+    scaling: linear
+
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: dark soy sauce
+      fr: sauce soja noire
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: garlic powder
+      fr: ail en poudre
+    scaling: linear
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: onion powder
+      fr: oignon en poudre
+    scaling: linear
+
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: brown sugar
+      fr: cassonade
+    scaling: linear
+
+  - quantity: 3
+    unit: tbsp
+    item:
+      en: espresso
+      fr: expresso
+    scaling: linear
+
+steps:
+  - en: >
+      Combine everything except the espresso in a small pot and bring to gentle simmer. Hold
+      for 10 minutes stirring occasionally to combine ingredients. 
+    fr: >
+      Mélangez tous les ingrédients, sauf l’expresso, dans une petite casserole et portez à léger frémissement. 
+      Laissez frémir pendant 10 minutes, en remuant de temps en temps.
+
+  - en: >
+      Stir in the espresso and remove from the heat.   Let it cool and
+      store in the refrigerator.  
+    fr: >
+      Incorporez l’expresso, puis retirez du feu. Laissez refroidir et conservez au réfrigérateur.
+
+chef_note:
+  en: >
+    Remove from fridge 1 hour before serving.
+  fr: >
+    Sortez du réfrigérateur une heure avant de servir.
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: contains
+  citrus:
+    status: free
+
+photos: []

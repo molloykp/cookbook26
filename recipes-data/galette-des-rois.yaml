@@ -51,17 +51,17 @@ ingredients:
 - section:
     en: Almond Filling
     fr: Crème d’amande
-- quantity: 1
-  unit: cup
+- quantity: 100
+  unit: grams
   item:
-    en: almond flour, 100 g
-    fr: poudre d’amande, 100 g
+    en: almond flour
+    fr: poudre d’amande
   scaling: linear
-- quantity: 0.5
-  unit: cup
+- quantity: 100
+  unit: grams
   item:
-    en: sugar, 100 g
-    fr: sucre, 100 g
+    en: sugar
+    fr: sucre
   scaling: linear
 - quantity: 1
   unit: pinch

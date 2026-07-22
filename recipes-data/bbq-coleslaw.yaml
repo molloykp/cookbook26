@@ -1,8 +1,7 @@
 id: bbq-coleslaw
 
 type: food
-chapter_id: pork
-chapter_order: 90
+chapter_id: sides
 
 title:
   en: BBQ Cole Slaw

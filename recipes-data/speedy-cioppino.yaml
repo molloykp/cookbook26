@@ -41,9 +41,6 @@ seasonality:
     en: Good year-round when good seafood is available.
     fr: Bon toute l’année ; cette recette ne dépend pas fortement des produits de saison.
 ingredients:
-- section:
-    en: Stew
-    fr: Ragoût
 - quantity: 1
   unit: tbsp
   item:
@@ -53,81 +50,128 @@ ingredients:
 - quantity: 1.5
   unit: cup
   item:
-    en: 1-inch cubed red potatoes, about 8 oz
-    fr: pommes de terre rouges en cubes de 1 po, environ 8 oz
+    en: red potatoes
+    fr: pommes de terre rouges
   scaling: linear
+  preparation:
+    en: 1 inch cubed
+    fr: cubes de 1 po
 - quantity: 1
   unit: cup
   item:
-    en: prechopped onion
-    fr: oignon haché
+    en: yellow onion
+    fr: oignon jaune
   scaling: linear
+  preparation:
+    en: rough chop
+    fr: FILL
+
 - quantity: 0.5
   unit: cup
   item:
-    en: finely chopped fennel bulb
-    fr: bulbe de fenouil finement haché
+    en: fennel bulb
+    fr: bulbe de fenouil
   scaling: linear
+  preparation:
+    en: finely chopped
+    fr: FILL
+
+
 - quantity: 1
   unit: tbsp
   item:
-    en: minced garlic
-    fr: ail haché
+    en: garlic
+    fr: ail
   scaling: linear
+  preparation:
+    en: minced
+    fr: hache
+
 - quantity: 0.5
   unit: tsp
   item:
     en: dried oregano
     fr: origan séché
   scaling: linear
+
 - quantity: 0.125
   unit: tsp
   item:
-    en: saffron threads, crushed
-    fr: filaments de safran, écrasés
+    en: saffron threads
+    fr: filaments de safran
   scaling: linear
+  preparation:
+    en: crushed
+    fr: écrasés
+
 - quantity: 1
   unit: cup
   item:
-    en: dry white wine
-    fr: vin blanc sec
+    en: white wine
+    fr: vin blanc
   scaling: linear
+  notes:
+    en: dry
+    fr: sec
+
 - quantity: 14.5
   unit: oz
   item:
-    en: petite-cut diced tomatoes, undrained
-    fr: tomates en petits dés, non égouttées
+    en: diced tomatoes
+    fr: tomates
   scaling: linear
+  preparation:
+    en: petit-cut diced, undrained
+    fr: petits dés
+
 - quantity: 8
   unit: oz
   item:
     en: clam juice
     fr: jus de palourdes
   scaling: linear
+
 - quantity: 1.5
   unit: lb
   item:
-    en: mussels, scrubbed and debearded
-    fr: moules, brossées et ébarbées
+    en: mussels
+    fr: moules
   scaling: linear
+  preparation:
+    en: scrubbed and debearded
+    fr: brossées et ébarbées
+
+
 - quantity: 0.5
   unit: lb
   item:
-    en: peeled and deveined large shrimp
-    fr: grosses crevettes décortiquées et déveinées
+    en: shrimp
+    fr: crevettes
   scaling: linear
+  preparation:
+    en: large, peeled and deveined
+    fr: grosses, décortiquées et déveinées
+
+
 - quantity: 8
   unit: oz
   item:
     en: cod fillet
     fr: filet de cabillaud
   scaling: linear
+
+
 - quantity: 2
   unit: tbsp
   item:
-    en: chopped fresh basil
-    fr: basilic frais haché
+    en: fresh basil
+    fr: basilic frais 
   scaling: linear
+  preparation:
+    en: chopped
+    fr: FILL
+
+
 steps:
 - en: Heat the oil in a Dutch oven over medium-high heat. Add the potatoes, onion, fennel,
     garlic, oregano, and saffron. Sauté about 5 minutes, until the vegetables begin to soften.

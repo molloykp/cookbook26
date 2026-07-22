@@ -1,9 +1,9 @@
 id: gaspacho-becky-molloy
 type: food
 chapter_id: soups
-chapter_order: 120
+
 title:
-  en: Gaspacho
+  en: Gaspacho (Kevin's Mom recipe)
   fr: Gaspacho
 base_servings: 6
 yield:

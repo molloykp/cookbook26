@@ -104,7 +104,7 @@ ingredients:
 - quantity: 14
   unit: oz
   item:
-    en: beef broth
+    en: beef stock
     fr: bouillon de bœuf
   scaling: linear
 - quantity: 2
@@ -164,9 +164,9 @@ steps:
     the onion, red pepper, and garlic.
   fr: While the potatoes cook, heat the oil in a large skillet. Brown the ground beef with
     the onion, red pepper, and garlic.
-- en: Stir in the beef broth, ketchup, soy sauce, Worcestershire sauce, and curry powder.
+- en: Stir in the beef stock, ketchup, soy sauce, Worcestershire sauce, and curry powder.
     Bring to a boil and simmer for 3 to 4 minutes.
-  fr: Stir in the beef broth, ketchup, soy sauce, Worcestershire sauce, and curry powder.
+  fr: Stir in the beef stock, ketchup, soy sauce, Worcestershire sauce, and curry powder.
     Bring to a boil and simmer for 3 to 4 minutes.
 - en: Mix the cornstarch with a little water to make a slurry. Stir it into the skillet with
     the tomatoes, peas, and carrots. Cook until thickened, then season with salt and pepper.

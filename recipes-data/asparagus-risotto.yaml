@@ -7,93 +7,102 @@ title:
   fr: Risotto aux asperges
 base_servings: 2
 time:
-  prep: 15 minutes
-  cook: 45 minutes
-  total: 1 hour
-  need_to_start: 1 hour
+  prep:
+    quantity: 15
+    unit: minutes
+  cook:
+    quantity: 45
+    unit: minutes
+  total:
+    quantity: 1
+    unit: hours
+  need_to_start:
+    quantity: 1
+    unit: hours
 needs_review:
-  en: The directions mention garlic, but garlic is not listed in the ingredient table. Add
-    the intended amount if you want it included as a formal ingredient.
+  en: The directions mention garlic, but garlic is not listed in the ingredient table. 
+    Add the intended amount if you want it included as a formal ingredient.
 ingredients:
-- quantity: 6
-  unit: spear
-  item:
-    en: green asparagus
-    fr: asperges vertes
-  scaling: linear
-- quantity: 1
-  unit: each
-  item:
-    en: shallot, chopped
-    fr: échalote, hachée
-  scaling: linear
-- quantity: 200
-  unit: g
-  item:
-    en: risotto rice
-    fr: riz à risotto
-  scaling: linear
-- quantity: 1
-  unit: cup
-  item:
-    en: white wine
-    fr: vin blanc
-  scaling: linear
-- quantity: 2
-  unit: cup
-  item:
-    en: vegetable stock
-    fr: bouillon de légumes
-  scaling: linear
-- quantity: 25
-  unit: g
-  item:
-    en: unsalted butter
-    fr: beurre doux
-  scaling: linear
-- quantity: 75
-  unit: g
-  item:
-    en: Parmesan cheese
-    fr: Parmesan
-  scaling: linear
-- quantity: null
-  unit: to_taste
-  item:
-    en: olive oil
-    fr: huile d’olive
-  scaling: to_taste
-- quantity: null
-  unit: to_taste
-  item:
-    en: kosher salt
-    fr: gros sel
-  scaling: to_taste
-- quantity: null
-  unit: to_taste
-  item:
-    en: black pepper
-    fr: poivre noir
-  scaling: to_taste
-- quantity: null
-  unit: to_taste
-  item:
-    en: Parmesan crisps, optional
-    fr: tuiles de Parmesan, facultatif
-  scaling: to_taste
+  - quantity: 6
+    unit: spear
+    item:
+      en: green asparagus
+      fr: asperges vertes
+    scaling: linear
+  - quantity: 1
+    unit: each
+    item:
+      en: shallot, chopped
+      fr: échalote, hachée
+    scaling: linear
+  - quantity: 200
+    unit: g
+    item:
+      en: risotto rice
+      fr: riz à risotto
+    scaling: linear
+  - quantity: 1
+    unit: cup
+    item:
+      en: white wine
+      fr: vin blanc
+    scaling: linear
+  - quantity: 2
+    unit: cup
+    item:
+      en: vegetable stock
+      fr: bouillon de légumes
+    scaling: linear
+  - quantity: 25
+    unit: g
+    item:
+      en: unsalted butter
+      fr: beurre doux
+    scaling: linear
+  - quantity: 75
+    unit: g
+    item:
+      en: Parmesan cheese
+      fr: Parmesan
+    scaling: linear
+  - quantity:
+    unit: to_taste
+    item:
+      en: olive oil
+      fr: huile d’olive
+    scaling: to_taste
+  - quantity:
+    unit: to_taste
+    item:
+      en: kosher salt
+      fr: gros sel
+    scaling: to_taste
+  - quantity:
+    unit: to_taste
+    item:
+      en: black pepper
+      fr: poivre noir
+    scaling: to_taste
+  - quantity:
+    unit: to_taste
+    item:
+      en: Parmesan crisps, optional
+      fr: tuiles de Parmesan, facultatif
+    scaling: to_taste
 steps:
-- en: 'Cook the asparagus: Remove the woody ends from the asparagus. Boil until tender, 4
-    to 5 minutes. Let cool, then cut into bite-size pieces.'
-- en: 'Prepare the stock and aromatics: Chop the shallot. Prepare and warm the vegetable stock.'
-- en: 'Start the risotto: Heat olive oil in a pan over medium heat and gently cook the shallot.
-    Do not brown it. Add the risotto rice and stir for 1 minute, making sure the grains are
-    coated in oil.'
-- en: 'Add wine and stock: Add the white wine and simmer until absorbed. Add the vegetable
-    stock one ladle at a time, letting each addition mostly absorb before adding the next.
-    Cook until the rice is tender, 15 to 20 minutes. You may not need all the stock.'
-- en: 'Finish: Stir in the asparagus, butter, and Parmesan. Taste and season with salt and
-    pepper.'
-- en: 'Serve: Optionally top with Parmesan crisps.'
+  - en: 'Cook the asparagus: Remove the woody ends from the asparagus. Boil until tender,
+      4 to 5 minutes. Let cool, then cut into bite-size pieces.'
+  - en: 'Prepare the stock and aromatics: Chop the shallot. Prepare and warm the vegetable
+      stock.'
+  - en: 'Start the risotto: Heat olive oil in a pan over medium heat and gently cook the shallot.
+      Do not brown it. Add the risotto rice and stir for 1 minute, making sure the grains
+      are coated in oil.'
+  - en: 'Add wine and stock: Add the white wine and simmer until absorbed. Add the vegetable
+      stock one ladle at a time, letting each addition mostly absorb before adding the next.
+      Cook until the rice is tender, 15 to 20 minutes. You may not need all the stock.'
+  - en: 'Finish: Stir in the asparagus, butter, and Parmesan. Taste and season with salt and
+      pepper.'
+  - en: 'Serve: Optionally top with Parmesan crisps.'
 dietary:
   dairy:
     status: contains
@@ -110,25 +119,26 @@ dietary:
 seasonality:
   availability: seasonal
   best_seasons:
-  - spring
+    - spring
   best_months:
-  - 4
-  - 5
-  - 6
+    - 4
+    - 5
+    - 6
   peak_ingredients:
-  - asparagus
+    - asparagus
 wine_pairings:
-- wine:
-    en: Sauvignon Blanc
-  style: white
-  body: light
-  region: Loire Valley
-  notes:
-    en: Green, crisp Sauvignon Blanc works well with asparagus and the richness of risotto.
-- wine:
-    en: Pinot Grigio
-  style: white
-  body: light
-  region: Northern Italy
-  notes:
-    en: A clean, dry white keeps the dish from feeling heavy.
+  - wine:
+      en: Sauvignon Blanc
+    style: white
+    body: light
+    region: Loire Valley
+    notes:
+      en: Green, crisp Sauvignon Blanc works well with asparagus and the richness of 
+        risotto.
+  - wine:
+      en: Pinot Grigio
+    style: white
+    body: light
+    region: Northern Italy
+    notes:
+      en: A clean, dry white keeps the dish from feeling heavy.

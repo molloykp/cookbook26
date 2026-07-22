@@ -75,5 +75,115 @@
         "fr": "Note de cuisine"
       }
     }
+  },
+  {
+    "id": "Beef",
+    "sort_order": 50,
+    "title": {
+      "en": "Beef",
+      "fr": "viande de boeuf"
+    },
+    "intro": {
+      "en": "Rich beef dish.\n",
+      "fr": "beef.\n"
+    },
+    "quote": {
+      "text": {
+        "en": "Good soup rewards patience.",
+        "fr": "Une bonne soupe récompense la patience."
+      },
+      "attribution": {
+        "en": "Kitchen note",
+        "fr": "Note de cuisine"
+      }
+    }
+  },
+  {
+    "id": "chicken",
+    "sort_order": 60,
+    "title": {
+      "en": "Chicken",
+      "fr": "Poulet"
+    },
+    "intro": {
+      "en": "Somethings missing.\n",
+      "fr": "Something missing.\n"
+    },
+    "quote": {
+      "text": {
+        "en": "Good soup rewards patience.",
+        "fr": "Une bonne soupe récompense la patience."
+      },
+      "attribution": {
+        "en": "Kitchen note",
+        "fr": "Note de cuisine"
+      }
+    }
+  },
+  {
+    "id": "pork",
+    "sort_order": 100,
+    "title": {
+      "en": "Pork",
+      "fr": "Pork"
+    },
+    "intro": {
+      "en": "Pork.\n",
+      "fr": "Pork.\n"
+    },
+    "quote": {
+      "text": {
+        "en": "Good soup rewards patience.",
+        "fr": "Une bonne soupe récompense la patience."
+      },
+      "attribution": {
+        "en": "Kitchen note",
+        "fr": "Note de cuisine"
+      }
+    }
+  },
+  {
+    "id": "seafood",
+    "sort_order": 150,
+    "title": {
+      "en": "Seafood",
+      "fr": "Fruits de mer"
+    },
+    "intro": {
+      "en": "Seafood.\n",
+      "fr": "Les fruits de mer.\n"
+    },
+    "quote": {
+      "text": {
+        "en": "Good soup rewards patience.",
+        "fr": "Une bonne soupe récompense la patience."
+      },
+      "attribution": {
+        "en": "Kitchen note",
+        "fr": "Note de cuisine"
+      }
+    }
+  },
+  {
+    "id": "vegetarian",
+    "sort_order": 200,
+    "title": {
+      "en": "Vegetarian",
+      "fr": "vegetarian"
+    },
+    "intro": {
+      "en": "vegetarian\n",
+      "fr": "vegetarian\n"
+    },
+    "quote": {
+      "text": {
+        "en": "Good soup rewards patience.",
+        "fr": "Une bonne soupe récompense la patience."
+      },
+      "attribution": {
+        "en": "Kitchen note",
+        "fr": "Note de cuisine"
+      }
+    }
   }
 ]

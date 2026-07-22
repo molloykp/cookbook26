@@ -2,7 +2,6 @@ id: fried-pork-cutlet
 
 type: food
 chapter_id: pork
-chapter_order: 50
 
 title:
   en: Fried Pork Cutlet
@@ -216,7 +215,7 @@ steps:
 photos:
   - role: hero
     layout: full
-    path: images/recipes/FriedPorkCutlet
+    path: images/recipes/FriedPorkCutlet.jpg
     caption:
       en: Fried pork cutlet served with sauce.
       fr: Escalope de porc panée servie avec sauce.

@@ -1,0 +1,294 @@
+id: seafood-stew
+
+type: food
+chapter_id: soups
+
+features:
+  - slow_cooker
+  - make_ahead
+  - weekly_fridge
+  - freezer_friendly
+
+title:
+  en: Seafood Stew
+  fr: Ragoût de Fruits de Mer
+
+base_servings: 8
+
+timing:
+  prep:
+    quantity: 20
+    unit: minutes
+  total:
+    quantity: 8
+    unit: hours
+
+yield:
+  en: Serves 8
+  fr: Pour 8 personnes
+
+story:
+  en: >
+    This is a crock pot recipe that Kevin's mom made.  Its simple, uses
+    frozen ingredients, cooks in a crock pot, and yet is elegant and delicious. 
+  fr: >
+    Cette recette à la mijoteuse était préparée par la mère de Kevin. 
+    Elle est simple, utilise des ingrédients surgelés et, malgré cela, reste raffinée et délicieuse.
+
+ingredients:
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: olive oil
+      fr: FILL
+    scaling: linear
+
+  - quantity: 1
+    unit: cup
+    item:
+      en: leek
+      fr: petit oignon jaune, finement émincé
+    preparation:
+      en: sliced (white and light green portions)
+      fr: hachée  
+    scaling: linear
+
+  - quantity: 2
+    unit: each
+    item:
+      en: garlic
+      fr: ail
+    preparation:
+      en: finely chopped
+      fr: hachée  
+    scaling: linear
+
+  - quantity: 1
+    unit: cup
+    item:
+      en: carrots
+      fr: carotte
+    preparation:
+      en: 0.25 inch cuts
+      fr: 0.5 cm cuts
+    scaling: linear
+
+  - quantity: 3
+    unit: cups
+    item:
+      en: roma tomatoes
+      fr: FILL
+    preparation:
+      en: sliced
+      fr: tranched
+
+    scaling: linear
+
+  - quantity: 0.5
+    unit: cups
+    item:
+      en: green bell pepper
+      fr: FILL
+    scaling: linear
+    preparation:
+      en: chopped
+      fr: chopped
+
+  - quantity: 0.5
+    unit: tsp
+    item:
+      en: fennel seed
+      fr: FILL
+    scaling: linear
+
+  - quantity: 1
+    unit: each
+    item:
+      en: bay leaf
+      fr: FILL
+    scaling: linear
+
+  - quantity: 1
+    unit: cups
+    item:
+      en: dry white wine
+      fr: FILL
+    scaling: linear
+
+  - quantity: 16
+    unit: ounces
+    item:
+      en: clam juice
+      fr: FILL
+    scaling: linear
+
+  - quantity: 1
+    unit: lb
+    item:
+      en: cod
+      fr: FILL
+    scaling: linear
+    preparation:
+      en: chopped into 1 inch pieces
+      fr: chopped
+    note:
+      en: can be frozen
+      fr: FILLED
+
+  - quantity: 1
+    unit: lb
+    item:
+      en: scallops
+      fr: FILL
+    scaling: linear
+    preparation:
+      en: chopped into medium size pieces
+      fr: FILL
+    note:
+      en: large and use frozen
+      fr: FILLED
+
+  - quantity: 0.5
+    unit: lb
+    item:
+      en: shrimp
+      fr: FILL
+    scaling: linear
+    preparation:
+      en: uncooked, peeled, deveined medium
+      fr: FILL
+
+  - quantity: 1
+    unit: tsp
+    item:
+      en: sugar
+      fr: sucre
+    scaling: linear
+
+  - quantity: 1
+    unit: tsp
+    item:
+      en: dried basil
+      fr: FILL
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: parsley
+      fr: parsil
+    scaling: linear
+    preparation:
+      en: chopped
+      fr: FILL
+
+  - quantity: 0.5
+    unit: tsp
+    item:
+      en: kosher salt, plus more to taste
+      fr: sel kasher, plus au goût
+    scaling: to_taste
+    index: salt
+
+steps:
+  - en: >
+      Mix oil, leek, garlic,carrots, tomatoes, bell pepper, fennel seed, bay leaf,
+      wine, and clam juice in a crock pot.  Stir.  Cook for 8 hours or
+      until vegetables are tender.
+    fr: >
+      FILL.
+  - en: >
+      About 20 minutes before serving, stir in the seafood with the sugar, 
+      salt, tabasco, and basil.  Cook on high for 20 minutes.
+    fr: >
+      FILL.
+
+  - en: >
+      Add parsley to individual bowls as you serve.
+    fr: >
+      FILL.
+
+
+dietary:
+  dairy:
+    status: free
+
+  gluten:
+    status: free
+
+  peanuts:
+    status: free
+
+  tree_nuts:
+    status: free
+
+  soy:
+    status: free
+
+  citrus:
+    status: free
+
+
+wine_pairings:
+  - wine:
+      en: Muscadet Sèvre-et-Maine sur lie
+      fr: Muscadet Sèvre-et-Maine sur lie
+    style: white
+    body: light
+    notes:
+      en: >
+        Its crisp acidity, saline character, and restrained fruit complement
+        the cod, scallops, shrimp, and clam broth while providing enough
+        freshness for the tomatoes.
+      fr: >
+        Son acidité vive, son caractère salin et son fruit discret accompagnent
+        le cabillaud, les noix de Saint-Jacques, les crevettes et le bouillon de
+        palourdes, tout en apportant assez de fraîcheur pour les tomates.
+
+  - wine:
+      en: Sancerre
+      fr: Sancerre
+    style: white
+    body: light
+    notes:
+      en: >
+        A bright, mineral Sancerre complements the delicate seafood and provides
+        sufficient acidity for the white-wine broth and tomatoes. It is
+        particularly appropriate when Sauvignon Blanc is used in the stew.
+      fr: >
+        Un Sancerre vif et minéral accompagne délicatement les fruits de mer et
+        apporte assez d’acidité pour le bouillon au vin blanc et les tomates.
+        Il convient particulièrement bien lorsque le ragoût est préparé avec
+        du Sauvignon blanc.
+
+  - wine:
+      en: Picpoul de Pinet
+      fr: Picpoul de Pinet
+    style: white
+    body: light
+    notes:
+      en: >
+        Its lively citrus acidity and subtle saline character pair naturally
+        with the shrimp, scallops, and clam broth while keeping the finished
+        pairing light and refreshing.
+      fr: >
+        Son acidité vive aux notes d’agrumes et son caractère légèrement salin
+        s’accordent naturellement avec les crevettes, les noix de Saint-Jacques
+        et le bouillon de palourdes, tout en maintenant un accord léger et
+        rafraîchissant.
+
+  - wine:
+      en: Vermentino
+      fr: Vermentino
+    style: white
+    body: light
+    notes:
+      en: >
+        Vermentino offers bright acidity, citrus, subtle herbal notes, and a
+        lightly savory finish that work particularly well with the tomatoes,
+        white wine, and any garlic, fennel, or fresh herbs in the stew.
+      fr: >
+        Le Vermentino offre une acidité vive, des notes d’agrumes et d’herbes,
+        ainsi qu’une finale légèrement savoureuse qui s’accordent particulièrement
+        bien avec les tomates, le vin blanc et l’éventuelle présence d’ail, de
+        fenouil ou d’herbes fraîches dans le ragoût.

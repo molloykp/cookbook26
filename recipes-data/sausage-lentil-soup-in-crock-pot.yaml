@@ -1,7 +1,11 @@
 id: sausage-lentil-soup-in-crock-pot
 type: food
+features:
+  - slow_cooker
+  - make_ahead
+  - weekly_fridge
 chapter_id: soups
-chapter_order: 90
+
 title:
   en: Sausage Lentil Soup in Crock Pot
   fr: Soupe de lentilles et saucisse à la mijoteuse

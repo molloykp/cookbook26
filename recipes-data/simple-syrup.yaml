@@ -7,13 +7,19 @@ title:
   en: Simple Syrup
   fr: Sirop simple
 
+aliases:
+  - en: White Simple Syrup
+    fr: Sirop simple au sucre blanc
+  - en: Brown Simple Syrup
+    fr: Sirop simple à la cassonade
+
 base_servings: 16
 storage:
   en: >
     Refrigerate in a clean, tightly covered jar or bottle for up to 1 month.
   fr: >
-    Conserver au réfrigérateur dans un bocal ou une bouteille propre et bien fermé,
-    jusqu’à 1 mois.
+    Conserver au réfrigérateur dans un contenant propre et hermétique jusqu’à
+    1 mois.
 
 yield:
   en: About 1 cup, enough for sixteen 1/2-ounce cocktail portions
@@ -30,12 +36,22 @@ time:
     quantity: 8
     unit: minutes
 
+intro:
+  en: >
+    Use granulated sugar for a clear, neutral syrup, or brown sugar for a
+    richer syrup with caramel and molasses notes. The method and proportions
+    are the same for either version.
+  fr: >
+    Utilisez du sucre blanc pour obtenir un sirop clair et neutre, ou de la
+    cassonade pour un sirop plus riche aux notes de caramel et de mélasse. La
+    méthode et les proportions sont les mêmes pour les deux versions.
+
 ingredients:
   - quantity: 1
     unit: cup
     item:
-      en: brown sugar
-      fr: cassonade
+      en: granulated sugar, or packed light or dark brown sugar
+      fr: sucre blanc, ou cassonade blonde ou brune tassée
     scaling: linear
 
   - quantity: 1
@@ -47,11 +63,12 @@ ingredients:
 
 steps:
   - en: >
-      Combine the sugar and water in a small saucepan. Warm gently, stirring,
-      until the sugar is fully dissolved.
+      Choose the sugar for the syrup you want. Combine it with the water in a
+      small saucepan. Warm gently, stirring, until the sugar is fully dissolved.
     fr: >
-      Mélangez le sucre et l’eau dans une petite casserole. Faites chauffer
-      doucement en remuant jusqu’à dissolution complète du sucre.
+      Choisissez le sucre selon le sirop souhaité. Mélangez-le avec l’eau dans
+      une petite casserole. Faites chauffer doucement en remuant jusqu’à
+      dissolution complète du sucre.
 
   - en: >
       Cool completely, then refrigerate in a clean jar.
@@ -61,10 +78,13 @@ steps:
 
 notes:
   en: >
-    You can use granulated sugar instead of brown sugar, 
-    but the syrup will be less rich in flavor. 
-    For a richer syrup, use up to two parts sugar to one part water. 
+    White simple syrup has a clean flavor suited to gin, vodka, citrus, and
+    other delicate drinks. Brown simple syrup is especially good with bourbon,
+    rye, rum, and other aged spirits. For a richer syrup, use two parts sugar
+    to one part water.
   fr: >
-    Vous pouvez utiliser du sucre granulé à la place de la cassonade, mais le
-    sirop sera moins riche en goût. Pour un sirop plus riche, utilisez jusqu’à
-    deux parts de sucre pour une part d’eau.
+    Le sirop simple au sucre blanc, au goût neutre, convient bien au gin, à la
+    vodka, aux agrumes et aux cocktails délicats. Le sirop simple à la cassonade
+    se marie particulièrement bien avec le bourbon, le whisky de seigle, le rhum
+    et les autres spiritueux vieillis. Pour un sirop plus riche, utilisez deux
+    parts de sucre pour une part d’eau.

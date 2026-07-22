@@ -7,122 +7,130 @@ title:
   fr: Portobellos farcis aux épinards et coulis de poivron
 base_servings: 4
 time:
-  prep: 10 minutes
-  cook: 75 minutes
-  total: 1.5 hours
-  need_to_start: 1.5 hours
+  prep:
+    quantity: 10
+    unit: minutes
+  cook:
+    quantity: 75
+    unit: minutes
+  total:
+    quantity: 1.5
+    unit: hours
+  need_to_start:
+    quantity: 1.5
+    unit: hours
 needs_review:
-  en: The source includes ingredients and instructions for fried onions and points to the
-    red pepper coulis, but does not include full assembly/cooking directions for stuffing
-    the portobello caps with spinach and goat cheese.
+  en: The source includes ingredients and instructions for fried onions and points to 
+    the red pepper coulis, but does not include full assembly/cooking directions for 
+    stuffing the portobello caps with spinach and goat cheese.
 ingredients:
-- section:
-    en: Mushrooms
-- quantity: 4
-  unit: each
-  item:
-    en: portobello mushroom caps
-    fr: chapeaux de portobello
-  scaling: linear
-- quantity: 18
-  unit: oz
-  item:
-    en: spinach
-    fr: épinards
-  scaling: linear
-- quantity: 6
-  unit: oz
-  item:
-    en: goat cheese
-    fr: fromage de chèvre
-  scaling: linear
-- section:
-    en: Fried Onions
-- quantity: 4
-  unit: oz
-  item:
-    en: fried onions
-    fr: oignons frits
-  scaling: linear
-- quantity: null
-  unit: to_taste
-  item:
-    en: vegetable or canola oil, for frying
-    fr: huile végétale ou de canola, pour friture
-  scaling: to_taste
-- quantity: 2
-  unit: tbsp
-  item:
-    en: cornstarch
-    fr: fécule de maïs
-  scaling: linear
-- quantity: null
-  unit: to_taste
-  item:
-    en: kosher salt
-    fr: gros sel
-  scaling: to_taste
-- quantity: null
-  unit: to_taste
-  item:
-    en: black pepper
-    fr: poivre noir
-  scaling: to_taste
-- section:
-    en: Red Pepper Coulis
-- quantity: 2
-  unit: each
-  item:
-    en: red peppers
-    fr: poivrons rouges
-  scaling: linear
-- quantity: 2
-  unit: each
-  item:
-    en: shallots
-    fr: échalotes
-  scaling: linear
-- quantity: 2
-  unit: clove
-  item:
-    en: garlic
-    fr: ail
-  scaling: linear
-- quantity: 1
-  unit: tsp
-  item:
-    en: paprika
-    fr: paprika
-  scaling: linear
-- quantity: null
-  unit: null
-  item:
-    en: sugar (as needed)
-    fr: sucre, au besoin
-  scaling: to_taste
-- quantity: 2
-  unit: tbsp
-  item:
-    en: butter
-    fr: beurre
-  scaling: linear
+  - section:
+      en: Mushrooms
+  - quantity: 4
+    unit: each
+    item:
+      en: portobello mushroom caps
+      fr: chapeaux de portobello
+    scaling: linear
+  - quantity: 18
+    unit: oz
+    item:
+      en: spinach
+      fr: épinards
+    scaling: linear
+  - quantity: 6
+    unit: oz
+    item:
+      en: goat cheese
+      fr: fromage de chèvre
+    scaling: linear
+  - section:
+      en: Fried Onions
+  - quantity: 4
+    unit: oz
+    item:
+      en: fried onions
+      fr: oignons frits
+    scaling: linear
+  - quantity:
+    unit: to_taste
+    item:
+      en: vegetable or canola oil, for frying
+      fr: huile végétale ou de canola, pour friture
+    scaling: to_taste
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: cornstarch
+      fr: fécule de maïs
+    scaling: linear
+  - quantity:
+    unit: to_taste
+    item:
+      en: kosher salt
+      fr: gros sel
+    scaling: to_taste
+  - quantity:
+    unit: to_taste
+    item:
+      en: black pepper
+      fr: poivre noir
+    scaling: to_taste
+  - section:
+      en: Red Pepper Coulis
+  - quantity: 2
+    unit: each
+    item:
+      en: red peppers
+      fr: poivrons rouges
+    scaling: linear
+  - quantity: 2
+    unit: each
+    item:
+      en: shallots
+      fr: échalotes
+    scaling: linear
+  - quantity: 2
+    unit: clove
+    item:
+      en: garlic
+      fr: ail
+    scaling: linear
+  - quantity: 1
+    unit: tsp
+    item:
+      en: paprika
+      fr: paprika
+    scaling: linear
+  - quantity:
+    unit:
+    item:
+      en: sugar (as needed)
+      fr: sucre, au besoin
+    scaling: to_taste
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: butter
+      fr: beurre
+    scaling: linear
 steps:
-- en: 'Make the red pepper coulis: Prepare the red pepper coulis using the related recipe.'
-- en: 'Preheat the frying oil: Heat about 2 cups of vegetable or canola oil in a small, tall
-    pot to 250–260°F / 120–125°C.'
-- en: 'Slice the onions: Carefully slice the onion on a mandoline into long straws. Season
-    with salt and pepper, then coat with cornstarch.'
-- en: 'Fry the onions: Fry the onions in small batches, trying to keep the oil close to 250°F
-    / 120°C. Cook until golden brown, about 4 to 5 minutes.'
-- en: 'Drain: Transfer the onions to paper towels and blot away excess oil.'
-- en: 'Finish the mushrooms: Review needed. Add the spinach, goat cheese, and coulis assembly/cooking
-    steps before finalizing this recipe.'
+  - en: 'Make the red pepper coulis: Prepare the red pepper coulis using the related recipe.'
+  - en: 'Preheat the frying oil: Heat about 2 cups of vegetable or canola oil in a small,
+      tall pot to 250–260°F / 120–125°C.'
+  - en: 'Slice the onions: Carefully slice the onion on a mandoline into long straws. Season
+      with salt and pepper, then coat with cornstarch.'
+  - en: 'Fry the onions: Fry the onions in small batches, trying to keep the oil close to
+      250°F / 120°C. Cook until golden brown, about 4 to 5 minutes.'
+  - en: 'Drain: Transfer the onions to paper towels and blot away excess oil.'
+  - en: 'Finish the mushrooms: Review needed. Add the spinach, goat cheese, and coulis assembly/cooking
+      steps before finalizing this recipe.'
 recipe_links:
-- id: red-pepper-coulis
-  label:
-    en: Red Pepper Coulis
-  relation:
-    en: component
+  - id: red-pepper-coulis
+    label:
+      en: Red Pepper Coulis
+    relation:
+      en: component
 dietary:
   dairy:
     status: contains

@@ -7,84 +7,90 @@ title:
   fr: Coulis de poivron rouge
 base_servings: 4
 time:
-  prep: 10 minutes
-  cook: 25 minutes
-  total: 35 minutes
+  prep:
+    quantity: 10
+    unit: minutes
+  cook:
+    quantity: 25
+    unit: minutes
+  total:
+    quantity: 35
+    unit: minutes
 story:
-  en: A smooth roasted red pepper coulis used as a component for stuffed portobello mushrooms
-    or other plated dishes.
+  en: A smooth roasted red pepper coulis used as a component for stuffed portobello 
+    mushrooms or other plated dishes.
 chef_note:
-  en: Roast the peppers until the skins darken, then let them cool before peeling. Straining
-    through a chinois gives a cleaner, more elegant sauce.
+  en: Roast the peppers until the skins darken, then let them cool before peeling. 
+    Straining through a chinois gives a cleaner, more elegant sauce.
 ingredients:
-- quantity: 2
-  unit: each
-  item:
-    en: red peppers
-    fr: poivrons rouges
-  scaling: linear
-- quantity: 2
-  unit: each
-  item:
-    en: shallots
-    fr: échalotes
-  scaling: linear
-- quantity: 2
-  unit: clove
-  item:
-    en: garlic
-    fr: ail
-  scaling: linear
-- quantity: 1
-  unit: tsp
-  item:
-    en: paprika
-    fr: paprika
-  scaling: linear
-- quantity: null
-  unit: null
-  item:
-    en: sugar (as needed)
-    fr: sucre, au besoin
-  scaling: to_taste
-- quantity: 2
-  unit: tbsp
-  item:
-    en: butter
-    fr: beurre
-  scaling: linear
-- quantity: 0.125
-  unit: cup
-  item:
-    en: olive oil, plus more as needed
-    fr: huile d’olive, plus au besoin
-  scaling: linear
-- quantity: null
-  unit: to_taste
-  item:
-    en: kosher salt
-    fr: gros sel
-  scaling: to_taste
-- quantity: null
-  unit: to_taste
-  item:
-    en: black pepper
-    fr: poivre noir
-  scaling: to_taste
+  - quantity: 2
+    unit: each
+    item:
+      en: red peppers
+      fr: poivrons rouges
+    scaling: linear
+  - quantity: 2
+    unit: each
+    item:
+      en: shallots
+      fr: échalotes
+    scaling: linear
+  - quantity: 2
+    unit: clove
+    item:
+      en: garlic
+      fr: ail
+    scaling: linear
+  - quantity: 1
+    unit: tsp
+    item:
+      en: paprika
+      fr: paprika
+    scaling: linear
+  - quantity:
+    unit:
+    item:
+      en: sugar (as needed)
+      fr: sucre, au besoin
+    scaling: to_taste
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: butter
+      fr: beurre
+    scaling: linear
+  - quantity: 0.125
+    unit: cup
+    item:
+      en: olive oil, plus more as needed
+      fr: huile d’olive, plus au besoin
+    scaling: linear
+  - quantity:
+    unit: to_taste
+    item:
+      en: kosher salt
+      fr: gros sel
+    scaling: to_taste
+  - quantity:
+    unit: to_taste
+    item:
+      en: black pepper
+      fr: poivre noir
+    scaling: to_taste
 steps:
-- en: 'Preheat: Heat the oven to 450°F / 225°C.'
-- en: 'Soften the butter: Remove the butter from the refrigerator so it begins to soften.'
-- en: 'Prepare the peppers: Cut the peppers in half and remove the membranes and seeds.'
-- en: 'Prepare the pan: Line a baking sheet with foil and coat lightly with olive oil. Place
-    the peppers cut-side down.'
-- en: 'Roast: Roast the peppers for 20 to 25 minutes, until the skins begin to blacken. Remove
-    from the oven and let cool for 10 minutes.'
-- en: 'Cook the aromatics: Finely dice the shallots and garlic. Sauté them in olive oil over
-    medium heat until translucent, 5 to 6 minutes.'
-- en: 'Peel the peppers: Remove the skins from the peppers and cut into large pieces.'
-- en: 'Blend: Blend the peppers, shallots, garlic, sugar, salt, and pepper. Slowly add the
-    butter and emulsify.'
-- en: 'Strain and season: Pass the sauce through a fine sieve or chinois and adjust seasoning.'
+  - en: 'Preheat: Heat the oven to 450°F / 225°C.'
+  - en: 'Soften the butter: Remove the butter from the refrigerator so it begins to soften.'
+  - en: 'Prepare the peppers: Cut the peppers in half and remove the membranes and seeds.'
+  - en: 'Prepare the pan: Line a baking sheet with foil and coat lightly with olive oil. Place
+      the peppers cut-side down.'
+  - en: 'Roast: Roast the peppers for 20 to 25 minutes, until the skins begin to blacken.
+      Remove from the oven and let cool for 10 minutes.'
+  - en: 'Cook the aromatics: Finely dice the shallots and garlic. Sauté them in olive oil
+      over medium heat until translucent, 5 to 6 minutes.'
+  - en: 'Peel the peppers: Remove the skins from the peppers and cut into large pieces.'
+  - en: 'Blend: Blend the peppers, shallots, garlic, sugar, salt, and pepper. Slowly add the
+      butter and emulsify.'
+  - en: 'Strain and season: Pass the sauce through a fine sieve or chinois and adjust seasoning.'
 dietary:
   dairy:
     status: contains
@@ -101,13 +107,13 @@ dietary:
 seasonality:
   availability: year_round
   best_seasons:
-  - summer
-  - fall
+    - summer
+    - fall
   best_months:
-  - 7
-  - 8
-  - 9
-  - 10
+    - 7
+    - 8
+    - 9
+    - 10
   peak_ingredients:
-  - red peppers
+    - red peppers
 photos: []

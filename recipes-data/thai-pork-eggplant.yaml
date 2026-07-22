@@ -2,7 +2,6 @@ id: thai-pork-eggplant
 
 type: food
 chapter_id: pork
-chapter_order: 60
 
 title:
   en: Thai Pork and Eggplant
@@ -21,9 +20,9 @@ time:
     quantity: 25
     unit: minute
   inactive:
-    quantity: 8-18
+    min_quantity: 8
+    max_quantity: 18
     unit: hour
-
 seasonality:
   availability: seasonal
   best_seasons:
@@ -159,7 +158,7 @@ ingredients:
       fr: lait, pour tremper l’aubergine
     scaling: linear
 
-  - quantity: null
+  - quantity:
     unit: to_taste
     item:
       en: vegetable oil

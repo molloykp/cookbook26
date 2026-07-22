@@ -1,0 +1,187 @@
+id: cherry-balsamic-sauce
+
+type: sauce
+chapter_id: sauces-condiments-rubs
+
+title:
+  en: Cherry Balsamic Sauce
+  fr: Sauce aux cerises fraîches et au vinaigre balsamique
+
+base_servings: null
+
+yield:
+  en: About 1 cup
+  fr: Environ 1 tasse
+
+intro:
+  en: >
+    A lightly sweetened fresh cherry sauce balanced with balsamic vinegar. It
+    works as a savory accompaniment for duck, pork, or cheese, but is also good
+    spooned over vanilla ice cream or pound cake.
+  fr: >
+    Une sauce aux cerises fraîches légèrement sucrée et équilibrée par du
+    vinaigre balsamique. Elle accompagne aussi bien le canard, le porc ou le
+    fromage que la crème glacée à la vanille ou un quatre-quarts.
+
+time:
+  total:
+    quantity: 30
+    unit: minutes
+  prep:
+    quantity: 15
+    unit: minutes
+  cook:
+    quantity: 15
+    unit: minutes
+
+ingredients:
+  - quantity: 12
+    unit: oz
+    item:
+      en: fresh sweet cherries
+      fr: cerises douces fraîches
+    scaling: linear
+    notes:
+      en: 340 g after pitting; halved
+      fr: 340 g après dénoyautage ; coupées en deux
+
+  - quantity: 1
+    unit: tbsp
+    item:
+      en: granulated sugar
+      fr: sucre granulé
+    scaling: linear
+
+  - quantity: 2
+    unit: tbsp
+    item:
+      en: balsamic vinegar
+      fr: vinaigre balsamique
+    scaling: linear
+    notes:
+      en: Begin with 1 tablespoon and add some or all of the remainder to taste.
+      fr: Commencez par 1 cuillère à soupe, puis ajoutez une partie ou la totalité du reste au goût.
+
+  - quantity: null
+    unit: to_taste
+    item:
+      en: fine salt
+      fr: sel fin
+    scaling: to_taste
+    notes:
+      en: Optional; a small pinch sharpens the cherry flavor.
+      fr: Facultatif ; une petite pincée rehausse la saveur des cerises.
+
+  - quantity: null
+    unit: as_needed
+    item:
+      en: water
+      fr: eau
+    scaling: to_taste
+    notes:
+      en: Optional; use only if the pan becomes dry before the cherries soften.
+      fr: Facultatif ; utilisez-en seulement si la casserole sèche avant que les cerises soient tendres.
+
+steps:
+  - en: >
+      Prepare the cherries: Stem, pit, and halve the cherries. Weigh 12 oz
+      (340 g) after pitting.
+    fr: >
+      Préparer les cerises : Équeutez, dénoyautez et coupez les cerises en deux.
+      Pesez 12 oz (340 g) après les avoir dénoyautées.
+
+  - en: >
+      Start the sauce: Combine the cherries, sugar, 1 tablespoon of the balsamic
+      vinegar, and an optional small pinch of salt in a small saucepan. Bring
+      the mixture to a gentle simmer over medium heat, stirring as the cherries
+      begin to release their juice.
+    fr: >
+      Commencer la sauce : Mélangez les cerises, le sucre, 1 cuillère à soupe de
+      vinaigre balsamique et, si désiré, une petite pincée de sel dans une petite
+      casserole. Portez à léger frémissement à feu moyen en remuant pendant que
+      les cerises commencent à rendre leur jus.
+
+  - en: >
+      Cook and mash: Simmer uncovered for 10 to 15 minutes, stirring occasionally,
+      until the cherries are very soft. Mash them with a fork or potato masher
+      for a chunky sauce. If the pan becomes dry before the cherries soften, add
+      water 1 tablespoon at a time.
+    fr: >
+      Cuire et écraser : Laissez frémir à découvert pendant 10 à 15 minutes, en
+      remuant de temps en temps, jusqu’à ce que les cerises soient très tendres.
+      Écrasez-les à la fourchette ou au presse-purée pour obtenir une sauce avec
+      morceaux. Si la casserole sèche avant que les cerises soient tendres,
+      ajoutez de l’eau, 1 cuillère à soupe à la fois.
+
+  - en: >
+      Adjust the texture and yield: For a smooth sauce, carefully blend with an
+      immersion blender. Measure the sauce and continue simmering if necessary
+      until it is reduced to about 1 cup. If it has reduced below 1 cup, stir in
+      a little water to restore the volume.
+    fr: >
+      Ajuster la texture et le rendement : Pour une sauce lisse, mixez-la
+      prudemment au mélangeur plongeant. Mesurez la sauce et poursuivez la cuisson
+      au besoin jusqu’à obtenir environ 1 tasse. Si elle a réduit à moins de
+      1 tasse, incorporez un peu d’eau pour rétablir le volume.
+
+  - en: >
+      Finish to taste: Remove the pan from the heat. Stir in some or all of the
+      remaining balsamic vinegar, tasting as you go. Serve warm or let cool; the
+      sauce will thicken slightly as it cools.
+    fr: >
+      Rectifier au goût : Retirez la casserole du feu. Incorporez une partie ou
+      la totalité du vinaigre balsamique restant, en goûtant au fur et à mesure.
+      Servez chaud ou laissez refroidir ; la sauce épaissira légèrement en
+      refroidissant.
+
+storage:
+  en: >
+    Refrigerate in a clean, tightly covered container for up to 5 days, or
+    freeze for up to 3 months. Thaw in the refrigerator before reheating gently.
+  fr: >
+    Conservez dans un récipient propre et hermétique au réfrigérateur jusqu’à
+    5 jours, ou au congélateur jusqu’à 3 mois. Décongelez au réfrigérateur avant
+    de réchauffer doucement.
+
+chef_note:
+  en: >
+    Cherry sweetness and acidity vary. Starting with half of the vinegar keeps
+    the sauce balanced; adding the remainder after cooking preserves a brighter
+    balsamic flavor. Tart cherries may need additional sugar.
+  fr: >
+    La douceur et l’acidité des cerises varient. Commencer avec la moitié du
+    vinaigre permet de garder une sauce équilibrée ; ajouter le reste après la
+    cuisson préserve une saveur balsamique plus vive. Les cerises acidulées
+    peuvent nécessiter davantage de sucre.
+
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: free
+
+seasonality:
+  availability: seasonal
+  best_seasons:
+    - summer
+  best_months: [6, 7, 8]
+  peak_ingredients:
+    - fresh cherries
+  notes:
+    en: >
+      Best during fresh sweet-cherry season. Frozen pitted cherries may be used
+      when fresh cherries are unavailable, but they may require extra reduction.
+    fr: >
+      Meilleure pendant la saison des cerises douces fraîches. Des cerises
+      surgelées dénoyautées peuvent être utilisées hors saison, mais elles
+      peuvent demander une réduction plus longue.
+
+photos: []

@@ -2,7 +2,6 @@ id: greek-lemon-potatoes
 
 type: food
 chapter_id: sides
-chapter_order: 10
 
 title:
   en: Greek Lemon Potatoes
@@ -82,16 +81,19 @@ ingredients:
   - quantity: 0.25
     unit: cup
     item:
-      en: fresh lemon juice
-      fr: jus de citron frais
+      en: lemon juice
+      fr: jus de citron
     scaling: linear
 
   - quantity: 4
-    unit: each
+    unit: cloves
     item:
-      en: garlic cloves, minced
-      fr: gousses d'ail, hachées
+      en: garlic
+      fr: ail
     scaling: linear
+    preparation:
+      en: minced
+      fr: hachées
 
   - quantity: 2
     unit: tsp

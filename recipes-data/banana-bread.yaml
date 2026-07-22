@@ -1,0 +1,310 @@
+id: banana-bread
+
+type: food
+chapter_id: breakfast
+
+title:
+  en: Banana Bread
+  fr: Pain aux bananes
+
+base_servings: 18
+
+yield:
+  en: one 9 x 5-inch loaf (18 slices)
+  fr: un pain de 23 x 13 cm (18 tranches)
+
+intro:
+  en: >
+    A moist banana bread lightly flavored with cinnamon and nutmeg. Honey and
+    a small amount of fruit preserve add sweetness and help keep the loaf tender.
+  fr: >
+    Un pain aux bananes moelleux, légèrement parfumé à la cannelle et à la
+    muscade. Le miel et une petite quantité de confiture apportent du sucre et
+    contribuent à garder le pain tendre.
+
+time:
+  total:
+    quantity: 90
+    unit: minutes
+  prep:
+    quantity: 20
+    unit: minutes
+  cook:
+    quantity: 70
+    unit: minutes
+
+seasonality:
+  availability: year_round
+  best_seasons: []
+  best_months: []
+  peak_ingredients:
+    - bananas
+  notes:
+    en: >
+      Good year-round and particularly useful when bananas have become very ripe.
+    fr: >
+      Bon toute l’année et particulièrement pratique lorsque les bananes sont
+      devenues très mûres.
+
+dietary:
+  dairy:
+    status: contains
+  gluten:
+    status: adaptable
+    adaptation:
+      en: >
+        Replace the all-purpose flour with a gluten-free measure-for-measure
+        flour blend and allow additional baking time if needed.
+      fr: >
+        Remplacez la farine tout usage par un mélange de farine sans gluten
+        mesure pour mesure et prolongez la cuisson si nécessaire.
+  peanuts:
+    status: free
+  tree_nuts:
+    status: adaptable
+    adaptation:
+      en: >
+        Omit the optional walnuts for a tree-nut-free loaf.
+      fr: >
+        Omettez les noix facultatives pour obtenir un pain sans fruits à coque.
+  soy:
+    status: unknown
+    adaptation:
+      en: >
+        Check the labels on the vanilla extract and fruit preserve if soy is a
+        concern.
+      fr: >
+        Vérifiez les étiquettes de l’extrait de vanille et de la confiture si
+        le soja est une préoccupation.
+  citrus:
+    status: adaptable
+    adaptation:
+      en: >
+        Use apricot jam rather than orange marmalade, or omit the optional
+        preserve.
+      fr: >
+        Utilisez de la confiture d’abricots plutôt que de la marmelade d’orange,
+        ou omettez la confiture facultative.
+
+credits:
+  public:
+    - type: adapted_from
+      name: King Arthur Baking Company
+      work: Banana Bread
+      url: https://www.kingarthurbaking.com/recipes/banana-bread-recipe
+      note:
+        en: >
+          Adapted and rewritten for this cookbook from the King Arthur Baking
+          banana bread recipe by PJ Hamel.
+        fr: >
+          Adapté et réécrit pour ce livre à partir de la recette de pain aux
+          bananes de PJ Hamel publiée par King Arthur Baking.
+
+ingredients:
+  - section:
+      en: Banana Bread
+      fr: Pain aux bananes
+
+  - quantity: 8
+    unit: tbsp
+    item:
+      en: unsalted butter
+      fr: beurre doux
+    scaling: linear
+    notes:
+      en: 113 g; at cool room temperature
+      fr: 113 g ; à température ambiante, mais encore frais
+
+  - quantity: 0.667
+    unit: cup
+    item:
+      en: brown sugar
+      fr: cassonade
+    scaling: linear
+    notes:
+      en: 142 g; light or dark, packed
+      fr: 142 g ; blonde ou brune, tassée
+
+  - quantity: 1
+    unit: tsp
+    item:
+      en: vanilla extract
+      fr: extrait de vanille
+    scaling: linear
+
+  - quantity: 1
+    unit: tsp
+    item:
+      en: ground cinnamon
+      fr: cannelle moulue
+    scaling: linear
+
+  - quantity: 0.25
+    unit: tsp
+    item:
+      en: ground nutmeg
+      fr: noix de muscade moulue
+    scaling: linear
+
+  - quantity: 1
+    unit: tsp
+    item:
+      en: baking soda
+      fr: bicarbonate de soude
+    scaling: linear
+
+  - quantity: 1
+    unit: tsp
+    item:
+      en: baking powder
+      fr: levure chimique
+    scaling: linear
+
+  - quantity: 1
+    unit: tsp
+    item:
+      en: table salt
+      fr: sel fin
+    scaling: linear
+
+  - quantity: 1.5
+    unit: cup
+    item:
+      en: bananas
+      fr: bananes
+    scaling: linear
+    notes:
+      en: 340 g; very ripe
+      fr: 340 g ; très mûres
+
+  - quantity: 3
+    unit: tbsp
+    item:
+      en: apricot jam or orange marmalade
+      fr: confiture d’abricots ou marmelade d’orange
+    scaling: linear
+    notes:
+      en: 64 g; optional
+      fr: 64 g ; facultative
+
+  - quantity: 0.25
+    unit: cup
+    item:
+      en: honey
+      fr: miel
+    scaling: linear
+    notes:
+      en: 85 g
+      fr: 85 g
+
+  - quantity: 2
+    unit: each
+    item:
+      en: large eggs
+      fr: gros œufs
+    scaling: linear
+
+  - quantity: 2.25
+    unit: cup
+    item:
+      en: all-purpose flour
+      fr: farine tout usage
+    scaling: linear
+    notes:
+      en: 270 g
+      fr: 270 g
+
+  - quantity: 0.5
+    unit: cup
+    item:
+      en: walnuts
+      fr: noix
+    scaling: linear
+    notes:
+      en: 57 g; chopped and optional
+      fr: 57 g ; hachées et facultatives
+
+steps:
+  - en: >
+      Heat the oven to 325°F. Lightly grease a 9 x 5-inch loaf pan. A 12 x
+      4-inch tea-loaf pan may also be used.
+    fr: >
+      Préchauffez le four à 325°F (165°C). Graissez légèrement un moule à pain
+      de 23 x 13 cm. Vous pouvez aussi utiliser un moule long de 30 x 10 cm.
+
+  - en: >
+      Place the softened butter, brown sugar, vanilla, cinnamon, nutmeg, baking
+      soda, baking powder, and salt in a large bowl. Beat until the mixture is
+      smooth, about 2 to 3 minutes by hand or 1 minute with a mixer on medium speed.
+    fr: >
+      Mettez le beurre ramolli, la cassonade, la vanille, la cannelle, la
+      muscade, le bicarbonate, la levure chimique et le sel dans un grand bol.
+      Battez jusqu’à obtenir un mélange lisse, environ 2 à 3 minutes à la main
+      ou 1 minute au batteur à vitesse moyenne.
+
+  - en: >
+      Mash the bananas. Add them to the butter mixture with the fruit preserve,
+      honey, and eggs. Mix until evenly combined; a few small banana lumps are fine.
+    fr: >
+      Écrasez les bananes. Ajoutez-les au mélange de beurre avec la confiture,
+      le miel et les œufs. Mélangez jusqu’à homogénéité ; quelques petits
+      morceaux de banane peuvent subsister.
+
+  - en: >
+      Add the flour. Chop and add the walnuts, if using. Stir only until the
+      batter is smooth and no dry flour remains.
+    fr: >
+      Ajoutez la farine. Hachez et ajoutez les noix, si vous les utilisez.
+      Mélangez seulement jusqu’à ce que la pâte soit lisse et qu’il ne reste
+      plus de farine sèche.
+
+  - en: >
+      Transfer the batter to the prepared pan and level the top. Leave the
+      filled pan at room temperature for 10 minutes before baking.
+    fr: >
+      Versez la pâte dans le moule préparé et lissez le dessus. Laissez reposer
+      le moule rempli pendant 10 minutes à température ambiante avant la cuisson.
+
+  - en: >
+      Bake for 45 minutes. Loosely cover the top with aluminum foil so it does
+      not become too dark.
+    fr: >
+      Faites cuire pendant 45 minutes. Couvrez ensuite le dessus sans serrer
+      avec une feuille d’aluminium afin d’éviter qu’il ne colore excessivement.
+
+  - en: >
+      Continue baking for about 25 minutes, or about 20 minutes for a tea-loaf
+      pan. Test the very center with a thin knife or long tester: it may have a
+      few moist crumbs, but no raw batter. If necessary, bake for 5 minutes more
+      and test again.
+    fr: >
+      Poursuivez la cuisson environ 25 minutes, ou environ 20 minutes dans un
+      moule long. Vérifiez le centre avec un couteau fin ou une longue brochette :
+      quelques miettes humides sont acceptables, mais aucune pâte crue ne doit
+      rester. Si nécessaire, prolongez la cuisson de 5 minutes et vérifiez à nouveau.
+
+  - en: >
+      Cool the loaf in the pan for 10 minutes. Turn it out onto a rack and let
+      it cool completely before slicing.
+    fr: >
+      Laissez refroidir le pain dans le moule pendant 10 minutes. Démoulez-le
+      sur une grille et laissez-le refroidir complètement avant de le trancher.
+
+chef_note:
+  en: >
+    Use deeply speckled or nearly black bananas for the strongest banana flavor.
+    Be sure to test the exact center of the loaf before removing it from the oven.
+  fr: >
+    Utilisez des bananes très tachetées ou presque noires pour obtenir un goût
+    de banane plus prononcé. Vérifiez bien le centre exact du pain avant de le
+    sortir du four.
+
+notes:
+  en: >
+    The walnuts and fruit preserve are optional. For a less sweet loaf, the
+    brown sugar may be reduced, although the banana flavor will become more prominent.
+  fr: >
+    Les noix et la confiture sont facultatives. Pour un pain moins sucré, vous
+    pouvez réduire la cassonade ; le goût de la banane sera alors plus prononcé.
+
+photos: []

@@ -13,6 +13,7 @@ chapters:
       alt:
         en: A collection of wine corks.
         fr: Une collection de bouchons de vin.
+
   - id: soups
     sort_order: 20
     title:
@@ -50,6 +51,7 @@ chapters:
       fr: >
         Petits-déjeuners à préparer à l’avance, plats de brunch et recettes du matin
         pour nourrir une tablée.
+  
   - id: appetizers
     sort_order: 45
     title:
@@ -76,3 +78,132 @@ chapters:
     #   alt:
     #     en: A table with bowls of soup.
     #     fr: Une table avec des bols de soupe.    
+  
+  - id: Beef
+    sort_order: 50
+    title:
+      en: Beef
+      fr: viande de boeuf 
+    intro:
+      en: >
+        Rich beef dish.
+      fr: >
+        beef.
+    quote:
+      text:
+        en: "Good soup rewards patience."
+        fr: "Une bonne soupe récompense la patience."
+      attribution:
+        en: "Kitchen note"
+        fr: "Note de cuisine"
+    # image:
+    #   path: images/chapters/soups.jpg
+    #   caption:
+    #     en: Seasonal soups.
+    #     fr: Soupes de saison.
+    #   alt:
+    #     en: A table with bowls of soup.
+    #     fr: Une table avec des bols de soupe.    
+  - id: chicken
+    sort_order: 60
+    title:
+      en: Chicken
+      fr: Poulet
+    intro:
+      en: >
+        Somethings missing.
+      fr: >
+        Something missing.
+    quote:
+      text:
+        en: "Good soup rewards patience."
+        fr: "Une bonne soupe récompense la patience."
+      attribution:
+        en: "Kitchen note"
+        fr: "Note de cuisine"
+    # image:
+    #   path: images/chapters/soups.jpg
+    #   caption:
+    #     en: Seasonal soups.
+    #     fr: Soupes de saison.
+    #   alt:
+    #     en: A table with bowls of soup.
+    #     fr: Une table avec des bols de soupe.    
+
+  - id: pork
+    sort_order: 100
+    title:
+      en: Pork
+      fr: Pork
+    intro:
+      en: >
+        Pork.
+      fr: >
+        Pork.
+    quote:
+      text:
+        en: "Good soup rewards patience."
+        fr: "Une bonne soupe récompense la patience."
+      attribution:
+        en: "Kitchen note"
+        fr: "Note de cuisine"
+    # image:
+    #   path: images/chapters/soups.jpg
+    #   caption:
+    #     en: Seasonal soups.
+    #     fr: Soupes de saison.
+    #   alt:
+    #     en: A table with bowls of soup.
+    #     fr: Une table avec des bols de soupe.    
+  - id: seafood
+    sort_order: 150
+    title:
+      en: Seafood
+      fr: Fruits de mer
+    intro:
+      en: >
+        Seafood.
+      fr: >
+        Les fruits de mer.
+    quote:
+      text:
+        en: "Good soup rewards patience."
+        fr: "Une bonne soupe récompense la patience."
+      attribution:
+        en: "Kitchen note"
+        fr: "Note de cuisine"
+    # image:
+    #   path: images/chapters/soups.jpg
+    #   caption:
+    #     en: Seasonal soups.
+    #     fr: Soupes de saison.
+    #   alt:
+    #     en: A table with bowls of soup.
+    #     fr: Une table avec des bols de soupe.    
+
+  - id: vegetarian
+    sort_order: 200
+    title:
+      en: Vegetarian
+      fr: vegetarian
+    intro:
+      en: >
+        vegetarian
+      fr: >
+        vegetarian
+    quote:
+      text:
+        en: "Good soup rewards patience."
+        fr: "Une bonne soupe récompense la patience."
+      attribution:
+        en: "Kitchen note"
+        fr: "Note de cuisine"
+    # image:
+    #   path: images/chapters/soups.jpg
+    #   caption:
+    #     en: Seasonal soups.
+    #     fr: Soupes de saison.
+    #   alt:
+    #     en: A table with bowls of soup.
+    #     fr: Une table avec des bols de soupe.    
+

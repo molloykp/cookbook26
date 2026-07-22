@@ -7,98 +7,106 @@ title:
   fr: Aubergines au Parmesan
 base_servings: 6
 time:
-  prep: 40 minutes
-  cook: 20 minutes
-  total: 1 hour
-  need_to_start: 1 hour
+  prep:
+    quantity: 40
+    unit: minutes
+  cook:
+    quantity: 20
+    unit: minutes
+  total:
+    quantity: 1
+    unit: hours
+  need_to_start:
+    quantity: 1
+    unit: hours
 needs_review:
-  en: The source provides an ingredient table but no directions. Several French entries appear
-    mismatched with the English ingredients, so this file preserves the intended English ingredient
-    list and flags the recipe for review.
+  en: The source provides an ingredient table but no directions. Several French entries 
+    appear mismatched with the English ingredients, so this file preserves the intended 
+    English ingredient list and flags the recipe for review.
 ingredients:
-- quantity: 4
-  unit: each
-  item:
-    en: eggplants
-    fr: aubergines
-  scaling: linear
-- quantity: 1
-  unit: each
-  item:
-    en: red pepper
-    fr: poivron rouge
-  scaling: linear
-- quantity: 1
-  unit: each
-  item:
-    en: onion
-    fr: oignon
-  scaling: linear
-- section:
-    en: Sauce / Filling
-- quantity: 100
-  unit: g
-  item:
-    en: pine nuts
-    fr: pignons de pin
-  scaling: linear
-- quantity: 5
-  unit: g
-  item:
-    en: curry powder
-    fr: curry
-  scaling: linear
-- quantity: 5
-  unit: g
-  item:
-    en: cinnamon powder
-    fr: cannelle en poudre
-  scaling: linear
-- quantity: 30
-  unit: g
-  item:
-    en: almond powder
-    fr: poudre d’amande
-  scaling: linear
-- quantity: 50
-  unit: g
-  item:
-    en: Parmesan cheese
-    fr: Parmigiano Reggiano
-  scaling: linear
-- quantity: null
-  unit: to_taste
-  item:
-    en: wheat flour
-    fr: farine de blé
-  scaling: to_taste
-- quantity: null
-  unit: to_taste
-  item:
-    en: parsley
-    fr: persil
-  scaling: to_taste
-- quantity: 3
-  unit: ball
-  item:
-    en: mozzarella
-    fr: mozzarella
-  scaling: linear
-- quantity: null
-  unit: to_taste
-  item:
-    en: olive oil
-    fr: huile d’olive
-  scaling: to_taste
-- quantity: null
-  unit: to_taste
-  item:
-    en: basil
-    fr: basilic
-  scaling: to_taste
+  - quantity: 4
+    unit: each
+    item:
+      en: eggplants
+      fr: aubergines
+    scaling: linear
+  - quantity: 1
+    unit: each
+    item:
+      en: red pepper
+      fr: poivron rouge
+    scaling: linear
+  - quantity: 1
+    unit: each
+    item:
+      en: onion
+      fr: oignon
+    scaling: linear
+  - section:
+      en: Sauce / Filling
+  - quantity: 100
+    unit: g
+    item:
+      en: pine nuts
+      fr: pignons de pin
+    scaling: linear
+  - quantity: 5
+    unit: g
+    item:
+      en: curry powder
+      fr: curry
+    scaling: linear
+  - quantity: 5
+    unit: g
+    item:
+      en: cinnamon powder
+      fr: cannelle en poudre
+    scaling: linear
+  - quantity: 30
+    unit: g
+    item:
+      en: almond powder
+      fr: poudre d’amande
+    scaling: linear
+  - quantity: 50
+    unit: g
+    item:
+      en: Parmesan cheese
+      fr: Parmigiano Reggiano
+    scaling: linear
+  - quantity:
+    unit: to_taste
+    item:
+      en: wheat flour
+      fr: farine de blé
+    scaling: to_taste
+  - quantity:
+    unit: to_taste
+    item:
+      en: parsley
+      fr: persil
+    scaling: to_taste
+  - quantity: 3
+    unit: ball
+    item:
+      en: mozzarella
+      fr: mozzarella
+    scaling: linear
+  - quantity:
+    unit: to_taste
+    item:
+      en: olive oil
+      fr: huile d’olive
+    scaling: to_taste
+  - quantity:
+    unit: to_taste
+    item:
+      en: basil
+      fr: basilic
+    scaling: to_taste
 steps:
-- en: 'Review needed: The source does not include directions for this recipe. Add preparation,
-    assembly, and baking instructions before using it in the cookbook.'
+  - en: 'Review needed: The source does not include directions for this recipe. Add preparation,
+      assembly, and baking instructions before using it in the cookbook.'
 dietary:
   dairy:
     status: contains
@@ -115,14 +123,14 @@ dietary:
 seasonality:
   availability: seasonal
   best_seasons:
-  - summer
-  - fall
+    - summer
+    - fall
   best_months:
-  - 7
-  - 8
-  - 9
-  - 10
+    - 7
+    - 8
+    - 9
+    - 10
   peak_ingredients:
-  - eggplant
-  - red pepper
-  - basil
+    - eggplant
+    - red pepper
+    - basil

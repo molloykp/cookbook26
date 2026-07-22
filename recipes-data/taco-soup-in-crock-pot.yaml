@@ -1,7 +1,12 @@
 id: taco-soup-in-crock-pot
 type: food
+features:
+  - slow_cooker
+  - make_ahead
+  - weekly_fridge
+  - freezer_friendly
 chapter_id: soups
-chapter_order: 80
+
 title:
   en: Taco Soup in Crock Pot
   fr: Soupe taco à la mijoteuse
@@ -77,8 +82,11 @@ ingredients:
 - quantity: 1
   unit: can
   item:
-    en: corn, drained
-    fr: maïs en conserve, égoutté
+    en: corn
+    fr: maïs en conserve
+  preparation:
+    en: drained
+    fr: égoutté
   scaling: linear
 - quantity: 14
   unit: oz
@@ -90,8 +98,11 @@ ingredients:
   unit: can
   item:
     en: black beans, drained and rinsed
-    fr: haricots noirs, égouttés et rincés
+    fr: haricots noirs
   scaling: linear
+  preparation:
+    en: drained and rinsed
+    fr: égouttés et rincés
 - section:
     en: Optional Garnishes
     fr: Garnitures facultatives

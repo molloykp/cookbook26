@@ -1,0 +1,101 @@
+id: chophouse-old-fashion
+
+type: drink
+chapter_id: drinks
+
+title:
+  en: Chophouse Old Fashion
+  fr: L’Old Fashioned façon Chop House    
+
+base_servings: 1
+
+yield:
+  en: 1 cocktail
+  fr: 1 cocktail
+
+intro:
+  en: >
+    An elevated version of the classic.  The Cardamaro really adds
+    a lot of body and mellows out the bourbon without masking the flavor.
+    The spice of the rye whiskey is key to achieved the right balance.
+  fr: >
+    
+time:
+  total:
+    quantity: 3
+    unit: minutes
+  prep:
+    quantity: 3
+    unit: minutes
+  cook:
+    quantity: 0
+    unit: minutes
+
+dietary:
+  dairy:
+    status: free
+  gluten:
+    status: free
+  peanuts:
+    status: free
+  tree_nuts:
+    status: free
+  soy:
+    status: free
+  citrus:
+    status: contains
+    adaptation:
+      en: Omit the orange peel and cardamaro (lemon)
+      fr: Omettez la garniture à l’orange et cardamaro (citron)
+
+ingredients:
+  - quantity: 2
+    unit: oz
+    item:
+      en: Bulleit Rye bourbon
+      fr: 
+    scaling: linear
+
+  - quantity: 0.25
+    unit: oz
+    item:
+      en: Cardamaro
+      fr: Aperol
+    scaling: linear
+
+  - quantity: 0.25
+    unit: oz
+    item:
+      en: Simple Syrup
+      fr: 
+    scaling: linear
+    recipe_id: simple-syrup
+
+  - quantity: 3
+    unit: dashes
+    item:
+      en: Angostura bitters
+      fr: Amers Angostura 
+    scaling: linear
+
+  - quantity: 1
+    unit: each
+    item:
+      en: orange slice, for garnish
+      fr: tranche d’orange, pour garnir
+    scaling: linear
+
+steps:
+  - en: >
+      Add the bourbon, simple syrup, Cardamaro, and bitters to a mixing glass. 
+      Stir briefly to combine, then add ice and stir until well chilled.
+    fr: >
+      Ajouter le bourbon, le sirop de sucre, le Cardamaro et les bitters dans un verre à mélange.
+      Remuer brièvement pour mélanger, puis ajouter des glaçons et remuer jusqu’à ce que le mélange soit bien frais.
+  
+  - en: >
+      Strain into a rocks glass over one large ice cube. 
+      Express an orange peel over the drink and discard.
+    fr: >
+      Filtrer dans un verre Old Fashioned sur un gros glaçon. 
+      Exprimer les huiles d’un zeste d’orange au-dessus du cocktail, puis jeter le zeste.

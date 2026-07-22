@@ -50,21 +50,27 @@ ingredients:
 - quantity: 7
   unit: tbsp
   item:
-    en: unsalted butter, divided
-    fr: beurre non salé, divisé
+    en: unsalted butter
+    fr: beurre non salé
   scaling: linear
+  preparation:
+    en: cut into half tbsp pieces
+    fr: FILL
 - quantity: 0.667
   unit: cup
   item:
     en: white sugar
     fr: sucre blanc
   scaling: linear
-- quantity: 1
+- quantity: 1.0625
   unit: cup
   item:
-    en: all-purpose flour, plus 1 tablespoon, divided
-    fr: farine tout usage, plus 1 c. à soupe, divisée
+    en: all-purpose flour
+    fr: farine tout usage
   scaling: linear
+  note:
+    en: basically 1 cup plus a tbsp
+    fr: FILL
 - quantity: 2
   unit: each
   item:

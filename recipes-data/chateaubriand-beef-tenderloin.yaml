@@ -8,14 +8,15 @@ title:
   en: Chateaubriand Beef Tenderloin
   fr: Chateaubriand de filet de bœuf
 
-base_servings: null
+base_servings:
 yield:
   en: 150 g beef per person
   fr: 150 g de bœuf par personne
 
 timing:
   need_to_start:
-    quantity: 11-14
+    min_quantity: 11
+    max_quantity: 14
     unit: hours
   prep:
     quantity: 20
@@ -24,9 +25,9 @@ timing:
     quantity: 2
     unit: hours
   total:
-    quantity: 11-14
+    min_quantity: 11
+    max_quantity: 14
     unit: hours
-
 story:
   en: >
     I found some articles on the Internet about the reverse sear and was a little
@@ -79,8 +80,11 @@ ingredients:
       en: chives, minced
       fr: ciboulette ciselée
     scaling: linear
+    preparation:
+      en: thinly sliced/chopped
+      fr: FILL
 
-  - quantity: null
+  - quantity:
     unit: to_taste
     item:
       en: kosher salt

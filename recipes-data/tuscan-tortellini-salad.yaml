@@ -1,14 +1,17 @@
 id: tuscan-tortellini-salad
 type: food
-chapter_id: sides
-chapter_order: 30
+chapter_id: pork
+
 title:
   en: Tuscan Tortellini Salad
   fr: Salade de tortellini à la toscane
+
 base_servings: 6
+
 yield:
   en: 6 servings
   fr: 6 portions
+
 time:
   total:
     quantity: 25
@@ -19,6 +22,7 @@ time:
   cook:
     quantity: 15
     unit: minutes
+
 dietary:
   dairy:
     status: contains

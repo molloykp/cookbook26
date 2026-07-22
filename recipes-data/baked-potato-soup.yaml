@@ -1,9 +1,13 @@
-id: lazy-day-gluten-free-baked-potato-soup
+id: baked-potato-soup
 type: food
+features:
+  - slow_cooker
+  - make_ahead
+  - weekly_fridge
 chapter_id: soups
 chapter_order: 100
 title:
-  en: Lazy Day Gluten-Free Crock Pot Baked Potato Soup
+  en: Baked Potato Soup
   fr: Soupe de pomme de terre au four sans gluten à la mijoteuse
 base_servings: 8
 yield:
@@ -23,13 +27,13 @@ dietary:
   dairy:
     status: contains
   gluten:
-    status: unknown
+    status: free
   peanuts:
     status: free
   tree_nuts:
     status: free
   soy:
-    status: unknown
+    status: free
   citrus:
     status: free
 seasonality:
